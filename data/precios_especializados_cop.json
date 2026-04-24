@@ -1,0 +1,89 @@
+{
+  "currency": "COP",
+  "unit": "pesos colombianos",
+  "description": "Tarifas por estrato (Sisbén / clasificación socioeconómica de la vivienda). Aprox. según anotaciones en el documento de origen.",
+  "strata_labels": {
+    "estrato_1_y_2": "Estrato 1 y 2",
+    "estrato_3": "Estrato 3",
+    "estrato_4": "Estrato 4",
+    "estrato_5_y_6": "Estrato 5 y 6"
+  },
+  "items": [
+    {
+      "name": "Consulta de valoración (virtual)",
+      "duration": "45 minutos aprox.",
+      "prices": { "estrato_1_y_2": 80000, "estrato_3": 95000, "estrato_4": 120000, "estrato_5_y_6": 160000 }
+    },
+    {
+      "name": "Prueba de inteligencia",
+      "duration": "60 minutos aprox. (*)",
+      "prices": { "estrato_1_y_2": 170000, "estrato_3": 250000, "estrato_4": 350000, "estrato_5_y_6": 450000 }
+    },
+    {
+      "name": "Prueba de dominios",
+      "duration": "60 minutos aprox. (*)",
+      "prices": { "estrato_1_y_2": 170000, "estrato_3": 250000, "estrato_4": 350000, "estrato_5_y_6": 450000 }
+    },
+    {
+      "name": "Prueba de emociones y/o conducta",
+      "duration": "60 minutos aprox.",
+      "prices": { "estrato_1_y_2": 170000, "estrato_3": 250000, "estrato_4": 350000, "estrato_5_y_6": 450000 }
+    },
+    {
+      "name": "Lectura de informe con plan de manejo",
+      "duration": "20 minutos aprox.",
+      "prices": { "estrato_1_y_2": 50000, "estrato_3": 60000, "estrato_4": 70000, "estrato_5_y_6": 120000 }
+    },
+    {
+      "name": "Evaluación neuropsicológica completa (presencial)",
+      "description": "Incluye consulta, prueba de inteligencia, evaluación de dominios, escalas funcionales y/o comportamentales y entrega de informe",
+      "duration": "2 horas aprox. (*)",
+      "prices": { "estrato_1_y_2": 510000, "estrato_3": 600000, "estrato_4": 780000, "estrato_5_y_6": 990000 }
+    },
+    {
+      "name": "Sesiones de psicología",
+      "duration": "45 minutos",
+      "prices": { "estrato_1_y_2": 75000, "estrato_3": 95000, "estrato_4": 120000, "estrato_5_y_6": 160000 }
+    },
+    {
+      "name": "Paquete psicología x 5 sesiones",
+      "duration": "45 minutos c/u",
+      "prices": { "estrato_1_y_2": 320000, "estrato_3": 425000, "estrato_4": 550000, "estrato_5_y_6": 700000 }
+    },
+    {
+      "name": "Paquete psicología x 10 sesiones",
+      "duration": "45 minutos c/u",
+      "prices": { "estrato_1_y_2": 600000, "estrato_3": 800000, "estrato_4": 1000000, "estrato_5_y_6": 1300000 }
+    },
+    {
+      "name": "Rehabilitación neuropsicología",
+      "duration": "45 minutos",
+      "prices": { "estrato_1_y_2": 85000, "estrato_3": 110000, "estrato_4": 140000, "estrato_5_y_6": 170000 }
+    },
+    {
+      "name": "Paquete rehabilitación x 10 sesiones",
+      "duration": "45 minutos c/u",
+      "prices": { "estrato_1_y_2": 750000, "estrato_3": 950000, "estrato_4": 1200000, "estrato_5_y_6": 1500000 }
+    },
+    {
+      "name": "Estimulación cognitiva",
+      "duration": "30 minutos",
+      "prices": { "estrato_1_y_2": 75000, "estrato_3": 95000, "estrato_4": 120000, "estrato_5_y_6": 160000 }
+    },
+    {
+      "name": "Paquete de estimulación cognitiva x 10 sesiones",
+      "duration": "30 minutos c/u",
+      "prices": { "estrato_1_y_2": 650000, "estrato_3": 850000, "estrato_4": 1100000, "estrato_5_y_6": 1400000 }
+    },
+    {
+      "name": "Escuela de padres",
+      "duration": "1 hora",
+      "prices": { "estrato_1_y_2": 350000, "estrato_3": 350000, "estrato_4": 350000, "estrato_5_y_6": 450000 }
+    },
+    {
+      "name": "Talleres",
+      "duration": "1 hora",
+      "prices": { "estrato_1_y_2": 350000, "estrato_3": 350000, "estrato_4": 350000, "estrato_5_y_6": 450000 }
+    }
+  ]
+}

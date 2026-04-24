@@ -6,7 +6,7 @@ import ContactInfoCard from '../../components/ContactInfoCard'
 import Hero from '../../components/Hero'
 import Link from 'next/link'
 import type { Metadata } from 'next'
-import { CONTACT_INFO, ROUTES, COLORS } from '../../lib/constants'
+import { CONTACT_INFO, NAV_LABELS, ROUTES } from '../../lib/constants'
 import { ContactInfo } from '../../lib/types'
 
 export const metadata: Metadata = {
@@ -29,6 +29,25 @@ export default function ContactPage() {
 
       <section className="ftco-section contact-section">
         <div className="container">
+          <div
+            className="row justify-content-center mb-4"
+            style={{
+              background: 'linear-gradient(135deg, #1e3a5f 0%, #2a4a6f 100%)',
+              borderRadius: 10,
+              padding: '1.25rem 1rem',
+            }}
+          >
+            <div className="col-md-10 text-center text-white">
+              <p className="mb-0" style={{ lineHeight: 1.5 }}>
+                <strong>¿Representa a una institución educativa o busca alianza con su colegio? </strong>
+                Visite{' '}
+                <Link href={ROUTES.colegios} style={{ color: '#ffcc99', textDecoration: 'underline' }}>
+                  {NAV_LABELS.colegios}
+                </Link>
+                — propuesta, normativa y formulario de sesión técnica.
+              </p>
+            </div>
+          </div>
           <div className="row justify-content-center mb-5 pb-2">
             <div className="col-md-10 text-center heading-section ftco-animate">
               <h2 className="mb-4">¡Estamos aquí para ti! 💙</h2>

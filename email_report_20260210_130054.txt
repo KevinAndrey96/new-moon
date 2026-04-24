@@ -1,0 +1,13 @@
+Email send report — 2026-02-10 13:00:54
+============================================================
+
+Summary: sent=4 errors=0 skipped=0
+
+--- SENT ---
+row 2 | kahs_kevin@hotmail.com | COLEGIO SAN MARTIN DE PORRES (IED)
+row 3 | kevinandreyhs@gmail.com | COLEGIO CODEMA
+row 4 | yenny.cortes@nmpsicologiaenevolucion.com | COLEGIO PRUEBA 1
+row 5 | kevin.herrera@nmpsicologiaenevolucion.com | COLEGIO PRUEBA 2
+
+--- ERRORS ---
+

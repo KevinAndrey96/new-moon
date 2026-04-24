@@ -1,0 +1,2463 @@
+Email send report — 2026-02-10 16:03:57
+============================================================
+
+Summary: sent=2151 errors=118 skipped=163
+
+--- SENT ---
+row 2 | escdisanmartindepo2@redp.edu.co | COLEGIO SAN MARTIN DE PORRES (IED)
+row 3 | admisiones@colegionuevogimnasio.edu.co | COLEGIO CAMPESTRE MONTE VERDE (IED)
+row 4 | madrerafols@hotmail.com | FUNDACIÓN DE ASISTENCIA SOCOMERCIAL MADRE RAFOLS
+row 5 | gimnasionanita@yahoo.com | INSTITUCIÓN EDUCATIVA GIMNASIO DEVIS
+row 6 | AMRO001@hotmail.com | UNIDAD PREESCOLAR SANTA MÓNICA
+row 7 | info@bethlemitasbogota.edu.co | COLEGIO DEL SAGRADO CORAZÓN DE JESÚS BETHELEMITAS
+row 8 | centrocrecerbalcanessdis@gmail.com | CENTRO CRECER BALCANES
+row 9 | centrocrecerlavictoriasdis@gmail.com | CENTRO CRECER LA VICTORIA
+row 10 | centrocrecerbosasdis@gmail.com | CENTRO CRECER BOSA
+row 11 | centrocrecerlosangelessdis@gmail.com | CENTRO CRECER LOS ANGELES
+row 12 | centrocrecerfontibonsdis@gmail.com | CENTRO CRECER FONTIBON
+row 13 | centrocrecerkennedysdis@gmail.com | CENTRO CRECER CAMPO ALEGRE CALANDAIMA
+row 14 | centrocrecersinlimites@gmail.com | CENTRO CRECER SIN LIMITES PARDO RUBIO
+row 15 | centrocrecerlourdessdis1@gmail.com | CENTRO CRECER LOURDES
+row 16 | centrocrecermartiressdis@gmail.com | CENTRO CRECER MARTIRES
+row 17 | centrocrecerpuentearanda@gmail.com | CENTRO CRECER PUENTE ARANDA
+row 18 | centrocrecerrafaeluribe22@gmail.com | CENTRO CRECER RAFAEL URIBE
+row 19 | centrocrecerrinconsdis@gmail.com | CENTRO CRECER RINCON
+row 20 | centrocrecertejaressdis@gmail.com | CENTRO CRECER TEJARES
+row 21 | centrocrecerusaquensdis@gmail.com | CENTRO CRECER USAQUEN
+row 22 | centrocrecervistahermosasdis@gmail.com | CENTRO CRECER VISTA HERMOSA
+row 23 | centrocrecerarborizadorasdis@gmail.com | CENTRO CRECER ARBORIZADORA ALTA
+row 24 | palvarado@sdis.gov.co | CENTROS CRECER
+row 25 | archivogeneralupn@pedagogica.edu.co | AULA HÚMEDA
+row 28 | coldijorgesotodelc3@redp.edu.co | COLEGIO JORGE SOTO DEL CORRAL (IED)
+row 29 | cedmanuelelkinpat3@redp.edu.co | COLEGIO MANUEL ELKIN PATARROYO (IED)
+row 30 | fundacionfe@fundacionfe.org | FUNDACIÓN FÉ
+row 31 | jardinucentral@hotmail.com | JARDIN INFANTIL UNIVERSIDAD CENTRAL
+row 32 | lnalpolicarpasalav3@redp.edu.co | LICEO NACIONAL POLICARPA SALAVARRIETA
+row 33 | cedanibalfernande4@educacionbogota.edu.co | COLEGIO ENTRE NUBES SUR ORIENTAL (IED)
+row 35 | cedlavictoria4@educacionbogota.edu.co | COLEGIO LA VICTORIA (IED)
+row 36 | cedlosalpes4@educacionbogota.edu.co | COLEGIO LOS ALPES (IED)
+row 37 | cedrafaelnenez4@redp.edu.co | COLEGIO RAFAEL NUÑEZ (IED)
+row 38 | comunicaciones@colegioandresrosillo.edu.co | CENTRO EDUCATIVO DISTRITAL ANDRÉS ROSILLO Y MERUELO
+row 40 | gardenyazcarclubcomunal@hotmail.com | JARDIN INFANTIL BOSQUE DE SAN CARLOS
+row 44 | colatabanzha@redp.edu.co | COLEGIO ATABANZHA (IED)
+row 46 | cedchuniza5@redp.edu.co | COLEGIO CHUNIZA (IED)
+row 47 | escdipuertaalllano5@redp.edu.co | COLEGIO CIUDAD DE VILLAVICENCIO (IED)
+row 50 | edmonteblanco5@redp.edu.co | COLEGIO DIEGO MONTAÑA CUELLAR (IED)
+row 56 | cedlasvioletas5@redp.edu.co | COLEGIO LAS VIOLETAS (IED)
+row 60 | cednvaesperanza5@redp.edu.co | COLEGIO NUEVA ESPERANZA (IED)
+row 61 | cedelcurubital5@redp.edu.co | COLEGIO RURAL EL CURUBITAL
+row 63 | nuevosnandre5@gmail.com | CENTRO EDUCATIVO DISTRITAL NUEVO SAN ANDRES DE LOS ALTOS
+row 64 | colegioarieldavid@hotmail.com | COLEGIO ARIEL DAVID
+row 67 | pestalozzi98@hotmail.com | LICEO PEDAGÓGICO ENRIQUE PESTALOZZI
+row 68 | inemsantiagoperez6@redp.edu.co | COLEGIO INEM SANTIAGO PEREZ (IED)
+row 69 | itinpdpiloto6@redp.edu.co | COLEGIO INSTITUTO TECNICO INDUSTRIALPILOTO (IED)
+row 76 | colsantacecilia@yahoo.es | COLEGIO SANTA CECILIA
+row 77 | gimnasio_villamarin@hotmail.com | INSTITUCION EDUCATIVA GIMNASIO VILLA MARIN
+row 78 | colegio_ntra_sra_delapaz@hotmail.com | COLEGIO NUESTRA SEÑORA DE LA PAZ
+row 84 | josefrancisco.socarras@gmail.com | COLEGIO JOSE FRANCISCO SOCARRAS (IED)
+row 95 | int_coljap@hotmail.com | COLEGIO COLOMBO JAPONES
+row 96 | garabatosoffcolors@hotmail.com | INSTITUCION EDUCATIVA GIMNASIO GARABATOS DE COLORES
+row 97 | colegio_copes@hotmail.com | COLEGIO PEDAGOGICO DEL ESPIRITU SANTO COPES
+row 98 | misprimerostrazos@gmail.com | JARDIN INFANTIL MIS PRIMEROS TRAZOS
+row 99 | liceo_nobel@hotmail.com | LICEO ALFREDO NOBEL
+row 100 | colestanciabosa@hotmail.com | COLEGIO ESTANCIA DE BOSA
+row 116 | colernestoguhl@hotmail.es | COLEGIO ERNESTO GUHL
+row 117 | www.lufera82@yahoo.com | COLEGIO INFANTIL DE APRENDIZAJE Y DESARROLLO
+row 118 | gmarony@hotmail.com | INSTITUCION EDUCATIVA GIMNASIO MARONY
+row 121 | linabeltran12@hotmail.com | JARDIN INFANTIL IDEAS CREATIVAS DE KENNEDY
+row 122 | jardintallerin@hotmail.com | JARDIN INFANTIL TALLERIN
+row 124 | jgperoyre@yahoo.com | LICEO INFANTIL SAN JUAN GABRIEL PERBOYRE
+row 125 | horizontes99@yahoo.com | LICEO NUEVOS HORIZONTES
+row 126 | hormiguitaspreescolar@yahoo.es | PREESCOLAR HORMIGUITAS
+row 134 | info@mireino.edu.co | INSTITUCION EDUCATIVA GIMNASIO NUEVO REINO
+row 147 | colmadreadela@hotmail.com | COLEGIO MADRE ADELA
+row 148 | cehuellitas@gmail.com | CENTRO DE ESTIMULACIÓN PARA EL APRENDIZAJE
+row 149 | cooptabora@andinet.com | COLEGIO COOP COMUNAL TABORA
+row 150 | colegioreuven@yahoo.com | COLEGIO ESTRADA DE MARIA AUXILIADORA
+row 151 | consfu@hotmail.com | GIMNASIO INFANTIL MI PRIMERA U
+row 152 | gimnasiopaulofreire@yahoo.com | JARDÍN INFANTIL GIMNASIO PAULO FREIRE
+row 153 | MiTallercito1@starmedia.com | JARDIN INFANTIL MI TALLERCITO MIRIAN
+row 167 | allegropreescolarsas@hotmail.com | ALLEGRO PREESCOLAR
+row 169 | info@colegioalvernia.edu.co | COLEGIO ALVERNIA
+row 172 | condemarin1967@hotmail.com | PREESCOLAR PSICOPEDAGÓGICO CONDEMARIN
+row 174 | gjglobitorojo@yahoo.com | GUARDERIA Y JARDIN INFANTIL GLOBITO ROJO
+row 176 | liceotrencito@yahoo.com | LICEO INFANTIL EL TRENCITO DE MICKEI Y MINNNIE
+row 178 | rectoria@cch.edu.co | COLEGIO COLOMBO HEBREO
+row 190 | cedpantaleongaita4@redp.edu.co | CENTRO EDUCATIVO DISTRITAL PANTALEON GAITAN PEREZ
+row 200 | colegiomi2hogar@hotmail.com | COLEGIO MI SEGUNDO HOGAR
+row 202 | natamca@yahoo.com.ar | JARDIN INFANTIL UNIVERSO DEL SABER
+row 204 | colegioliceoreynel@hotmail.com | LICEO REYNEL
+row 205 | uejeanpiaget@yahoo.es | UNIDAD EDUCATIVA JEAN PIAGET
+row 207 | colegiointegracionluzyvida@hotmail.com | COLEGIO DE INTEGRACION ESCOLAR LUZ Y VIDA
+row 233 | cedismaelperdomo19@educacionbogota.edu.co | CENTRO EDUCATIVO DISTRITAL ISMAEL PERDOMO
+row 235 | Martinpacto@Hotmail.Com | COLEGIO CRISTIANO EL PACTO
+row 236 | Colegiodiegoandres@Hotmail.Com | COLEGIO DIEGO ANDRES
+row 237 | Colegioromulogallegos@Hotmail.Com | COLEGIO ROMULO GALLEGOS
+row 238 | Colvasco@Hotmail.Com | COLEGIO VASCO NUÑEZ DE BALBOA
+row 239 | Ges_Saban@Yahoo.Com | JARDIN INFANTIL GIMNASIO DE ENSEÑANZA LA SABANA
+row 243 | corpoalegria@gmail.com | FUNDACIÓN CORPOALEGRÍA
+row 249 | glow.@starmedia.com | CENTRO DE REHABILITACION SUPERAR LTDA
+row 250 | golleman@hotmail.com | I.P.S YENNYZORAYA SALAZAR M SAS - GIMNASIO GOLEMAN
+row 251 | insdiaquileoparrav1@redp.edu.co | COLEGIO AQUILEO PARRA (IED)
+row 252 | bachilleratopatria@hotmail.com | COLEGIO BACHILLERATO PATRIA
+row 253 | alsalle1@redp.edu.co | COLEGIO ACAD LA SALLE SAN BENILDO
+row 254 | anjuher@yahoo.com | LICEO DEL EJERCITO PATRIA
+row 256 | jorgerobles@insurer.com | JARDIN INFANTIL MI BELLA EPOCA
+row 257 | colegioclaracasas@hotmail.com | FUNDACION COLEGIO CLARA CASAS MORALES
+row 258 | cevgadmin@cable.net.co | COLEGIO EUCARISTICO
+row 262 | ballarincar@hotmail.com | JARDIN INFANTIL GARABATOS
+row 263 | haca@cable.net.co | JARDIN INFANTIL GIMNASIO DE LA INFANCIA
+row 266 | corepe@yahoo.com | ESCUELA PEDAGOGICA EXPERIMENTAL
+row 268 | ruizdeal@hotmail.com | COLEGIO DIURNO RUIZ DE ALARCON
+row 270 | coldiagustinfernan1@educacionbogota.edu.co | COLEGIO AGUSTIN FERNANDEZ (IED)
+row 271 | cednvohorizonte1@educacionbogota.edu.co | COLEGIO NUEVO HORIZONTE (IED)
+row 272 | coldivinomaestro1@educacionbogota.edu.co | COLEGIO DIVINO MAESTRO (IED)
+row 273 | colescoloniaescola1@educacionbogota.edu.co | COLEGIO USAQUEN (IED)
+row 274 | coldivinomaestro1@redp.edu.co | CENTRO EDUCATIVO NACIONAL PILOTO BAVARIA
+row 275 | secretaria@liceoaltablanca.edu.co | LICEO ALTA BLANCA
+row 276 | aortiz@anglocolombiano.edu.co | COLEGIO ANGLO COLOMBIANO
+row 277 | mjzuleta@csm.edu.co | COLEGIO SANTA MARIA
+row 278 | academica@gimnasiolaarboleda.edu.co | INSTITUCION EDUCATIVA GIMNASIO LA ARBOLEDA
+row 280 | coldelareina@etb.net.co | COLEGIO DE LA REINA
+row 281 | pensarandino@hotmail.com | COLEGIO PENSAR ANDINO
+row 283 | alsalle1@redp.edu.co | ACADEMIA LA SALLE SAN BENILDO
+row 287 | Info@frine.org | FUNDACIÓN REHABILITACIÓN INTEGRAL FRINE
+row 288 | insor@andinet.com | INSTITUTO NACIONAL PARA SORDOS. INSOR
+row 293 | Direccióninci@inci.gov.co | INSTITUTO NACIONAL PARA CIEGOS INCI
+row 295 | Info@Fundacionver.Org | FUNDACIÓN VER
+row 296 | ninosciegos@hotmail.com | FUNDACIÓN JUAN ANTONIO PARDO OSPINA
+row 299 | kahs_kevin@hotmail.com | NEW MOON
+row 300 | kevinandreyhs@gmail.com | NEW MOON
+row 301 | KevinAndrey@InstanceShape.com | NEW MOON
+row 302 | kaherreras@unal.edu.co | NEW MOON
+row 303 | herreravanessa294@gmail.com | NEW MOON
+row 304 | ycortespuen@gmail.com | NEW MOON
+row 305 | jleonardogil24@gmail.com | NEW MOON
+row 306 | camilacg_0410@hotmail.com | NEW MOON
+row 307 | carocp05@hotmail.com | NEW MOON
+row 308 | ccortesp@udistrital.edu.co | NEW MOON
+row 309 | karocp05@gmail.com | NEW MOON
+row 310 | contablepublico@gmail.com | NEW MOON
+row 311 | marygil04@hotmail.com | NEW MOON
+row 312 | cmbarranv@gmail.com | NEW MOON
+row 313 | jhonbarragan12@hotmail.com | NEW MOON
+row 314 | rach21111987@gmail.com | NEW MOON
+row 315 | monicacarranza2025@gmail.com | NEW MOON
+row 316 | nicolasfresneda1@gmail.com | NEW MOON
+row 317 | richardfresneda90@gmail.com | NEW MOON
+row 318 | monical.gallego@gmail.com | NEW MOON
+row 319 | alejhoo0011@gmail.com | NEW MOON
+row 320 | snefutsha@yahoo.es | NEW MOON
+row 321 | edcabra78@gmail.com | NEW MOON
+row 322 | edwin.cabra@unilibre.edu.co | NEW MOON
+row 323 | edwinf-cabrad@unilibre.edu.co | NEW MOON
+row 324 | vanessasuarez_1408@hotmail.com | NEW MOON
+row 325 | yeinaragutierrez@gmail.com | NEW MOON
+row 326 | annitha040414@gmail.com | NEW MOON
+row 327 | mariagil990825@gmail.com | NEW MOON
+row 328 | santafewilson04@gmail.com | NEW MOON
+row 329 | cordobagilmairasalome@gmail.com | NEW MOON
+row 330 | hermes.camposv@ecci.edu.co | NEW MOON
+row 331 | bohorquezjulieth42@gmail.com | NEW MOON
+row 332 | yulig6060@gmail.com | NEW MOON
+row 333 | yonsan2@outlook.es | NEW MOON
+row 334 | sebas.ziu07@gmail.com | NEW MOON
+row 335 | salo.rodri.more07@gmail.com | NEW MOON
+row 336 | sebunbury07@gmail.com | NEW MOON
+row 337 | edugimna@hotmail.com | GIMN NUEVO SIDAUTO
+row 338 | academchenano@gmail.com | JARD INF LA CASITA DE CHENANO
+row 339 | academiareal2005@hotmail.com | ACADEMIA REAL PARA NIÑOS
+row 340 | academica@cbr.edu.co | COL BILING RICHMOND
+row 341 | rectoria@cbr.edu.co | COL BILING RICHMOND
+row 342 | academicacoop@outlook.com | COL COOP MONSEÑOR ISMAEL PERDOMO
+row 343 | academica@gimnasiolaarboleda.edu.co | GIMN LA ARBOLEDA
+row 344 | academicanuevohorizonte@gmail.com | INSTITUCION EDUCATIVA SAN NICOLAS LTDA
+row 345 | academicsecretary@cbi.edu.co | COLEGIO BILINGÜE INTEGRAL
+row 346 | acjbta@telesat.com.co | COL GEORGE WILLIAMS
+row 347 | colgeorgewilliams@gmail.com | COL GEORGE WILLIAMS
+row 348 | acmitallercreativo@yahoo.com | CENT EDUC MI TALLER CREATIVO NUEVAS ESPIGAS
+row 349 | acorrea@jardininfantilstanford.edu.co | JARD INF STANFORD
+row 350 | acsi.edu.co@gmail.com | ACAD CENTRAL DE SISTEMAS ACSI
+row 351 | adalgizaladino@hotmail.com | JARD INF EL ROSAL DE MI INFANCIA
+row 354 | administracion@gimportillo.com | COL GIMN EL PORTILLO
+row 355 | gportillo@gimportillo.com | COL GIMN EL PORTILLO
+row 356 | administracion@incodema.edu.co | COL INMACULADO CORAZON DE MARIA
+row 357 | administracion@liceosanpablo.edu.co | CENTRO EDUCATIVO SAN PABLO CESP
+row 358 | administracion@mcmillan.edu.co | PREESC MC MILLAN LTDA
+row 359 | administrativo@colegiomountvernon.edu.co | COL MOUNT VERNON
+row 360 | adrianarinconmurcia@hotmail.com | INST IP EDUCANDO LA JUVENTUD FUTURO DE COLOMBIA
+row 361 | agustinianonorte@tutopia.com | COL AGUSTINIANO NORTE
+row 362 | albadir6@hotmail.com | JARD INF TIERNO AMOR
+row 363 | externadobolivariano@hotmail.com | JARD INF TIERNO AMOR
+row 364 | alba_lilia_jimenez@yahoo.com | COLEGIO EXTERNADO BOLIVARIANO
+row 365 | albaluzsaavedra@hotmail.com | JARD INF RONDITAS DE ALCAPARROS
+row 366 | albertsch6@gmail.com | INSTITUTO ALBERT SCHWEITZER
+row 367 | alegredespertar@hotmail.com | JARD INF ALEGRE DESPERTAR
+row 368 | alegremundo@hotmail.com | COL INFANTIL EL ALEGRE MUNDO DE LOS NIÑOS
+row 369 | ale_mesa83@hotmail.com | JARDIN INFANTIL EL GATO CON BOTAS
+row 370 | juanc.torresguerrero@gmail.com | JARD INF GIRASOL
+row 371 | aleonorguerrero@hotmail.com | JARD INF GIRASOL
+row 372 | alercescolegio@hotmail.com | GIMN LOS ALERCES
+row 373 | alexanmu@hotmail.com | GIMN LA PALMA
+row 374 | alexquiti@hotmail.com | JARDIN INFANTIL LA CASITA DE MICKEY
+row 375 | aliciabenavidesr@hotmail.com | GIMN INF JULIO SIMON BENAVIDES
+row 376 | alissonbnf@hotmail.com | JARD INF GUARD VILLEMAR
+row 377 | arsaniosjalima@hotmail.com | ALLEGRO PREESC
+row 378 | allegropreescolarsas@hotmail.com | ALLEGRO PREESC
+row 379 | alsalle1@redp.edu.co | ACAD LA SALLE SAN BENILDO
+row 380 | admisiones@gimandes.edu.co | GIMN CRISTIANO LOS ANDES
+row 381 | alvego2002a@yahoo.es | GIMN CRISTIANO LOS ANDES
+row 382 | amandagallego@hotmail.com | CENT EDUC DEL QUIROGA
+row 383 | amigosparasiempre11@hotmail.com | JARD INF AMIGOS PARA SIEMPRE
+row 384 | amiguitosmundo@hotmail.com | GIMNASIO AMIGUITOS DEL MUNDO
+row 386 | colegiocshb@hotmail.com | COL STA HELENA BAVIERA
+row 387 | amparojpo@hotmail.com | COL STA HELENA BAVIERA
+row 388 | AMRO001@hotmail.com | UNID PREESC SANTA MONICA
+row 389 | andino@colegioandino.edu.co | COL ANDINO
+row 390 | andrea_giraldov@yahoo.com | LICEO SANTA ANA DEL SUR
+row 391 | angelablancodiaz@hotmail.com | LICEO MODERNO LEEUWENHOEK
+row 392 | angelitosfrancos@hotmail.com | JARD INF BILING CHAMAQUITOS
+row 393 | angloescocescampestre@hotmail.com | COL ANGLO-ESCOCES CAMPESTRE (LICEO MEXICO)
+row 394 | liceogarabaticos@hotmail.es | LIC INF GARABATICOS
+row 395 | anhernandezcor@hotmail.com | LIC INF GARABATICOS
+row 396 | gimnasioboyaca1945@hotmail.com | JARD INF LOS ANGELES
+row 397 | anunciacion28@hotmail.com | JARD INF LOS ANGELES
+row 398 | humanresources@anglocolombiano.edu.co | COL ANGLO COLOMBIANO
+row 399 | apushi@etb.net.co | COL PERTIGA
+row 400 | info@arca.edu.co | COL ARCA INTERNACIONAL BILINGÜE
+row 401 | arcaintschool@gmail.com | COL ARCA INTERNACIONAL BILINGÜE
+row 402 | arocaste@hotmail.com | LIC CAMBRIDGE
+row 402 | janny611@gmail.com | LIC CAMBRIDGE
+row 403 | artedelsaber@hotmail.com | COL PSICOPEDAG EL ARTE DEL SABER
+row 404 | asedacademica@gmail.com | C.E. DE ADULTOS ASED
+row 405 | asisrectoria@claustromoderno.edu.co | COL CLAUSTRO MODERNO
+row 405 | rectoria@claustromoderno.edu.co | COL CLAUSTRO MODERNO
+row 406 | asoproden@hotmail.com | CENT EDUC MANUEL ELKIN PATARROYO
+row 406 | mepatarroyo@gmail.com | CENT EDUC MANUEL ELKIN PATARROYO
+row 407 | ateneoanab@hotmail.com | ATENEO INTEGRAL ANA B. DE FLOREZ
+row 408 | ateneo@colegiosminutodedios.edu.co | ATENEO JUAN EUDES
+row 408 | gisseda@colegiosminutodedios.edu.co | ATENEO JUAN EUDES
+row 409 | ateneo_comercial@hotmail.com | LIC ATENEO COMERCIAL
+row 410 | colegiomauxinorte@gmail.com | COL MARIA AUXILIADORA NORTE
+row 411 | avanfatima@hotmail.com | COL INTEGRAL AVANCEMOS
+row 412 | avemaria.colegio2@gmail.com | COLEGIO AVE MARIA
+row 413 | aventurasdeamy@hotmail.com | JARD INF AVENTURAS DE ANY
+row 414 | ayaguasca@tutopia.com | JARD INF PALITROQUE
+row 415 | AZORINNN@yahoo.com | INST JOSE MARTINEZ RUIZ
+row 415 | josemartinezruiz_@hotmail.com | INST JOSE MARTINEZ RUIZ
+row 416 | bacatacol@yahoo.com | GRUPO EDUCATIVO BACATA
+row 417 | bachillerato.adultos@colsubsidio.com | BTO PARA ADULTOS COLSUBSIDIO
+row 418 | bachilleratopatria@hotmail.com | COL DE BTO PATRIA
+row 419 | batallondelospilitos@yahoo.com | JARDIN INFANTIL EL BATALLON DE LOS PILITOS
+row 420 | bebesdisney@gmail.com | JARD PSICOPEDAG BEBES DISNEY
+row 421 | bellavistacedcafam@yahoo.com.co | CENT EDUC DIST CAFAM BELLAVISTA
+row 422 | bethelinstitutoacademico@gmail.com | INST ACAD BETHEL
+row 423 | birmingham.school@hotmail.com | LICEO BIRMINGHAM
+row 424 | blancaedepulidoc2@hotmail.com | LIC INF SANTA RITA
+row 426 | bogota_andino@yahoo.com | COL BOGOTA ANDINO
+row 426 | colbogotaandino@hispavista.com | COL BOGOTA ANDINO
+row 427 | bogotacentro@hotmail.com | INST BOGOTA CENTRO
+row 427 | institutobogotacentro@hotmail.com | INST BOGOTA CENTRO
+row 428 | bravito@uol.com.co | LIC CRISTIANO MI REFUGIO PERFECTO
+row 429 | brigittemayerly72@hotmail.com | JARD INF LA CASITA DEL BOSQUE DE SUBA
+row 430 | burusitospreschool90@hotmail.com | JARDIN INFANTIL MIS SABIOS BUROSITOS
+row 431 | cafamnaranjos@yahoo.com.ar | CENT EDUC DIST CAFAM LOS NARANJOS
+row 432 | cafaso@hotmail.com | COL SAN JOSE DE CAFASSO
+row 433 | calasanzlaesmeraldaescolapias@gmail.com | COL CALASANZ FEMENINO
+row 434 | calderon.rosa@cdaeducacion.edu.co | COLEGIO DIOS ES AMOR LUCERO ALTO
+row 435 | calidad@gimnasiolacima.edu.co | GIMN LA CIMA
+row 435 | glc@gimnasiolacima.edu.co | GIMN LA CIMA
+row 436 | calidad@mbs.edu.co | COL MONTESSORI BRITISH SCHOOL
+row 436 | administracion@mbs.edu.co | COL MONTESSORI BRITISH SCHOOL
+row 437 | calpulli93@gmail.com | INST PSICOPEDAG EL CALPULLI
+row 438 | camilotorres3@redp.edu.co | COLEGIO EXTERNADO NACIONAL CAMILO TORRES (IED)
+row 438 | extcamilotorres3@redp.edu.co | COLEGIO EXTERNADO NACIONAL CAMILO TORRES (IED)
+row 439 | caminodeilusiones1@hotmail.com | JARD INF CAMINO DE ILUSIONES
+row 439 | ajaimesfernandez@hotmail.com | JARD INF CAMINO DE ILUSIONES
+row 440 | caminosbonanza@hotmail.com | JARD INF PSICOPEDAG MIS TORTUGUITAS NINJA
+row 441 | campestremonteverde@redp.edu.co | COLEGIO CAMPESTRE MONTE VERDE (IED)
+row 442 | campoaltoeducacion@hotmail.com | COL CAMPO ALTO
+row 443 | carcaza42@yahoo.com | COL CARLOS CASTRO SAAVEDRA
+row 444 | cardenalpacelli@yahoo.com | COL CARDENAL PACELLI
+row 445 | carlosparis@tutopia.com | COL THOMAS JEFFERSON
+row 446 | carmen_pradista@hotmail.com | JARD INF LOS PEQUEÑOS PRADISTAS
+row 447 | carrucolrcr@hotmail.com | JARD INF CARRUSEL DE COLORES
+row 448 | cartagenal324@hotmail.com | JARD INF CARTAGENA DE INDIAS
+row 449 | casacentral24@yahoo.es | COL DE MARIA AUXILIADORA
+row 449 | admisiones@mauxicentral.edu.co | COL DE MARIA AUXILIADORA
+row 450 | casitadelsaber.99@hotmail.com | JARD INF MATERNAL LA CASITA DEL SABER
+row 451 | casitadesamy@hotmail.com | JARD INF LA CASITA DE SAMY
+row 451 | jilacasitadesamy123@hotmail.com | JARD INF LA CASITA DE SAMY
+row 452 | casitaencantada@gmail.com | LIC INF CASITA ENCANTADA
+row 453 | castilladeoro2008@hotmail.com | LIC CASTILLA DE ORO
+row 454 | cayisacosta@hotmail.com | LIC NSTRA SRA DE TORCOROMA
+row 454 | maelyga@yahoo.es | LIC NSTRA SRA DE TORCOROMA
+row 455 | ccocobo@hotmail.com | COL DE PROFESIONALIZACION TECNOLOGICA
+row 456 | ccocobo@hotmail.com | COL COLOMBO BOLIVIANO
+row 457 | ccoltayrona_28@hotmail.com | COL TAYRONA
+row 458 | cdccolparsanlucas@hotmail.com | COL PARROQ CONFRATERNIDAD DE LA DOCTRINA CRISTIANA
+row 460 | cdicrecer@hotmail.com | CENT DE DESARROLLO INFANTIL CRECER
+row 461 | ceaasc@hotmail.com | ACAD AMERICANA DE SISTEMAS Y COMERCIO
+row 462 | cebilbao@hotmail.com | JARD INF MALU Y YO
+row 463 | cedam@etb.net.co | COLEGIO BILINGÜE CEDAM
+row 464 | cedapltda@hotmail.com | COL CENT DE APLICACIÓN PEDAGOGICA (CEDAP)
+row 465 | institucional@calasanzbuenavista.edu.co | CENT EDUC DIST CALASANZ (BUENAVISTA)
+row 466 | cedconfederacions19@redp.edu.co | INST EDUC DIST CONFEDERACION BRISAS DEL DIAMANTE
+row 467 | cedscalas10@redp.edu.co | CENT EDUC SCALAS
+row 469 | cehuellitas@gmail.com | CENT DE ESTIMULACION PARA EL APRENDIZAJE
+row 470 | ceigbetty@hotmail.com | CENT EDUC INDIRA GANDHI
+row 471 | ceisbono@andinet.com | COL CENT DE INSTRUCCION SISTEMATIZADA CEIS
+row 472 | cel99@starmedia.com | CENT EDUC LIBERTAD
+row 473 | celandes@yahoo.com | CENT EDUC LOS ANDES
+row 474 | celestinfreinet25@hotmail.com | LIC PSICOPEDAG INF CELESTIN FREINET
+row 475 | celtecltda@tutopia.com | COL MAYPORE
+row 475 | colegiomaypore18a@hotmail.es | COL MAYPORE
+row 476 | celtriunfo@hotmail.com | COL EL TRIUNFO
+row 477 | cemidcolmd@colegiosminutodedios.edu.co | COL EL MINUTO DE DIOS
+row 477 | colegiominutobachillerato@yahoo.es | COL EL MINUTO DE DIOS
+row 478 | cemidminuto@hotmail.com | COL COOP MINUTO DE DIOS
+row 479 | cencabobachillerato@gmail.com | CENT DE CAPACITACION LTDA (CENCABO)
+row 479 | cencabo.bogota@gmail.com | CENT DE CAPACITACION LTDA (CENCABO)
+row 480 | cencomer@hotmail.com | CENT CIAL MADRE ELISA RONCALLO
+row 481 | cencosistemasdc@hotmail.com | COL CENCOSISTEMAS
+row 482 | cendespertar@hotmail.com | CENT DE ESTIMULACION TEMPRANA DESPERTAR
+row 482 | cendespertar.sisitente@hotmail.com | CENT DE ESTIMULACION TEMPRANA DESPERTAR
+row 483 | centrodonbosco@salesianosbogota.org | INST TEC IND CENTRO DON BOSCO
+row 484 | centroeducativoacf@hotmail.com | CENT EDUC A.C.F. JULIA RONCANCIO
+row 484 | acfbog@yahoo.com | CENT EDUC A.C.F. JULIA RONCANCIO
+row 485 | centroedulascolinas@yahoo.com | CENT EDUC LAS COLINAS
+row 486 | centroedusuramericano@yahoo.es | CENTRO EDUCATIVO SURAMERICANO
+row 487 | centromafalda@gmail.com | CENT DE EXPRESION ARTISTICA MAFALDA
+row 488 | centropanamericano09@yahoo.com | CENT PANAMERICANO DE CAPACITACION SEDE RESTREPO
+row 488 | ferve2000@hotmail.com | CENT PANAMERICANO DE CAPACITACION SEDE RESTREPO
+row 489 | centrosanjose1997@hotmail.com | COL CENT DE PROMOCION SAN JOSE
+row 490 | centrosantamaria84@hotmail.com | CENT SANTA MARIA
+row 491 | ceproeducar3@hotmail.com | CENT EDUC PROEDUCAR
+row 491 | proeducar3@hotmail.com | CENT EDUC PROEDUCAR
+row 493 | cesapez@yahoo.com | GIMN INF EL MUNDO DEL SABER
+row 494 | cesard5111@hotmail.com | COLEGIO MARIO LUIS RODRIGUEZ COBOS
+row 495 | cesar.umbacia@armada.mil.co | COL NAVAL SANTA FE DE BOGOTA
+row 495 | colnav2003@yahoo.es | COL NAVAL SANTA FE DE BOGOTA
+row 496 | cetemmisenanitos@hotmail.com | CENT ESTIMULACION TEMPRANA Y PREESC MIS PEQUEÑOS ENANITOS
+row 497 | ceucaristia@gmail.com | COL DE LA SANTISIMA EUCARISTIA
+row 498 | cfs1986@hotmail.com | COL FILADELFIA PARA SORDOS
+row 498 | pjones@cable.net.co | COL FILADELFIA PARA SORDOS
+row 499 | cgb@cgb.edu.co | COL GRAN BRETAÑA
+row 500 | chaparro151@starmedia.com | GUARD JARD INF LA CAJITA DE PANDORA
+row 501 | charlesbabbagge9@hotmail.com | COL CHARLES BABBAGGE
+row 502 | charlesdegaulle@hotmail.com | GIMN CHARLES DE GAULLE
+row 503 | charlesperrault@hotmail.com | JARD INF CHARLES PERRAULT
+row 504 | chavitos98@hotmail.com | JARD INF LOS CHAVITOS CREATIVOS
+row 505 | chcallita@gmail.com | SIN JARD INF SUEÑOS E ILUSIONES
+row 506 | chhjc@hotmail.com | JARD INF MIS PRIMEROS PASOS
+row 506 | jardinmisprimerospasos@yahoo.com | JARD INF MIS PRIMEROS PASOS
+row 507 | chikitikoos@hotmail.com | GIMN INF CHIKITIKOS LTDA
+row 508 | chiquimiel_co@yahoo.com | JARD INF CHIQUIMIEL
+row 509 | chiquinquira.mixto@gmail.com | COL DE NUESTRA SEÑORA DE CHIQUINQUIRA
+row 510 | cilogros@hotmail.com | CENT DE ESTIMULACION INFANTIL LOGROS
+row 511 | cincc2007@hotmail.com | COL INTEGRADO NUEVA COLOMBIA
+row 512 | ciudadmontes@gmail.com | JARD INF PREESC CIUDAD MONTES
+row 513 | cjkepler@hotmail.com | CENT JOHANN KEPLER
+row 513 | centrojk.edu@gmail.com | CENT JOHANN KEPLER
+row 513 | rosa.nino@coaspharma.com.co | CENT JOHANN KEPLER
+row 514 | cjohannkeplersuba@live.com | CENTRO JOHANN KEPLER
+row 515 | clajira95@hotmail.com | JARD INF RINCON ALEGRE
+row 516 | clara.contrerasq@etb.com.co | COL ALVARO CAMARGO DE LA TORRE E.T.B.
+row 517 | clarafey7@yahoo.com | INST CLARA FEY
+row 518 | claralu@007mundo.com | GIMN MODERNO SANTA MARGARITA
+row 518 | gimnasiomodernosantamargarita@hotmail.com | GIMN MODERNO SANTA MARGARITA
+row 519 | claringuca@hotmail.com | GIMNASIO MODELIA REAL
+row 520 | claudialindenibocachica@hotmail.com | GIMNASIO INFANTIL LOS NIÑOS DEL MAÑANA
+row 521 | clauslugu@hotmail.com | GIMN SAN VALERY
+row 522 | clicah@yahoo.ar | LIC CARRION
+row 523 | clp2013academico@gmail.com | COL LUIGI PIRANDELLO
+row 523 | clp.secretaria@gmail.com | COL LUIGI PIRANDELLO
+row 523 | academicaclp@gmail.com | COL LUIGI PIRANDELLO
+row 524 | cmartan@colegiocolombogales.edu.co | COL COLOMBO GALES
+row 525 | c_mayeutico@etb.net.co | INST MAYEUTICO
+row 525 | acony@hotmail.com | INST MAYEUTICO
+row 526 | cnacidosparatriunfarencristo@gmail.com | COLEGIO NACIDOS PARA TRIUNFAR EN CRISTO
+row 527 | cni@colegionuevainglaterra.edu.co | COL NUEVA INGLATERRA
+row 528 | coanes1@hotmail.com | COL ANDRES ESCOBAR
+row 529 | coclajes@hotmail.com | COL CLAUDIA JESUS
+row 529 | colegioclaudiajesus@hotmail.com | COL CLAUDIA JESUS
+row 530 | cocoal4@yahoo.es | COLEGIO NUEVA GENERACIÓN ALTAMIRA - CONGA
+row 531 | codisal5@hotmail.com | COL DIVINO SALVADOR
+row 532 | coexcul@etb.net.co | COL EXTERNADO CULTURAL
+row 533 | cojulopez@yahoo.es | COL JULIA LOPEZ MARTINEZ
+row 534 | coladnor@tutopia.com | COL ADVENTISTA DEL NORTE
+row 534 | naslycaraballo@gmail.com | COL ADVENTISTA DEL NORTE
+row 535 | colagustin_suba@hotmail.com | COL AGUSTINIANO SUBA
+row 536 | colalafas@yahoo.com | COL ALAFAS DEL NORTE
+row 537 | col_alegria@hotmail.com | COL NSTRA SRA DE LA ALEGRIA
+row 538 | colalexanderfleming@hotmail.com | COL ALEXANDER FLEMING
+row 539 | colaljar@yahoo.com | COL ALFONSO JARAMILLO
+row 540 | colamericano@yahoo.com | COL NUEVO COLOMBO AMERICANO
+row 540 | nrodriguez@cas.edu.co | COL NUEVO COLOMBO AMERICANO
+row 541 | col_antares@hotmail.com | COL ANTARES
+row 542 | col-arteaga-m@hotmail.com | COL ARTEAGA MUÑOZ
+row 542 | luisharteaga@yahoo.es | COL ARTEAGA MUÑOZ
+row 543 | col_asosiervas@hotmail.com | CENT EDUC ASOSIERVAS
+row 544 | colatabanzha@redp.edu.co | COLEGIO ATABANZHA (IED)
+row 544 | cedvalledecafam5@redp.edu.co | COLEGIO ATABANZHA (IED)
+row 545 | admisiones.colegiolausana@gmail.com | COL LAUSANA
+row 546 | colben6@yahoo.com | COL BENPOSTA NACION DE MUCHACHOS
+row 547 | colcalifornia@gmail.com | COL CALIFORNIA
+row 548 | colcalima@hotmail.com | COL CALIMA
+row 549 | iepcampohermosoeu@yahoo.com | COL CAMPO HERMOSO
+row 550 | colcandenueva@hotmail.com | COL CANDELARIA LA NVA
+row 550 | colcanu@yahoo.es | COL CANDELARIA LA NVA
+row 551 | colcarmelitanos@hotmail.com | COL NSTRA SRA DEL CARMEN
+row 552 | colcasablanca@hotmail.com | COL CASABLANCA
+row 553 | colcatdelasabana@yahoo.com | COL CATOLICO DE LA SABANA
+row 553 | colcat_rectoria@yahoo.com | COL CATOLICO DE LA SABANA
+row 554 | colchiquinquira@hotmail.com | COL DE NSTRA SRA DE CHIQUINQUIRA FEMENINO
+row 555 | colciudadpatiobonito@hotmail.com | COL CIUDAD PATIO BONITO
+row 557 | colcmbs@yahoo.es | COL MONSEÑOR BERNARDO SANCHEZ HNAS DE NSTRA SRA PAZ
+row 558 | colconsolbogota@yahoo.com | COL DE NSTRA SRA DE LA CONSOLACION
+row 559 | colcooptimiza@hotmail.com | COL COOP DE TIMIZA
+row 560 | colcristorey@gmail.com | COL CRISTO REY
+row 561 | coldanilocifuentes@yahoo.com | COL DANILO CIFUENTES
+row 562 | coldecali@yahoo.com | COL CIUDAD DE CALI
+row 563 | coldelareina@etb.net.co | COL DE LA REINA
+row 563 | colreinarectoria@yahoo.es | COL DE LA REINA
+row 564 | coldemag@coomagiscun.coop | COL COOP DEL MAGISTERIO DE CUNDINAMARCA
+row 564 | rectoria@coomagiscun.coop | COL COOP DEL MAGISTERIO DE CUNDINAMARCA
+row 565 | coldulmaria@hotmail.com | COL PEDAG DULCE MARIA
+row 565 | coldulmaria2@yahoo.es | COL PEDAG DULCE MARIA
+row 566 | colealas9@hotmail.com | COL ALAMEDA
+row 567 | asis.rectoria@colegiofervan.edu.co | COL FERVAN
+row 568 | colegio3@latino.net.co | COL BILING REINO UNIDO
+row 568 | ocaceres@hotmail.com | COL BILING REINO UNIDO
+row 568 | gyg18@hotmail.com | COL BILING REINO UNIDO
+row 569 | colegioalfonsolopezpumarejo@hotmail.com | COL ALFONSO LOPEZ PUMAREJO
+row 570 | colegio_antoniogranados@hotmail.com | COLEGIO ANTONIO GRANADOS
+row 571 | colegioarieldavid@hotmail.com | COL ARIEL DAVID
+row 572 | colegioateniense@yahoo.com | COL ATENIENSE (ANTES INST MODERNO ATHENAS)
+row 572 | coordinacionateniense@yahoo.es | COL ATENIENSE (ANTES INST MODERNO ATHENAS)
+row 573 | colegiobenedetti@hotmail.com | COL MARIO BENEDETTI
+row 574 | colegio.bolivariano@yahoo.com.co | COLEGIO BOLIVARIANO
+row 575 | colegiobritanico@hotmail.com | COL BRITANICO SEDE KENNEDY
+row 575 | colegiobritanicosedekennedy@yahoo.com | COL BRITANICO SEDE KENNEDY
+row 575 | c.britanico@hotmail.com | COL BRITANICO SEDE KENNEDY
+row 576 | colegiobucaramanga@gmail.com | NUEVO COL BUCARAMANGA
+row 577 | colegiocae@gmail.com | COL ADVENTISTA EMMANUEL
+row 578 | colegio@cafam.com.co | COL CAFAM
+row 579 | colegiocairt@gmail.com | COLEGIO INTERNACIONAL CAMINO A LA CIMA
+row 579 | colegiocairt@hotmail.com | COLEGIO INTERNACIONAL CAMINO A LA CIMA
+row 580 | colegiocalasanz@ccb.edu.co | COL CALASANZ
+row 580 | rectoria@ccb.edu.co | COL CALASANZ
+row 581 | colegiocaldasholguin@tutopia.com | COL CALDAS HOLGUIN
+row 582 | colegiocapacitacion2000@yahoo.es | COL CAPACITACION 2000
+row 583 | colegiocardenalsancha@yahoo.es | COL CARDENAL SANCHA
+row 583 | secretaria@colegiocardenalsancha.edu.co | COL CARDENAL SANCHA
+row 584 | colegiocristianodecolombia@gmail.com | COL CARLOS V
+row 585 | colegiocarmelobog@gmail.com | COL EL CARMELO
+row 585 | colegiocarmelo@etb.net.co | COL EL CARMELO
+row 586 | colegioCEIA@gmail.com | C.E. INTEGRAL ADONAI
+row 587 | colegio.CEIC@colsubsidio.com | COLEGIO COLSUBSIDIO CIUDADELA
+row 587 | colegioceicciudadela.secretariaacademica@colsubsidio.com | COLEGIO COLSUBSIDIO CIUDADELA
+row 588 | colegioceicnorte.secretariaacademica@colsubsidio.com | COLEGIO COLSUBSIDIO NORTE
+row 588 | colegio.ceicnorte@colsubsidio.com | COLEGIO COLSUBSIDIO NORTE
+row 589 | colegio.censp@hotmail.com | CENT EDUC DE NSTRA SRA DE LA PAZ
+row 589 | censpaz@hotmail.com | CENT EDUC DE NSTRA SRA DE LA PAZ
+row 590 | colegiocentrocultural@hotmail.com | COL CENTRO CULTURAL
+row 591 | colegio_chambers@hotmail.com | COL CHAMBERS
+row 592 | colegio.chicala@colsubsidio.com | COLEGIO COLSUBSIDIO CHICALÁ
+row 592 | ColegioChicala.SecretariaAcademica@colsubsidio.com | COLEGIO COLSUBSIDIO CHICALÁ
+row 593 | colegiocien@hotmail.com | CENT DE INTEGRACION EDUCACION DEL NORTE (CIEN )
+row 594 | colegiocies@cies.edu.co | COLEGIO CIES
+row 595 | info@loscerros.edu.co | GIMNASIO DE LOS CERROS
+row 596 | colegiociudaddeloscerroseu@yahoo.es | COL CIUDAD DE LOS CERROS
+row 597 | colegioclavedesol@hotmail.com | COL CLAVE DE SOL
+row 598 | colegio_cofra2005@hotmail.com | COL COFRATERNIDAD DE SAN FERNANDO
+row 599 | colegiocolombociencias@hotmail.com | COL COLOMBO CIENCIAS
+row 600 | colegiocomunalorquideas@hotmail.com | COL COMUNAL LAS ORQUIDEAS
+row 601 | colegioconal@yahoo.es | COL DE LA COOP INTEGRAL DE TRANS LA NACIONAL (COONAL)
+row 602 | colegio_conusan@yahoo.com | COL NUEVO SAN ANDRES
+row 603 | colegiocooperativosanblas@hotmail.com | COL COOP COMUNAL SAN BLAS
+row 604 | colegio_copes@hotmail.com | COL PEDAG DEL ESPIRITU SANTO COPES
+row 605 | colegiocrecer@hotmail.com | COL INF PSICOPEDAGOGICO CRECER
+row 606 | colegiocristianoelohim@yahoo.com | COL CRISTIANO ELOHIM
+row 607 | colegiodelasmercedes@hotmail.com | COL DE LAS MERCEDES
+row 608 | colegiodelosangelesbogota@gmail.com | COL DE LOS ANGELES
+row 609 | colegiodiegoandres@hotmail.com | COL DIEGO ANDRES
+row 609 | colegiodiegoandres@gmail.com | COL DIEGO ANDRES
+row 610 | colegiodonalhoward@hotmail.com | COL. DONALD HOWARD
+row 611 | colegioeduardoc@yahoo.es | COLEGIO INTEGRADO EDUARDO CABALLERO CALDERON
+row 612 | colegio.elbosque@unbosque.edu.co | COL BILING DE LA UNIVERSIDAD DEL BOSQUE
+row 613 | colegioelduquederivas@gmail.com | COL EL DUQUE DE RIVAS
+row 614 | colegioelparaiso1988@hotmail.com | COL EL PARAISO
+row 614 | aura-cely@hotmail.com | COL EL PARAISO
+row 615 | colegioernestovidales@hotmail.com | COL INTEGRAL ERVID
+row 616 | colegio_evalenzuela@hotmail.com | COL ELOY VALENZUELA
+row 617 | colegio@fbscgr.gov.co | COL PARA HIJOS EMPLEADOS CONTRALORIA GRAL REP (COTRANAL)
+row 617 | ldiaz@fbscgr.gov.co | COL PARA HIJOS EMPLEADOS CONTRALORIA GRAL REP (COTRANAL)
+row 618 | colegiofransnavondelrosario@hotmail.com | COL FRANSNAVON DEL ROSARIO
+row 619 | colegio_fundacionsantamaria@hotmail.com | COL FUND SANTA MARIA
+row 620 | colegio@gimfem.co | GIMN FEMENINO
+row 620 | guadalupe.ai@gimfem.co | GIMN FEMENINO
+row 621 | colegiogimnasiososiego@hotmail.com | COL GIMN SOSIEGO
+row 622 | colegiogns@hotmail.com | GIMN CAMPESTRE BETH-SHALOM (ANTIGUO EL REDIL)
+row 622 | info@fundacionbethshalom.edu.co | GIMN CAMPESTRE BETH-SHALOM (ANTIGUO EL REDIL)
+row 622 | gimnasioculturalsantarita@hotmail.com | GIMN CAMPESTRE BETH-SHALOM (ANTIGUO EL REDIL)
+row 623 | colegiogustavoadolfo@hotmail.com | INST GUSTAVO ADOLFO BECQUER
+row 624 | colegiogustavorojasp@hotmail.com | COL GUSTAVO ROJAS PINILLA
+row 625 | colegioharvard@gmail.com | COL HARVARD
+row 626 | colegiohb@hotmail.com | COL HERMANOS BELTRAN
+row 626 | colegiohbeltran@yahoo.com | COL HERMANOS BELTRAN
+row 627 | colegio@helvetia.edu.co | COL HELVETIA
+row 628 | colegio_howard@yahoo.es | COL HOWARD GARDNER
+row 629 | colegiohumanistico@hotmail.com | COL HUMANISTICO
+row 630 | colegioices@gmail.com | INST CERROS DEL SUR ICES
+row 631 | colegioinetec@yahoo.com | INETEC
+row 632 | colegiointegracionluzyvida@hotmail.com | COL DE INTEGRACION ESCOLAR LUZ Y VIDA
+row 633 | colegiointernacional2011@gmail.com | COL INTERNACIONAL DE BOGOTA
+row 634 | colegioipag@gmail.com | INST DE PEDAG AUTOACTIVA DE GRUPOS (IPAG)
+row 635 | colegioisabelita@hotmail.com | COL ISABELITA TEJADA
+row 636 | colegioitec@hotmail.com | COL ITEC
+row 637 | colegiojazmin@hotmail.com | COL JAZMIN OCCIDENTAL
+row 638 | colegio_jjvargas@hotmail.com | COL JOSE JOAQUIN VARGAS
+row 639 | colegiojonathanswift@yahoo.com | COL JONATHAN SWIFT
+row 640 | colegio@jordandesajonia.edu.co | COL JORDAN DE SAJONIA
+row 641 | colegiojosedavidguarin@hotmail.com | COL JOSE DAVID GUARIN
+row 642 | colegiojoseortegaygasset@hotmail.com | COL JOSE ORTEGA Y GASSET
+row 643 | colegiojoseprudenciopadilla@gmail.com | COL JOSE PRUDENCIO PADILLA
+row 644 | colegio_juventud@hotmail.com | COL JUVENTUD
+row 645 | colegiokabod@hotmail.com | COL CRISTIANO KABOD
+row 646 | colegiokapeirot@yahoo.com | COL KAPEIROT
+row 646 | kapeirotadmisiones@gmail.com | COL KAPEIROT
+row 647 | colegio_lalg@hotmail.com | LIC ADOLFO LEON GOMEZ
+row 648 | colegiolasalette@hotmail.com | COL NSTRA SRA DE LA SALETTE
+row 649 | colegio.lasmercedes@colsubsidio.com | CENT EDUC DIST COLSUBSIDIO LAS MERCEDES
+row 650 | colegioleon13@sdbcob.org | COL SALESIANO DE LEON XIII
+row 651 | colegioliceoelencuentro@hotmail.com | LIC EL ENCUENTRO
+row 652 | colegioliceoreynel@hotmail.com | LIC REYNEL
+row 653 | colegiomariabelen@yahoo.es | MARIA BELEN DE SAN JOSE
+row 654 | colegiomayordeengativa@hotmail.com | COLEGIO MAYOR DE ENGATIVA
+row 654 | col.mengativa@hotmail.com | COLEGIO MAYOR DE ENGATIVA
+row 655 | colegiomayordegales@hotmail.com | COL MAYOR DE GALES
+row 656 | colegiomi2hogar@hotmail.com | COL MI SEGUNDO HOGAR
+row 657 | colegiomilitarantoniasantosbta@yahoo.es | COLEGIO MILITAR ANTONIA SANTOS
+row 658 | colegiomiscorderitos@yahoo.com | COL CRISTIANO LA REFORMA MIS CORDERITOS
+row 659 | colegiomixtoltda@hotmail.com | COLEGIO MIXTO CIUDADANOS DEL FUTURO SAS
+row 660 | colegiomixtovillacarolina@yahoo.es | COL MIX VILLA CAROLINA
+row 661 | colegiomonjalboni@hotmail.com | COL PSICOPEDAG MONSEÑOR JAIME ALBERTO BONILLA NIETO
+row 662 | colegiomutis@hotmail.com | COL MAYOR JOSE CELESTINO MUTIS
+row 662 | manueljbernal@hotmail.com | COL MAYOR JOSE CELESTINO MUTIS
+row 662 | prefectomutis@hotmail.com | COL MAYOR JOSE CELESTINO MUTIS
+row 663 | colegionazareth61@gmail.com | COL HOGAR DE NAZARETH
+row 663 | academicochn2012@gmail.com | COL HOGAR DE NAZARETH
+row 664 | colegio_ntra_sra_delapaz@hotmail.com | COL NSTRA SRA DE LA PAZ
+row 665 | colegionuevomilenio2014@gmail.com | COLEGIO NUEVO MILENIO
+row 666 | colegionumeriano@hotmail.com | COL MARCO AURELIO NUMERIANO
+row 667 | colegiopastorcitosdefatima@yahoo.es | COL PASTORCITOS DE FATIMA
+row 668 | colegiopedagogicoalborada@hotmail.com | COL PEDAG ALBORADA
+row 669 | colegiopedrogual@gmail.com | COL PEDRO GUAL
+row 670 | colegiopensamiento@gmail.com | COLEGIO PERSONALIZADO PENSAMIENTO
+row 671 | colegiophillippecousteau@hotmail.com | COL PHILLIPPE COUSTEAU
+row 672 | colegiopierre@yahoo.com | COL PIERRE DE FERMAT
+row 672 | malunovoa@yahoo.com | COL PIERRE DE FERMAT
+row 673 | colegiopinos@hotmail.com | COLEGIO CAMPESTRE LOS PINOS
+row 674 | colegiopioxjp@hotmail.com | COL PIO X
+row 675 | colegioprincipedepaz@gmail.com | COL PRINCIPE DE PAZ
+row 676 | colegiorafaelg@007mundo.com | COL RAFAEL GOBERNA II SEDE
+row 677 | colegiorafaelmaya@hotmail.com | INST CULT RAFAEL MAYA
+row 678 | colegiorealdebogota@hotmail.com | COL REAL DE BOGOTA
+row 679 | colegiorealdecolombia2010@hotmail.com | COL REAL DE COLOMBIA
+row 680 | colegiorealmajestad@hotmail.com | COLEGIO REAL MAJESTAD
+row 681 | colegiorembrand@yahoo.com | COL REMBRANDT
+row 682 | colegioreuven@yahoo.com | COL ESTRADA DE MARIA AUXILIADORA
+row 683 | colegiorichadwagner@hotmail.com | COL RICHARD WAGNER
+row 684 | colegioromelvelasco@hotmail.com | COL ROMEL VELASCO
+row 685 | colegioromulogallegos@hotmail.com | COL ROMULO GALLEGOS
+row 686 | colegiosabiduriadelfuturo@gmail.com | COLEGIO SABIDURIA DEL FUTURO
+row 687 | colegiosananselmo2014@gmail.com | COLEGIO SAN ANSELMO
+row 688 | colegiosan-jorge@hotmail.com | COLEGIO SANTA JUANA DE CHANTAL
+row 689 | csjasisrectoria@gmail.com | COL SAN JOSE
+row 690 | colegiosanjuanbosco2011@gmail.com | COL SAN JUAN BOSCO
+row 690 | colboscoindicadores@hotmail.com | COL SAN JUAN BOSCO
+row 691 | colegiosanjuanviateh@hotmail.com | COL SAN JUAN VIANETH
+row 692 | colegiosanmartin@sanmartin.edu.co | COL FUND SAN MARTIN
+row 693 | colegiosanmateosscc@hotmail.com | COLEGIO SAN DAMIAN
+row 694 | colegiosanpedroclaver@yahoo.com | COL PARROQ SAN PEDRO CLAVER
+row 694 | colegioparroquialspc@yahoo.com | COL PARROQ SAN PEDRO CLAVER
+row 695 | colegiosansebastian@gmail.com | PSICOPEDAG SAN SEBASTIAN
+row 696 | colegiosantaana@hotmail.com | COL SANTA ANA
+row 697 | colegiosantaangelamerici@tutopia.com | COL SANTA ANGELA MERICI
+row 697 | col.sam@hotmail.com | COL SANTA ANGELA MERICI
+row 698 | colegiosantaisavirrey@hotmail.com | COL SANTA ISABEL DEL VIRREY
+row 699 | colegiosantisimorosario2013@gmail.com | COL DEL SANTISIMO ROSARIO
+row 699 | carjutopin2010@hotmail.com | COL DEL SANTISIMO ROSARIO
+row 700 | colegio@santotomas.edu.co | COL SANTO TOMAS DE AQUINO
+row 701 | colegiosigloxxi@hotmail.com | COL SIGLO XXI
+row 702 | colegiostacatalina2009@hotmail.com | GIMN JUVENIL SANTA CATALINA
+row 703 | colegiosuperiordepalermo@gmail.com | COLEGIO SUPERIOR DE PALERMO
+row 704 | colegiosuperiordepalermo@gmail.com | COLEGIO SUPERIOR PALERMO SANTA ISABEL
+row 705 | colegio.tecnico@ecci.edu.co | COL TEC DE LA ESC COLOMBIANA DE CARRERAS INDISTRIAL ECCI
+row 706 | colegiotomasalvaedison@etb.com.co | COL TOMAS ALVA EDISON
+row 707 | colegio.torquigua@colsubsidio.com | CENT EDUC DIST COLSUBSIDIO TORQUIGUA
+row 708 | colegiotriangulosedepatiobonito@yahoo.com | COL TRIANGULO PATIO BONITO
+row 709 | admisiones_colegio@unilibre.edu.co | COLEGIO DE LA UNIVERSIDAD LIBRE
+row 710 | colegio@unilatina.edu.co | COLEGIO UNILATINA
+row 711 | colegiovillahermosa@hotmail.com | COL VILLA HERMOSA
+row 712 | colegiowesleyano@gmail.com | COL WESLEYANO DEL NORTE
+row 713 | coleidicgcc@hotmail.com | INST DE INTEGRACION CULTURAL IDIC
+row 714 | colemmanuel@hotmail.com | COLEGIO EMANUEL RUBIANO
+row 715 | colernestoguhl@hotmail.es | COLEGIO ERNESTO GUHL
+row 715 | liceorectoria@yahoo.es | COLEGIO ERNESTO GUHL
+row 716 | colesclavas@colegioesclavas.edu.co | COL ESCLAVAS SGDO CORAZON DE JESUS
+row 717 | colescoloniaescola1@redp.edu.co | COLEGIO USAQUEN (IED)
+row 718 | colescsanfra@yahoo.es | COL COLONIA ESC DE SAN FRANCISCO
+row 719 | Colesman77@hotmail.com | COL LA ESPERANZA DEL MAÑANA
+row 720 | colestanciabosa@hotmail.com | COL ESTANCIA DE BOSA
+row 721 | coleucaristicomercedario@gmail.com | COL EUCARISTICO MERCEDARIO
+row 722 | colfandes@hotmail.com | INST PSICOPEDAG FLANDES
+row 723 | colfarina@hotmail.com | COL GIOVANNI ANTONIO FARINA
+row 724 | colferias@hotmail.com | COL DE LA PRESENTACION LAS FERIAS
+row 725 | colfiladelfia@yahoo.com | COL FILADELFIA
+row 726 | col_genesaret@hotmail.com | COL INF GENESARET (ANTES JARDIN INFANTIL MUÑEQUITOS DE RESORTE)
+row 727 | COL_GIMNASIO_ROMANOMIXTO@HOTMAIL.COM | COL GIMN ROMANO MIXTO
+row 728 | Colglorianancy@hotmail.com | GIMNASIO MODERNO ESDRA
+row 729 | colgraciayamor@gmail.com | COL CRISTIANO GRACIA Y AMOR
+row 729 | secr.graciayamor@gmail.com | COL CRISTIANO GRACIA Y AMOR
+row 730 | colhdm@hotmail.com | COL DE LAS HIJAS DE MARIA DE LAS ESCLAVAS
+row 731 | colhorizonte@hotmail.es | COLEGIO HORIZONTE LUZ Y VIDA
+row 732 | colibertador@hotmail.com | COL CLARETIANO EL LIBERTADOR
+row 732 | colibertador@yahoo.com | COL CLARETIANO EL LIBERTADOR
+row 733 | colideologicocre@gmail.com | INST IDEOLOGICO CREATIVO
+row 734 | colinglarealcam@hotmail.com | COL INGLATERRA REAL
+row 735 | colinglarealcha@etb.net.co | COLEGIO INGLATERRA REAL DE CHAPINERO
+row 735 | colinglarealcha@hotmail.com | COLEGIO INGLATERRA REAL DE CHAPINERO
+row 736 | col.inter@hotmail.com | COL INTERAMERICANO
+row 738 | colisba@hotmail.com | INST SAN BASILIO
+row 739 | colisba@hotmail.com | CENTRO DE ESTUDIOS SAN BASILIO
+row 739 | centrodeestudiossanbasilio@gmail.com | CENTRO DE ESTUDIOS SAN BASILIO
+row 740 | coljjcastromz@yahoo.es | COL JOSE JOAQUIN CASTRO MARTINEZ
+row 740 | info@liceodecolombia.edu.co | COL JOSE JOAQUIN CASTRO MARTINEZ
+row 741 | coljmvyv@gmail.com | COL JOSE MARIA VERGARA Y VERGARA
+row 741 | coldiruraljosecelestinomutis@gmail.com | COL JOSE MARIA VERGARA Y VERGARA
+row 742 | coljosejaimerojas@redp.edu.co | COLEGIO JOSE JAIME ROJAS (IED)
+row 744 | coljuanrulfo@yahoo.com | COL JUAN RULFO
+row 745 | collaesperanza7@redp.edu.co | CENT EDUC DIST CAFAM LA ESPERANZA
+row 746 | collalibertadsanti7@redp.edu.co | CENT EDUC DIST LA LIBERTAD - SANTIAGO DE LAS ATALAYAS
+row 747 | collazarillo@hotmail.com | COL LAZARILLO DE TORMES
+row 748 | col_liceoculturaldelnorte@yahoo.com | LIC CULT DEL NORTE
+row 749 | colmacco@yahoo.com | COL MIGUEL ANTONIO CARO
+row 749 | rectoria@colmac.edu.co | COL MIGUEL ANTONIO CARO
+row 750 | colmacla@hotmail.com | COL MAYOR DEL CLARET
+row 750 | maliper2@gmail.com | COL MAYOR DEL CLARET
+row 751 | colmadreadelaFMI@hotmail.com | COL MADRE ADELA HNAS MARIANISTAS
+row 752 | colmarianitas@hotmail.com | COL SANTA MARIANA DE JESUS
+row 752 | colmarianitasbogota@hotmail.com | COL SANTA MARIANA DE JESUS
+row 753 | colmariapaz@yahoo.com | COL PSICOPEDAG MARIA PAZ
+row 754 | colmariecurie@hotmail.com | COL PSICOPEDAG MARIE CURIE
+row 755 | colmarillac@outlook.com | COL MARILLAC
+row 756 | colmarmercedcarranza@redp.edu.co | COLEGIO MARIA MERCEDES CARRANZA (IED)
+row 757 | colmarruecosymolinos@gmail.com | LIC LUIS CARDONA CARVAJAL
+row 758 | colmayorquiroga@etb.net.co | COL MAYOR DEL QUIROGA (TALLER INF QUIROGA)
+row 758 | colmacla@hotmail.com | COL MAYOR DEL QUIROGA (TALLER INF QUIROGA)
+row 759 | colmelanieklein@hotmail.com | JARD INF MELANIE KLEIN
+row 760 | colmilitarnarino@yahoo.es | COL MILIT ANTONIO NARIÑO
+row 761 | colmiprimeraformacion@hotmail.com | COL MI PRIMERA FORMACION
+row 762 | colmixto@yahoo.es | COLEGIO INTEGRACION MODERNA
+row 763 | colmmatilde@starmedia.com | COL MADRE MATILDE
+row 764 | colmodernengativa@hotmail.com | COL MODERNO ENGATIVA
+row 764 | colmoderenga@hotmail.com | COL MODERNO ENGATIVA
+row 765 | colmodernoalmirante@hotmail.com | COL MODERNO ALMIRANTE
+row 766 | colmodernoamericano@yahoo.com.mx | COL MODERNO AMERICANO
+row 767 | colmonterrey@hotmail.com | COL MONTERREY
+row 768 | colmontessori@uol.com.co | COL MONTESSORI DE NORMANDIA
+row 768 | colmontessori2@hotmail.com | COL MONTESSORI DE NORMANDIA
+row 769 | colmpaulam@gmail.com | COL MADRE PAULA MONTAL
+row 770 | colmse@hotmail.com | LIC MODERNO SANTA EMILIA
+row 771 | colneil@hotmail.com | COL NEIL ARMSTRONG
+row 772 | colner-2000@hotmail.com | LICEO PSICOPEDAG NUEVA ERA
+row 773 | colnesacademica@hotmail.com | COL LA NUEVA ESTANCIA
+row 773 | nvaestancia@hotmail.com | COL LA NUEVA ESTANCIA
+row 774 | colnssalinas@hotmail.com | COL NSTRA SRA DE LA SALINA
+row 775 | colntrasradelamparo@hotmail.com | COL NSTRA SRA DEL AMPARO
+row 775 | colntrasradelamparo025@hotmail.com | COL NSTRA SRA DEL AMPARO
+row 776 | col_nuestraseoradeloreto@hotmail.com | COL NSTRA SRA DE LORETO
+row 777 | colnuevacolgrande@hotmail.com | COL NUEVA COLOMBIA GRANDE
+row 778 | colnuevavida111@hotmail.com | COL NUEVA VIDA CIUDAD BOLIVAR
+row 779 | colnuevayork@colomsat.net.co | COL NUEVA YORK E.U.
+row 779 | lbarrera@colegionuevayork.edu.co | COL NUEVA YORK E.U.
+row 780 | colnvacandelaria2007@yahoo.es | COL NUEVA CANDELARIA
+row 781 | coloaustral@hotmail.com | GIMN COLOMBO AUSTRALIANO
+row 781 | coloaustral@yahoo.com | GIMN COLOMBO AUSTRALIANO
+row 782 | colombo3@hotmail.com | COL COLOMBO ESPAÑOL
+row 783 | colombo_andino@hotmail.com | GIMN COLOMBO ANDINO
+row 784 | colombobrighton@hotmail.com | COL COLOMBO BRIGHTON
+row 786 | colomboint@hotmail.com | COL COLOMBO INTERNACIONAL ACOINPREV
+row 787 | colorincoloran@yahoo.com | JARD INF Y GUARD COLORIN COLORAN
+row 788 | colorines@hotmail.com | JARD INF COLORINES DE BOLIVIA
+row 789 | col_p_americanodelsur@yahoo.com | COL PSICOPEDAG AMERICANO DEL SUR
+row 790 | colpam@hotmail.com | COL SUR ORIENTAL PANAMERICANO
+row 791 | colparis@hotmail.com | LICEO MODERNO GRAN PARIS
+row 792 | colparrincon@hotmail.com | COL PARROQ RINCON DE SUBA
+row 793 | colparroque@hotmail.com | COL PARROQ SAN ROQUE
+row 794 | colparroquialnuestrasra@yahoo.es | COL PARROQ DE NSTRA SEÑORA
+row 794 | yolis1210@yahoo.es | COL PARROQ DE NSTRA SEÑORA
+row 795 | colparroquialsanluisgonzaga@gmail.com | COL PARROQ SAN LUIS GONZAGA
+row 795 | mariaro087@hotmail.com | COL PARROQ SAN LUIS GONZAGA
+row 796 | colparrsanignaciodeloyola@gmail.com | INST SAN IGNACIO DE LOYOLA
+row 797 | colparsjbs@cable.net.co | COL PARROQ SAN JUAN BAUTISTA DE LA SALLE
+row 797 | iedcolombiaviv@redp.edu.co | COL PARROQ SAN JUAN BAUTISTA DE LA SALLE
+row 798 | colpascoli@hotmail.com | COL GIOVANNI PASCOLI (ANTIGUO COL NSTRA SRA DE LOS DOLORES)
+row 799 | colpilarsur@gmail.com | COL DE NSTRA SRA DEL PILAR SUR
+row 800 | colpontevedra@hotmail.com | COL Y JARD INF MI EDAD FELIZ
+row 801 | colprado@007mundo.com | COL EL PRADO
+row 802 | colpresentacionfatima@hotmail.com | COL DE LA PRESENTACION DE FATIMA
+row 802 | coprefarectoria@yahoo.com | COL DE LA PRESENTACION DE FATIMA
+row 803 | colpsicoarnoldgesell@hotmail.com | COL PSICOPEDAG ARNOLD GESELL
+row 804 | colrafael@hotmail.com | COL SAN RAFAEL II SEDE
+row 805 | colrafa@gmail.com | COL RAFAEL MARIA CARRASQUILLA
+row 806 | col.realatino@outlook.com | COLEGIO REAL LATINO
+row 807 | colricaurtebosa@yahoo.es | COL ANTONIO RICAURTE DE CIUDAD PIAMONTE
+row 808 | colrobertowen@yahoo.com | COL DE ADMON ROBERT OWEN
+row 809 | col-rosamytica1@hotmail.com | COL ROSA MYSTICA
+row 810 | col.rosario@hotmail.com | COL NTRA SRA DEL ROSARIO DE SAN CIPRIANO
+row 811 | colegiolasabiduria@hotmail.com | COL PSICOPEDAG LA SABIDURIA
+row 812 | colsais@hotmail.com | COL SAN ISIDRO
+row 813 | colsajupa@hotmail.com | COL SAN JUAN DE LOS PASTOS
+row 814 | colsalle@colsalle.edu.co | COL DE LA SALLE
+row 814 | rectoria@colsalle.edu.co | COL DE LA SALLE
+row 815 | colsamapa@hotmail.com | COL SANTA MARIA DE LA PAZ
+row 816 | colsam@hotmail.com | COL DE SAN ALBERTO MAGNO
+row 817 | col.sanangel@gmail.com | COLEGIO SAN ANGEL
+row 818 | colsanbonifacio@hotmail.com | COL SAN BONIFACIO
+row 819 | colsancayetano4@redp.edu.co | COLEGIO SAN CAYETANO (IED)
+row 820 | col_sanfrancisco@hotmail.com | COLEGIO ANEXO SAN FRANCISCO DE ASIS
+row 821 | colsanjeromiani@gmail.com | INSTITUCION EDUCATIVA SAN JERONIMO MIANI
+row 821 | colsanjeromiani@yahoo.com.mx | INSTITUCION EDUCATIVA SAN JERONIMO MIANI
+row 821 | wiferes@gmail.com | INSTITUCION EDUCATIVA SAN JERONIMO MIANI
+row 822 | colsanjuandelacruz@hotmail.com | COL PARROQ SAN JUAN DE LA CRUZ
+row 822 | colsanjuandelacruzc@gmail.com | COL PARROQ SAN JUAN DE LA CRUZ
+row 823 | colsanmateo21@yahoo.es | COL SAN MATEO SUR ORIENTAL
+row 824 | colsantacatalinaso@gmail.com | COL SANTA CATALINA DEL SUR ORIENTE
+row 825 | colsantacecilia@yahoo.es | COL SANTA CECILIA
+row 826 | colsantaclara13@yahoo.com | COL SANTA CLARA
+row 827 | colsantalibrada@yahoo.com | COL SANTA LIBRADA
+row 828 | col.santander@hotmail.com | GIMN SANTANDER
+row 828 | Gimsanco@yahoo.com | GIMN SANTANDER
+row 829 | colsantarosadelima@hotmail.com | COL SANTA ROSA DE LIMA
+row 830 | colsantasoledad@starmedia.com | COL MARIA SANTA SOLEDAD
+row 831 | colsantiagodecompostella@gmail.com | COLEGIO INSTITUTO SANTIAGO DE COMPOSTELA
+row 832 | colsantisimo@hotmail.com | COL DEL SANTISIMO SACRAMENTO
+row 833 | colsa@uol.com.co | COL SANTIAGO ALBERIONE
+row 833 | nohora.rodriguez@gmail.com | COL SANTIAGO ALBERIONE
+row 834 | colses@andinet.com | COL SEMINARIO ESPIRITU SANTO DE SUBA
+row 835 | colsgh@gmail.com | COL SAN GREGORIO HERNANDEZ
+row 837 | colsih@etb.net.co | COL SANTA ISABEL DE HUNGRIA
+row 838 | colsjoaquin@yahoo.es | COL SAN JOAQUIN NTE
+row 839 | solesdelsaber10@hotmail.com | COL SOLES DEL SABER
+row 840 | colsumapafel@hotmail.com | COL SUMAPAZ
+row 841 | colsuperior@hotmail.com | COL SUPERIOR DE OCCIDENTE
+row 841 | secretariacso@hotmail.com | COL SUPERIOR DE OCCIDENTE
+row 842 | coltecnologico@yahoo.com | COL TECNOLOGICO DE SUBA
+row 843 | coltintalito8@redp.edu.co | CENT EDUC DIST HERNANDO DURAN DUSAN
+row 844 | colurapanes@hotmail.com | COL URAPANES
+row 845 | Colvanleeuwenhoek@hotmail.com | COL VAN LEEUWENHOEK
+row 846 | colventiunangeles11@redp.edu.co | COLEGIO VENTIUN ANGELES (IED)
+row 847 | colvillagaitana@hotmail.com | COL LA VILLA DE LA GAITANA
+row 848 | colvillamagdala@etb.net.co | COL VILLA MAGDALA
+row 848 | colvillamagdala@yahoo.es | COL VILLA MAGDALA
+row 849 | colvillaverde@hotmail.com | COL PSICOPEDAG VILLAVERDES
+row 850 | colvimar@yahoo.es | COL VIÑA DEL MAR
+row 851 | colvipe@gmail.com | COL DE FORMACION INTEGRAL VIRGEN DE LA PEÑA
+row 852 | colvomundo@hotmail.com | COL NUEVO MUNDO
+row 853 | colyermo@yahoo.es | COL YERMO Y PARRES
+row 854 | comariateresasc@yahoo.com | COL MARIA TERESA
+row 855 | comencemosavivir@hotmail.com | JARD INF COMENCEMOS A VIVIR
+row 856 | comisibol@paginasamarillas.com | COL MILIT SIMON BOLIVAR
+row 857 | comunicaciones@gimnasiomoderno.edu.co | GIMN MODERNO
+row 858 | con5entidos@hotmail.com | JARD INF CON 5 ENTIDOS
+row 859 | condemarin1967@hotmail.com | PREESC PSICOPEDAG CONDEMARIN
+row 860 | condemarin1967@hotmail.com | GIMNASIO MABEL CONDEMARIN
+row 861 | conquistadores@misioncolombia.com | LICEO INTEGRAL CONQUISTADORES
+row 862 | consfu@hotmail.com | GIMN INF MI PRIMERA U
+row 863 | construgepetto@hotmail.com | JARDIN INFANTIL CONSTRUYENDO CON GEPETTO
+row 864 | consuelobernal1@hotmail.com | JARD INF Y GUARD BETANIA
+row 867 | contacto@colegionai.edu.co | COL NUEVA ALIANZA INTEGRAL
+row 867 | secretaria@colegionai.edu.co | COL NUEVA ALIANZA INTEGRAL
+row 868 | contacto@colegioprovinma.edu.co | COL PROVINMA
+row 868 | provinma@etb.net.co | COL PROVINMA
+row 868 | noprovi@hotmail.com | COL PROVINMA
+row 869 | contacto@colegioretos.edu.co | COLEGIO RETOS
+row 870 | contacto@colegiosanalejo.edu.co | COLEGIO SAN ALEJO
+row 870 | colegiosanalejo@hotmail.com | COLEGIO SAN ALEJO
+row 871 | contacto@cristoreybogota.edu.co | COLEGIO CRISTO REY BOGOTA
+row 872 | olposada@hotmail.com | GIMN SANTA CRISTINA DE TOSCANA
+row 873 | cooperativolosalamos@hotmail.com | COL COOP DE LOS ALAMOS
+row 874 | cooptabora@andinet.com | COL COOP COMUNAL TABORA
+row 875 | coordinacioncah2013@gmail.com | COL ALEXANDER HUMBOLDT
+row 876 | coordinacion@colegiomonterrosales.co | COLEGIO MONTERROSALES
+row 876 | direccion@colegiomonterrosales.co | COLEGIO MONTERROSALES
+row 877 | coordinacionmicroempresarial2011@hotmail.com | CENTRO EDUCATIVO MICROEMPRESARIAL RAFAEL NUÑEZ
+row 878 | coordinacionmipatocuacua@hotmail.com | JARD INF MI PATO CUA CUA
+row 878 | mipatocuacua@hotmail.com | JARD INF MI PATO CUA CUA
+row 879 | coordinacionprocesos@colegiomonterrosales.edu.co | COLEGIO MONTEHELENA
+row 880 | coordinacion@showplace.com.co | JARD INF PACO Y TUTI
+row 880 | jardin@showplace.com.co | JARD INF PACO Y TUTI
+row 881 | copaval@etb.net.co | COL PARROQ NSTRA SRA DE LA VALVANERA
+row 881 | copaval2011@gmail.com | COL PARROQ NSTRA SRA DE LA VALVANERA
+row 882 | copesal@hotmail.com | INST COPESAL
+row 882 | copesal@gmail.com | INST COPESAL
+row 883 | cornoreal@starmedia.com | INST ANZOATEGUI
+row 884 | corpoeduobededom@hotmail.es | CORP EDUC OBED EDOM
+row 884 | corporacionobededom@gmail.com | CORP EDUC OBED EDOM
+row 885 | corpoepi92@hotmail.es | ESC POPULAR INFANTIL
+row 886 | corpoiber@hotmail.com | COLEGIO CORPORACIÓN IBEROAMERICANA
+row 887 | corporamerica@gmail.com | CORPORACIÓN TÉCNICA EMPRESARIAL DE LAS AMERICAS - CORPOAMERICAS
+row 888 | correo@colegiodesanpatricio.edu.co | COL SAN PATRICIO
+row 889 | correos@gimnasiolosrobles.edu.co | GIMN LOS ROBLES
+row 889 | sec_academica@gimnasiolosrobles.edu.co | GIMN LOS ROBLES
+row 890 | costa.marfil@hotmail.com | LIC COSTA DE MARFIL
+row 891 | lucy_molina24@hotmail.com | COL PARROQ ADVENIAT
+row 892 | cper@etb.net.co | COL PSICOPEDAG ERASMO DE ROTHERDAM
+row 893 | cpjbosco@hotmail.com | COL PSICOPEDAG JUANITO BOSCO
+row 894 | cpsc45@hotmail.com | COL PARROQ SAN CARLOS
+row 895 | crayolitas@gmail.com | JARD INF CRAYOLITAS
+row 896 | crdurang@gmail.com | GIMN CECIL REDDIE
+row 897 | crecercreando@hotmail.com | JARDIN MATERNAL CRECER CREANDO
+row 898 | cristianmolina_91@hotmail.com | JARDIN INFANTIL JUGANDO Y APRENDIENDO
+row 898 | nancymom@gmail.com | JARDIN INFANTIL JUGANDO Y APRENDIENDO
+row 900 | csfr@csfr.edu.co | COL SANTA FRANCISCA ROMANA
+row 900 | maherrera@csfr.edu.co | COL SANTA FRANCISCA ROMANA
+row 901 | csjcsuba@yahoo.es | COLEGIO SAN JOSE DE CALASANZ
+row 902 | cubarra@hotmail.com | JARDIN PSICOPEDAG PASITOS PASOTES
+row 903 | culturalciudadkennedy@hotmail.com | INST CULT CIUDAD KENNEDY
+row 903 | marmorenos@hotmail.com | INST CULT CIUDAD KENNEDY
+row 904 | culturalmoderno@hotmail.com | GIMN CULTURAL MODERNO
+row 905 | culturalsandiego@hotmail.com | COL CULT SAN DIEGO
+row 906 | cundipraderista@yahoo.com | JARD INF LA CASITA DE LA PRADERA
+row 907 | cvillamaria@tutopia.com | COL CIAL VILLA MARIA
+row 908 | danubio@feyalegria.org.co | COL FE Y ALEGRIA DANUBIO AZUL
+row 909 | diacris25@hotmail.com | JARD INF JARDINERITOS
+row 910 | dianamallerlym@hotmail.com | INSTITUTO GERWILL
+row 911 | dianapatricia3402@yahoo.es | COL PSICOPEDAG PROCESOS CREATIVOS
+row 912 | dianaven2@hotmail.com | GIMN NUEVO HORIZONTE
+row 913 | dianavrp@yahoo.com | COLEGIO SOLEDAD SAMPER
+row 914 | dibie.elbor-aca@policia.gov.co | COL ELISA BORRERO DE PASTRANA
+row 915 | dicafave3@hotmail.com | JARD INF MUNDO FANTASTICO
+row 916 | dicava06@yahoo.com | LIC INF ERIKA
+row 917 | dinnylenny@hotmail.com | JARD PSICOPEDAG DINNY LENNY
+row 919 | direccionadmin@chifladitoskindergarten.edu.co | JARDÍN INFANTIL CHIFLADITOS
+row 920 | institutoingabo@hotmail.com | INST INGABO SEDE CHAPINERO
+row 921 | direccion@colegionuevogimnasio.edu.co | COL NUEVO GIMN
+row 921 | secretaria@colegionuevogimnasio.edu.co | COL NUEVO GIMN
+row 923 | direcciongimnasiobolivar@gmail.com | GIMNASIO BOLÍVAR
+row 924 | mirisada@hotmail.com | JARD INF AMANECER DE VERANO
+row 925 | direccionsaur@gmail.com | FUNDACIÓN SABIDURÍA UNIVERSAL REGINISTA SAUR
+row 929 | director@institutomerani.edu.co | INST ALBERTO MERANI
+row 929 | secretaria@institutomerani.edu.co | INST ALBERTO MERANI
+row 930 | director@tvs.edu.co | COLEGIO VICTORIA
+row 931 | dir.sangabriel@outlook.com | JARDIN INFANTIL SAN GABRIEL
+row 933 | dmmora@hotmail.com | COL MONTFERRI
+row 933 | rectoria@colegiomontferri.edu.co | COL MONTFERRI
+row 934 | domingodeguzman@etb.net.co | GIMN DE TOLEDO
+row 936 | doral13@hotmail.com | JARDÍN INFANTIL MI REFUGIO DE ALEGRÍA
+row 937 | dsandovalcarranza@gmail.com | LIC INF MAPI
+row 938 | dsuarez39@cibercolegios.com | LIC NORMANDIA
+row 939 | edavuden9@redp.edu.co | COLEGIO ANTONIO VAN UDEN (IED)
+row 940 | edgloriapa@hotmail.com | LIC MI NUEVO HORIZONTE DEL TABORA
+row 941 | edsalamafric@hotmail.com | COL EDGAR SALAMANCA AFRICANO EDSALAM AFRIC
+row 942 | eduanunciato@hotmail.com | INST LA ANUNCIACION
+row 942 | colsantaana@hotmail.com | INST LA ANUNCIACION
+row 943 | educacionformalrh@gmail.com | CENT DE EDUC ROBERT HOOKE
+row 944 | educando.con.amor@hotmail.com | JARDÍN INFANTIL EDUCANDO CON AMOR
+row 946 | educar.ci@hotmail.com | CENT INF EDUCAR
+row 948 | elcamino@eca.edu.co | EL CAMINO ACADEMY
+row 948 | yolandacardozo@eca.edu.co | EL CAMINO ACADEMY
+row 949 | elcervantista@yahoo.es | GIMN ACAD CERVANTES
+row 951 | elcycarreno@yahoo.com | COL INTEGRADO SANTO TORIBIO DE MOGROVEJO
+row 952 | eljardindelarcoiris@hotmail.com | EL JARD INF DEL ARCO IRIS
+row 953 | elmanantialdelsaber@hotmail.com | JARD PSICOPEDAG EL MANANTIAL DEL SABER
+row 954 | elpensamientodepitagoras@hotmail.com | INSTITUTO DE EDUCACIÓN FORMAL DE ADULTOS EL PENSAMIENTO DE PITÁGORAS
+row 955 | elpequenoartista123@hotmail.com | JARDIN PSICOPEDAG EL PEQUEÑO ARTISTA
+row 956 | elportalfundacion@hotmail.com | EL PORTAL FUNDACION
+row 958 | eltallerdelosartistas@hotmail.com | JARD INF EL TALLER DE LOS ARTISTAS
+row 959 | eltrendemickey@hotmail.com | LICEO PEDAGOGICO PROYECTO DE VIDA
+row 960 | elviristo@yahoo.com | LIC MANUEL ELKIN PATARROYO
+row 961 | emmanuelschool10@yahoo.es | COLEGIO EMMANUEL
+row 962 | emsasu74@hotmail.com | JARD INF EL PRADITO
+row 962 | jardinpradito8@hotmail.com | JARD INF EL PRADITO
+row 963 | enaldecomercio17@redp.edu.co | COLEGIO ESCUELA NACIONAL DE COMERCIO (IED)
+row 964 | enalpilotodeaplica1@redp.edu.co | COLEGIO UNION COLOMBIA (IED)
+row 965 | epe@epe.edu.co | ESC PEDAGOGICA EXPERIMENTAL
+row 965 | marleny.caro@epe.edu.co | ESC PEDAGOGICA EXPERIMENTAL
+row 966 | epermanente@unad.edu.co | BTO DE ADULTOS UNAD
+row 967 | epifaniomejia@yahoo.com | COL INTEGRAL EPIFANIO MEJIA
+row 968 | erochag@sky.net.co | JARD INF PIKIKOS
+row 969 | escdgarcesnavasii10@redp.edu.co | COLEGIO GARCES NAVAS (IED)
+row 970 | escdialtamirasuror4@redp.edu.co | COLEGIO ALTAMIRA SURORIENTAL (IED)
+row 970 | altamirasuroriental@gmail.com | COLEGIO ALTAMIRA SURORIENTAL (IED)
+row 971 | escdiarabia19@redp.edu.co | COLEGIO LA ARABIA (IED)
+row 972 | escdiatahualpa9@redp.edu.co | COLEGIO ATAHUALPA (IED)
+row 973 | escdiaulascolombia3@redp.edu.co | COLEGIO AULAS COLOMBIANAS SAN LUIS (IED])
+row 974 | escdibuenosaires19@redp.edu.co | COLEGIO EL MINUTO DE BUENOS AIRES (IED)
+row 975 | escdielcortijo5@redp.edu.co | COLEGIO EL CORTIJO - VIANEY (IED)
+row 976 | escdieltesoro19@redp.edu.co | COLEGIO EL TESORO DE LA CUMBRE (IED)
+row 977 | escdielverjonbajoe2@redp.edu.co | COLEGIO EL VERJON (IED)
+row 978 | escdifloridablanca10@redp.edu.co | COLEGIO FLORIDABLANCA (IED)
+row 979 | escdifranciscodepa7@redp.edu.co | COLEGIO FRANCISCO DE PAULA SANTANDER (IED)
+row 979 | escdifranciscodepa7@gmail.com | COLEGIO FRANCISCO DE PAULA SANTANDER (IED)
+row 980 | escdigeneralpaez18@redp.edu.co | COLEGIO RAFAEL DELGADO SALGUERO (IED)
+row 981 | escdigeneralsantan10@redp.edu.co | COLEGIO GENERAL SANTANDER (IED)
+row 982 | escdijorgegaitanco10@redp.edu.co | COLEGIO JORGE GAITAN CORTES (IED)
+row 983 | escdijoseantoniori6@redp.edu.co | COLEGIO SAN CARLOS (IED)
+row 984 | escdijosejoaquinca16@redp.edu.co | COLEGIO JOSE JOAQUIN CASAS (IED)
+row 985 | escdilachucua8@redp.edu.co | COLEGIO LA CHUCUA (IED)
+row 986 | escdilapalestina10@redp.edu.co | COLEGIO LA PALESTINA (IED)
+row 986 | escdideestudiosdel10@redp.edu.co | COLEGIO LA PALESTINA (IED)
+row 987 | escdiluisangelaran9@redp.edu.co | COLEGIO LUIS ANGEL ARANGO (IED)
+row 988 | escdimanuelabeltra19@redp.edu.co | COLEGIO EL PARAISO DE MANUELA BELTRAN (IED)
+row 989 | escdimarandu19@redp.edu.co | COLEGIO VILLAMAR (IED)
+row 990 | escdimochueloalto19@redp.edu.co | COLEGIO MOCHUELO ALTO (CED)
+row 991 | escdimorisco10@redp.edu.co | COLEGIO MORISCO (IED)
+row 992 | escdinacionesunida10@redp.edu.co | COLEGIO NACIONES UNIDAS (IED)
+row 993 | escdinvacolombia11@redp.edu.co | COLEGIO NUEVA COLOMBIA (IED)
+row 994 | escdiparaisomirado19@redp.edu.co | COLEGIO PARAISO MIRADOR (IED)
+row 995 | escdiparaisomirado19@redp.edu.co | COLEGIO JOSE MARIA VARGAS VILA (IED)
+row 996 | escdipradoveranie11@redp.edu.co | COLEGIO PRADO VERANIEGO (IED)
+row 997 | escdipuertaalllano5@redp.edu.co | COLEGIO CIUDAD DE VILLAVICENCIO (ANTES INTEGD PUERTA AL LLANO) (IED)
+row 998 | escdiquibaalta19@redp.edu.co | COLEGIO RUR QUIBA ALTA (IED)
+row 999 | escdirafaeluribeur19@redp.edu.co | COLEGIO RAFAEL URIBE URIBE (IED)
+row 1000 | escdirepdechina10@redp.edu.co | COLEGIO REPUBLICA DE CHINA (IED)
+row 1001 | escdirepdemexico19@redp.edu.co | COLEGIO REPUBLICA DE MEXICO (IED)
+row 1002 | escdirepdevenezuel14@redp.edu.co | COL HNAS MISIONERAS DE LA CONSOLATA
+row 1003 | escdirepdevenezuel14@redp.edu.co | COLEGIO REPUBLICA BOLIVARIANA DE VENEZUELA (IED)
+row 1004 | escdirobertkennedy10@redp.edu.co | COLEGIO ROBERT F. KENNEDY (IED)
+row 1005 | escdirufinojosecue6@redp.edu.co | COLEGIO RUFINO JOSE CUERVO (IED)
+row 1006 | escdisanjosenorte10@redp.edu.co | COLEGIO SAN JOSE NORTE (IED)
+row 1007 | escdisanjosesurori4@redp.edu.co | COLEGIO SAN JOSE SUR ORIENTAL (IED)
+row 1008 | escdisanmartindepo2@redp.edu.co | COLEGIO SAN MARTIN DE PORRES (IED)
+row 1008 | escsanmatindepo2@gmail.com | COLEGIO SAN MARTIN DE PORRES (IED)
+row 1009 | escdisanrafael8@redp.edu.co | COLEGIO SAN RAFAEL (IED)
+row 1010 | escdisotavento19@redp.edu.co | COLEGIO SOTAVENTO (IED)
+row 1011 | escditenerife5@redp.edu.co | COLEGIO TENERIFE - GRANADA SUR (IED)
+row 1012 | escdivillasdelprog7@redp.edu.co | COLEGIO VILLAS DEL PROGRESO (IED)
+row 1012 | villasdelprogreso7@gmail.com | COLEGIO VILLAS DEL PROGRESO (IED)
+row 1013 | escdivillemarelcar9@redp.edu.co | COLEGIO VILLEMAR EL CARMEN (IED)
+row 1013 | edvecarmen9@redp.edu.co | COLEGIO VILLEMAR EL CARMEN (IED)
+row 1014 | escelmanantial4@redp.edu.co | COLEGIO EL MANANTIAL (CED)
+row 1014 | cedpantaleon@gamil.com | COLEGIO EL MANANTIAL (CED)
+row 1015 | escnormalmariamont15@redp.edu.co | ESC. NORMAL SUPERIOR DISTRITAL MARIA MONTESSORI (IED)
+row 1016 | escorial03@hotmail.com | COL EL ESCORIAL
+row 1017 | escuelacolsistemas@hotmail.com | POLITECNICA COLOMBIANA (ANTES ESCUELA COLOMBIANA DE SISTEMAS)
+row 1018 | escuelanormalpaz@yahoo.com | ESC NORMAL SUPERIOR NSTRA SRA DE LA PAZ
+row 1019 | externadocaroycuervo@hotmail.es | EXTERN CARO Y CUERVO
+row 1020 | externadoporfiriobarbajacob@hotmail.com | EXTERN PORFIRIO BARBA JACOB
+row 1021 | fabio83@hotmail.com | LIC PIÑEROS CORTES
+row 1021 | liceopineroscortes@yahoo.com | LIC PIÑEROS CORTES
+row 1022 | fabiolozanosimonelli@gmail.com | COLEGIO FABIO LOZANO SIMONELLI (IED)
+row 1023 | fabulasdepombo@hotmail.com | LIC INF LAS FABULAS DE POMBO
+row 1024 | fernandov@davinci.edu.co | COL ITALIANO LEONARDO DA VINCI
+row 1024 | fernandovita@davinci.edu.co | COL ITALIANO LEONARDO DA VINCI
+row 1025 | ferriniaulavirtualnp@hotmail.com | INST SAN FERNANDO FERRINI SEDE CEDRITOS
+row 1025 | secretariaferrini@hotmail.com | INST SAN FERNANDO FERRINI SEDE CEDRITOS
+row 1027 | ferve2000@hotmail.com | CENT PANAMERICANO DE CAPACITACION SEDE CHAPINERO
+row 1027 | cpchapinero@hotmail.com | CENT PANAMERICANO DE CAPACITACION SEDE CHAPINERO
+row 1027 | centropanamericano09@yahoo.com | CENT PANAMERICANO DE CAPACITACION SEDE CHAPINERO
+row 1028 | ferve2000@hotmail.com | COLEGIO FORMARTE
+row 1028 | secretariacolegio@formarte.edu.co | COLEGIO FORMARTE
+row 1029 | feuersteinschool@hotmail.com | COL REUVEN FEUERSTEIN
+row 1030 | fisdeco@colomsat.net.co | COL FISDECO
+row 1030 | fisdecomargaritamadrigal@hotmail.com | COL FISDECO
+row 1031 | formacion180@yahoo.es | LIC FORMACION EDUC PERSONALIZADA
+row 1032 | colegiocristianofuentedevida@hotmail.com | COL CRISTIANO FUENTE DE VIDA
+row 1033 | fulltransconta@gmail.com | CENT DE ESTUDIOS LATINOAMERICANO PARA LA FORMACIÓN HUMANA INTEGRAL CELFHI
+row 1033 | fulltrans2002@gmail.com | CENT DE ESTUDIOS LATINOAMERICANO PARA LA FORMACIÓN HUMANA INTEGRAL CELFHI
+row 1034 | rectoria@funcol.edu.co | COLEGIO FUNDACION COLOMBIA
+row 1035 | fundacionfedi@gmail.com | FUNDACIÓN EDUCATIVA PARA EL DESARROLLO INTEGRAL - FEDI
+row 1036 | fundacionfuturodelninocolombia@hotmail.com | LIC ARANZAZU
+row 1037 | fundacionsanmauricio@hotmail.com | COL FUND HOGAR SAN MAURICIO
+row 1038 | fundapaz163@hotmail.com | COL FUND LA PAZ
+row 1039 | fundescofundacion@gmail.com | FUNDACIÓN EDUCATIVA PARA LA VIDA - FUNDESCO
+row 1040 | fungotadeleche@etb.net.co | FUND GOTA DE LECHE
+row 1041 | funlaensenanza@gmail.com | FUND LA ENSEÑANZA
+row 1042 | fun.paulina@yahoo.com | FUND PAULINA Y ERNESTO VALENZUELA
+row 1043 | fusantec@gmail.com | FUNDACIÓN SANTO TOMAS DE AQUINO - FUSANTEC
+row 1044 | fyabellavista@tutopia.com | CENT EDUC DIST FE Y ALEGRIA BELLAVISTA LA Y
+row 1044 | bellavista@feyalegria.org.co | CENT EDUC DIST FE Y ALEGRIA BELLAVISTA LA Y
+row 1045 | fyalapaz@tutopia.com | COL FE Y ALEGRIA LA PAZ
+row 1046 | fyapalermo@tutopia.com | CENT FE Y ALEGRIA PALERMO SUR
+row 1047 | fyapatio@tutopia.com | CENT FE Y ALEGRIA PATIO BONITO
+row 1048 | fyasanluis@tutopia.com | CENT EDUC SAN LUIS GONZAGA FE Y ALEGRIA
+row 1049 | gabriel_anzola_gomez@hotmail.com | LIC LA ESPAÑOLA GABRIEL ANZOLA GOMEZ
+row 1049 | anace150@hotmail.com | LIC LA ESPAÑOLA GABRIEL ANZOLA GOMEZ
+row 1050 | gads_01@yahoo.com | GIMN ARTISTICO SUBA
+row 1051 | ganbta@gmail.com | GIMN ANTONIO NARIÑO
+row 1051 | ganbogota@hotmail.com | GIMN ANTONIO NARIÑO
+row 1052 | garabatosoffcolors@hotmail.com | GIMN GARABATOS DE COLORES
+row 1053 | garces@feyalegria.org.co | CENT FE Y ALEGRIA GARCES NAVAS
+row 1054 | gardenyazcarclubcomunal@hotmail.com | JARDIN INFANTIL BOSQUE DE SAN CARLOS
+row 1054 | ieinteramericana@gmail.com | JARDIN INFANTIL BOSQUE DE SAN CARLOS
+row 1055 | gc_escalemos@yahoo.es | GIMN CAMPESTRE ESCALEMOS
+row 1055 | gimnasiocescalemos@hotmail.com | GIMN CAMPESTRE ESCALEMOS
+row 1056 | gclasalette@gmail.com | COL GIMN LA SALETTE
+row 1057 | gcnorleans@cibercolegios.com | COL NUEVA ORLEANS
+row 1057 | abweducando@gmail.com | COL NUEVA ORLEANS
+row 1058 | gcristianoadonai@gmail.com | GIMN CRISTIANO ADONAI
+row 1058 | coordinacionadonai2010@gmail.com | GIMN CRISTIANO ADONAI
+row 1059 | gcs2006@yahoo.es | COL GEOFFREY CHAUCERS
+row 1060 | gcstephenhawking@gmail.com | GIMNASIO CAMPESTRE STEPHEN HAWKING
+row 1061 | gebcol1@hotmail.com | GIMN EMILIO DE BRIGARD
+row 1062 | geniosdelfuturo1@hotmail.com | JARDIN INFANTIL GENIOS DEL FUTURO
+row 1063 | gerencia@gimnasiolaspalmas.edu.co | GIMN LAS PALMAS
+row 1064 | gerencia@institutotecnisistemas.com | COL TECNISISTEMAS SEDE SUBA
+row 1065 | subacampina@institutotecnisistemas.com | COLEGIO TECNISISTEMAS
+row 1066 | ges_saban@yahoo.com | GIMN DE ENSEÑANZA LA SABANA
+row 1067 | ggfuturo@hotmail.com | GIMN GENERACION DEL FUTURO
+row 1067 | generaciondelfuturo@hotmail.com | GIMN GENERACION DEL FUTURO
+row 1068 | gguatiquia@gmail.com | GIMN INF GUATIQUIA
+row 1069 | gicosur@007mundo.com | GIMN COLOMBIANO DEL SUR
+row 1069 | gicosur@etb.net.co | GIMN COLOMBIANO DEL SUR
+row 1070 | gimabc2011@hotmail.com | GIMNASIO ACADEMICO AMOR BONDAD Y CIENCIA
+row 1071 | gimainfclaje@hotmail.com | GIMNASIO MATERNO INFANTIL CLAUDIA JESUS
+row 1072 | gimalsutherland05@hotmail.com | GIMNASIO MODERNO ALEXANDER SUTHERLAND
+row 1073 | gimandes@gimandes.edu.co | GIMN LOS ANDES
+row 1073 | leonordelgado2@yahoo.es | GIMN LOS ANDES
+row 1074 | gimanosunidas@hotmail.com | GIMN MANOS UNIDAS
+row 1075 | gimarga2005@hotmail.com | GIMN MARTIN GALEANO
+row 1076 | gimcastillodelsaber@hotmail.com | GIMNASIO CASTILLO DEL SABER
+row 1077 | gimclasabana@hotmail.com | GIMN CAMPESTRE LA SABANA
+row 1078 | gimculiber@yahoo.com | GIMN CULT LIBERTAD
+row 1079 | gimelbosque@hotmail.com | GIMN MODERNO EL BOSQUE
+row 1080 | gimfedebel@hotmail.com | GIMNASIO INFANTIL FEDERICO FROEBEL
+row 1081 | gimfontaine.lac@gmail.com | GIMNASIO LA FONTAINE
+row 1082 | giminfantildavinci@hotmail.es | GIMNASIO INFANTIL DA VINCI
+row 1083 | gimjuliogaravito@hotmail.com | GIMN JULIO GARAVITO
+row 1084 | gimlomasdelvalle@hotmail.es | GIMN LOMAS DEL VALLE (ANTES OSO MELOSO)
+row 1085 | gimmariaisabel@007mundo.com | GIMN PSICOPEDAG MARIA ISABEL
+row 1086 | gimmaso@yahoo.com | GIMN MIX MANUEL DEL SOCORRO RODRIGUEZ
+row 1087 | gimnasanjose@hotmail.com | GIMN SAN JOSE
+row 1088 | gimnasioacademicoabadia@tutopia.com | GIMN ANTONIO ARBOLEDA
+row 1089 | gimnasio_andino@hotmail.com | GIMNASIO ANDINO
+row 1089 | gimnasioandinobogota@hotmail.com | GIMNASIO ANDINO
+row 1090 | gimnasio.atlanta@hotmail.com | GIMNASIO SUR ATLANTA
+row 1090 | amarcelagonzalez@gmail.com | GIMNASIO SUR ATLANTA
+row 1091 | gimnasiobosquesdelnogal@gmail.com | GIMN BOSQUES DEL NOGAL
+row 1091 | g.m.n_13@hotmail.com | GIMN BOSQUES DEL NOGAL
+row 1092 | gimnasioboyaca1945@hotmail.com | GIMN BOYACA
+row 1093 | gimnasio_caceres@hotmail.com | GIMN CACERES
+row 1094 | gimnasiocamelot@hotmail.com | GIMN CULT EL ARTE DEL FUTURO
+row 1095 | gimnasiocastello@yahoo.es | JARD INF GIMN CASTELLO
+row 1096 | gimnasiocomerciallosandes@hotmail.com | GIMN COMERCIAL LOS ANDES
+row 1097 | gimnasiocristianoluzyvida@gmail.com | GIMN CRISTIANO LUZ Y VIDA
+row 1098 | gimnasioculturalmixto@hotmail.com | GIMN CULTURAL MIXTO
+row 1099 | gimnasioculturalsantarita@tutopia.com | GIMN CULT SANTA RITA
+row 1100 | gimnasiodelprado@gmail.com | GIMNASIO MODERNO DEL PRADO
+row 1101 | gimnasioeducarte@gmail.com | GIMN EDUCARTE
+row 1102 | gimnasioelimperio@yahoo.com | GIMNASIO FRAY MARTÍN DE PORRES
+row 1103 | gimnasioelrenuevo@yahoo.com | GIMN EL RENUEVO
+row 1104 | gimnasiofelix286@hotmail.com | GIMN FELIX (GIMN SABER DEL NILO)
+row 1105 | gimnasiogardner@hotmail.com | GIMN GARDER
+row 1106 | gimnasiogranadino@hotmail.com | GIMN GRANADINO
+row 1107 | gimnasiohenryfayol@hotmail.com | GIMN HENRY FAYOL
+row 1108 | gimnasioinfantilmoderno@hotmail.com | GIMN INF MODERNO
+row 1109 | gimnasiojeanpiaget@hotmail.com | GIMN JEAN PIAGET CIUDAD MODELIA
+row 1109 | gimnasiojeanpiaget@gmail.com | GIMN JEAN PIAGET CIUDAD MODELIA
+row 1110 | gimnasiokaipore@hotmail.com | GIMNASIO KAIPORE CENTRO DE DESARROLLO TEMPRANO
+row 1111 | gimnasiolacampiña@yahoo.es | GIMN LA CAMPIÑA
+row 1112 | gimnasiolaclarita24@hotmail.com | GIMN LA CLARITA
+row 1113 | gimnasiolacuspide@gmail.com | GIMN LA CUSPIDE (ANTIGUO JARD INF PERSONITAS DEL MAÑANA)
+row 1113 | nuevogimnasiolacuspide@gmail.com | GIMN LA CUSPIDE (ANTIGUO JARD INF PERSONITAS DEL MAÑANA)
+row 1114 | gimnasiolasamericas8@hotmail.com | GIMN LAS AMERICAS
+row 1115 | gimnasiolospirineos@hotmail.com | GIMN LOS PIRINEOS
+row 1116 | gimnasiomarroquincampestre@hotmail.com | GIMN MARROQUIN CAMPESTRE
+row 1117 | gimnasiomodernojhonneper@hotmail.com | GIMN MODERNO JHON NEPER
+row 1118 | gimnasio.montessory@gmail.com | GIMNASIO PEDAGOGICO MARIA MONTESSORY
+row 1119 | gimnasiomonteverde@yahoo.com | GIMN MONTEVERDE
+row 1120 | gimnasiomontreal@hotmail.com | GIMNASIO MONTREAL
+row 1121 | gimnasiomountsinai@hotmail.com | GUARD JARD INF MOUNT SINAI
+row 1122 | gimnasiomsummerhill@hotmail.com | GIMN MODERNO SUMMERHILL
+row 1123 | gimnasionanita@yahoo.com | GIMN DEIVS
+row 1124 | gimnasionuevacolombia@hotmail.com | GIMN NUEVA COLOMBIA DE SUBA
+row 1125 | gimnasionuevavillamayor@gmail.com | GIMN NUEVA VILLA MAYOR
+row 1126 | gimnasionuevomodelia@hotmail.com | GIMN NUEVO MODELIA
+row 1127 | gimnasioobregon@yahoo.es | GIMNASIO OBREGON
+row 1127 | gimnasiobregon@gmail.com | GIMNASIO OBREGON
+row 1128 | gimnasiopaulofreire@yahoo.com | GIMNASIO INFANTIL PAULO FREIRE
+row 1129 | gimnasiopuciarrelli@yahoo.es | GIMN PUCIARRELLI
+row 1130 | gimnasioreyesgomez@hotmail.com | GIMN PSICOPEDAG REYES GOMEZ
+row 1131 | gimnasiosanangelo@hotmail.com | GIMN SAN ANGELO
+row 1131 | mariaisabelalvarez@gsa.edu.co | GIMN SAN ANGELO
+row 1132 | gimnasiosanluisrey@hotmail.com | GIMN INF SAN LUIS REY
+row 1133 | gimnasiosantoangel@gmail.com | GIMN SANTO ANGEL
+row 1134 | gimnasiotalentos@gmail.com | GIMNASIO TALENTOS
+row 1135 | gimnasio_villamarin@hotmail.com | GIMN VILLAMARIN
+row 1136 | gimnasioxford@hotmail.com | GIMN OXFORD
+row 1137 | gimnasioyacard@yahoo.es | GIMNASIO YACARD
+row 1139 | gimnmbi@hotmail.com | GIMN MI BELLA INFANCIA
+row 1140 | gimnpierrefaure@hotmail.com | GIMNASIO PIERRE FAURE
+row 1141 | gim.nuestrasenoradelaesperanza@gmail.com | GIMNASIO NUESTRA SEÑORA DE LA ESPERANZA
+row 1142 | gimolacumbre@yahoo.es | GIMN MODERNO LA CUMBRE
+row 1143 | gimosft@hotmail.com | GIMNASIO MODERNO SAN FRANCISCO EL TINTAL
+row 1144 | gimpascal@hotmail.com | GIMN PASCAL
+row 1145 | gimprediv@hotmail.com | GIMN PRESENCIA DEL DIVINO NIÑO
+row 1146 | gimpsicopedagogico@gmail.com | GIMN PSICOPEDAG PERSONALIZADO E INTEGRAL
+row 1147 | gimpsuba@live.com | GIMN PSICOPEDAG SUBA
+row 1148 | gimsabiduria@yahoo.es | GIMNASIO MODERNO PASOS Y HUELLAS SAS
+row 1149 | gimsantana@santanadelnorte.edu.co | GIMN SANTANA DEL NORTE
+row 1150 | gimsau@hotmail.com | GIMN LOS SAUCES
+row 1151 | gindoamericano@hotmail.com | GIMN INDOAMERICANO
+row 1152 | girazoma@starmedia.com | GIMN DEL CORAZON DE MARIA
+row 1153 | gisacedu@hotmail.com | GIMN INF SAN CAMILO GISAC
+row 1154 | gladyscruz5@yahoo.es | COL DE LA UNIVERSIDAD COOPERATIVA DE COLOMBIA
+row 1155 | glatinoamericano@hotmail.com | GIMN LATINOAMERICANO
+row 1156 | globitorojo@hotmail.com | GUARD Y JARD INF GLOBITO ROJO
+row 1156 | gjglobitorojo@yahoo.com | GUARD Y JARD INF GLOBITO ROJO
+row 1157 | gmarony@hotmail.com | GIMN MARONY
+row 1158 | gmonjes@hotmail.com | GIMN LOS MONJES
+row 1159 | gmsansebastian@gmail.com | GIMNASIO MODERNO SAN SEBASTIAN
+row 1160 | Intitucional@gimnasiocalcuta.edu.co | GIMN MADRE TRINIDAD DE CALCUTA
+row 1161 | gnfederman@gmail.com | GIMN NICOLAS DE FEDERMAN
+row 1162 | info@gns.edu.co | GIMN NUEVO SUBA
+row 1163 | gnuevameica@yahoo.com | GIMN NUEVA AMERICA
+row 1164 | gpc_principes@yahoo.es | JARD INF LOS PRINCIPES DEL CONDADO
+row 1165 | gra1250@gmail.com | GIMN REAL AMERICANO
+row 1166 | granvirrey@hotmail.com | LICEO INFANTIL EL GRAN VIRREY
+row 1167 | grinbehy@yahoo.es | LIC MODERNO GRINBEHY
+row 1167 | admon@liceogrinbehy.com | LIC MODERNO GRINBEHY
+row 1168 | grupobacatacol@gmail.com | COLEGIO SANDALPHON
+row 1169 | gsanjosebavaria@cable.net.co | GIMN SAN JOSE DE BAVARIA
+row 1169 | gsanjosebavaria@hotmail.com | GIMN SAN JOSE DE BAVARIA
+row 1170 | gsantiagoapostol@yahoo.com | GIMN SANTIAGO APOSTOL
+row 1171 | G.S.C.2009@hotmail.com | GIMN SANTA CRUZ
+row 1172 | g_tundama@hotmail.com | GIMN TUNDAMA
+row 1172 | claudia.tigre@gmail.com | GIMN TUNDAMA
+row 1173 | guillermoros08@hotmail.com | NUEVO LIC SAN EDUARDO
+row 1174 | centroeducativointernacionaloasis@hotmail.com | CENT EDUC INTERNACIONAL OASIS
+row 1175 | gvillalorena@gmail.com | GIMN INF VILLA LORENA
+row 1177 | gws_school@yahoo.com | COL GEORGE WASHINGTON SCHOOL
+row 1177 | rociomogollon@hotmail.com | COL GEORGE WASHINGTON SCHOOL
+row 1178 | haca09@gmail.com | JARDIN INFANTIL GIMN DE LA INFANCIA
+row 1179 | hbecerra101@hotmail.com | LIC LEON DE GREIFF
+row 1180 | heigesil@telmex.net.co | COL HEISENBERG SEDE KENNEDY
+row 1181 | herlopezabog@hotmail.com | COL SANTA ELENA MIXTO
+row 1182 | hhernan22@yahoo.com.ar | CENTRO JOHANN KEPLER
+row 1183 | hildaforero@hotmail.com | ESC MEDIATICA
+row 1184 | rectoria@liceonuevoshorizontes.edu.co | LIC NUEVOS HORIZONTES
+row 1184 | secretaria@liceonuevoshorizontes.edu.co | LIC NUEVOS HORIZONTES
+row 1185 | hormiguitaspreescolar@yahoo.es | PREESCOLAR HORMIGUITAS
+row 1186 | huellasdetriunfo@hotmail.com | LICEO HUELLAS DE TRIUNFO
+row 1187 | huellasmagicas1973@hotmail.com | JARDÍN INFANTIL HUELLAS MAGICAS
+row 1188 | hypatialiceo1@aloportal.com | LIC HYPATIA
+row 1189 | iabluzbaldor@yahoo.com | INST AURELIO BALDOR
+row 1190 | i.academicolapaz@hotmail.com | INST ACAD LA PAZ
+row 1190 | dorisalf@hotmail.com | INST ACAD LA PAZ
+row 1191 | iacg90@hotmail.com | INST ACAD COLOMBIA GRANDE
+row 1192 | iante85@yahoo.es | INST AMERICANO DEL NORTE
+row 1193 | ibolivariano@hotmail.com | INSTITUTO BOLIVARIANO
+row 1193 | jhonpuentes@hotmail.com | INSTITUTO BOLIVARIANO
+row 1194 | icjn@etb.net.co | INST. SIKUANI - CIUDAD JARDÍN NORTE
+row 1195 | ict.educacion@gmail.com | INST DE CAPACITACION PARA EL TRABAJO
+row 1196 | idear@007mundo.com | UNIDAD INF DE DESARROLLO Y APRENDIZAJE IDEAR
+row 1197 | identidadcultural@hotmail.com | COL ISAAC NEWTON
+row 1198 | idipronpedagogia2011@hotmail.com | INST DE BTO INTEGRAL IDIPRON
+row 1199 | idnclemencia@hotmail.com | INST DIVINO NIÑO DE VILLAS DEL DORADO
+row 1200 | iedantoniogarcia@redp.edu.co | COL ANTONIO GARCIA (IED)
+row 1200 | jmperez@redp.edu.co | COL ANTONIO GARCIA (IED)
+row 1201 | iedcampjaimegarzon@redp.edu.co | COLEGIO CAMP JAIME GARZON (IED)
+row 1201 | cedublasauras20@redp.edu.co | COLEGIO CAMP JAIME GARZON (IED)
+row 1202 | iedcarlospizarroleon@redp.edu.co | COLEGIO CARLOS PIZARRO LEON GOMEZ (IED)
+row 1203 | iedcolombiaviv@redp.edu.co | INSTITUCION EDUCATIVA DISTRITAL COLOMBIA VIVA
+row 1203 | colcolombiaviva@gmail.com | INSTITUCION EDUCATIVA DISTRITAL COLOMBIA VIVA
+row 1204 | iedcolombiaviv@redp.edu.co | COLEGIO DIANA TURBAY (IED)
+row 1204 | colcolombiaviva@gmail.com | COLEGIO DIANA TURBAY (IED)
+row 1205 | iedeumendoza@redp.edu.co | INST EDUC DIST EDUARDO UMAÑA MENDOZA
+row 1206 | iedjoseantoniogalan7@gmail.com | COLEGIO JOSE ANTONIO GALAN (IED)
+row 1207 | iedjosemarti@redp.edu.co | COLEGIO JOSE MARTI (IED)
+row 1207 | cedchircales18@redp.edu.co | COLEGIO JOSE MARTI (IED)
+row 1208 | iedjulio@redp.edu.co | COLEGIO JULIO GARAVITO ARMERO (IED)
+row 1209 | iedleoposaped@redp.edu.co | COLEGIO LEONARDO POSADA PEDRAZA (IED)
+row 1210 | iedsaludcoopsur@redp.edu.co | COLEGIO SALUDCOOP SUR (IED)
+row 1211 | iedsilveria@redp.edu.co | COLEGIO SILVERIA ESPINOSA DE RENDON (IED)
+row 1212 | ieep5@hotmail.com | INST EXPERIMENTAL DE ENSEÑANZA PRACTICA
+row 1213 | ieinteramericana@gmail.com | INST EDUCATIVA INTERAMERICANA
+row 1214 | iejuventudunida@gmail.com | I.E. JUVENTUD UNIDA FEMENINA
+row 1215 | ifsap@hotmail.com | INST FEM SAN ANTONIO DE PADUA
+row 1216 | iij0007@hotmail.com | INST INFANTIL Y JUVENIL
+row 1217 | iilaesperanza@hotmail.com | INST INF LA ESPERANZA
+row 1219 | imap@cable.net.co | INST MILIT AQUILEO PARRA
+row 1220 | inamerica91@hotmail.com | INST NUEVA AMERICA DE SUBA
+row 1221 | inc1989@hotmail.com | INST NUEVA COLOMBIA
+row 1222 | incodemar1957@hotmail.com | COL PARROQ DEL INMACULADO CORAZON DE MARIA
+row 1223 | inelpres@hotmail.com | INST DE EDUC ELEMENTAL PREESCOLAR Y SECUNDARIA INELPRES
+row 1224 | inemfranciscodepau8@redp.edu.co | COLEGIO INEM FRANCISCO DE PAULA SANTANDER (IED)
+row 1225 | inemsantiagoperez6@redp.edu.co | COLEGIO INEM SANTIAGO PEREZ (IED)
+row 1226 | infantilcolombiano@hotmail.com | COL INF COLOMBIANO
+row 1227 | psicomargarita@gmail.com | LIC PSICOPEDAG ISLA MARGARITA
+row 1228 | info@alianzaeducativa.edu.co | CENT EDUC DIST LA GIRALDA
+row 1228 | collagiraldatubosm3@redp.edu.co | CENT EDUC DIST LA GIRALDA
+row 1229 | info@alianzaeducativa.edu.co | COLEGIO JAIME HERNANDO GARZON
+row 1229 | fportela@alianzaeducativa.edu.co | COLEGIO JAIME HERNANDO GARZON
+row 1230 | info@alianzaeducativa.edu.co | CENT EDUC DIST MIRAVALLE
+row 1231 | info@americangarden.edu.co | JARD INF AMERICANO
+row 1232 | infoandino@yahoo.es | INST ANDINO
+row 1233 | info@bachilleratoenlinea.com | INSTITUCION EDUCATIVA TULIO OSPINA
+row 1234 | info@bethlemitasbogota.edu.co | COL DEL SAGRADO CORAZON DE JESUS BETHLEMITAS
+row 1235 | ardilaadriana@gmail.com | CENT DE DESARROLLO INFANTIL SUSAN LUDINGTON
+row 1235 | gjiparvulos@yahoo.es | CENT DE DESARROLLO INFANTIL SUSAN LUDINGTON
+row 1237 | info@ciedi.edu.co | COL. INTERNACIONAL DE EDUCACIÓN INTEGRAL - CIEDI LTDA.
+row 1238 | info@clermont.edu.co | COL BILING CLERMONT
+row 1239 | info@colbuenco.edu.co | COL DE NSTRA SRA DEL BUEN CONSEJO
+row 1240 | info@colegioalvernia.edu.co | COL ALVERNIA
+row 1240 | secretarialvernia@hotmail.com | COL ALVERNIA
+row 1242 | info@colegiocalatrava.edu.co | COL CALATRAVA
+row 1242 | rectoria@colegiocalatrava.edu.co | COL CALATRAVA
+row 1243 | ramon.garavito@colsubsidio.com | COL COLSUBSIDIO SAN VICENTE IED
+row 1244 | info@colegiogimnasioamericano.edu.co | COL GIMN AMERICANO
+row 1245 | info@colegionuestrasenoradelaslajas.com | COL NSTRA SRA DE LAS LAJAS
+row 1245 | santamariasheila@hotmail.com | COL NSTRA SRA DE LAS LAJAS
+row 1246 | cprinceton@hotmail.com | COL PRINCETON
+row 1247 | info@colegiosantiagomayor.edu.co | COL SANTIAGO MAYOR
+row 1248 | info@colsanjuandeavila.edu.co | COLEGIO BILINGÜE SAN JUAN DE ÁVILA
+row 1248 | colsanjuandeavila1@hotmail.com | COLEGIO BILINGÜE SAN JUAN DE ÁVILA
+row 1249 | info@gcb.edu.co | COLOMBO BRITANICO - BILINGÜE INTERNACIONAL
+row 1249 | ruby.gonzalez@gcb.edu.co | COLOMBO BRITANICO - BILINGÜE INTERNACIONAL
+row 1251 | info@instituto-studium.edu.co | INST STUDIUM
+row 1252 | info@institutotriangulo.edu.co | COL TRIANGULO CHAPINERO
+row 1253 | info@integralbm.com | COLEGIO INTEGRAL
+row 1254 | direccion.boysandgirls@yahoo.com | JARD NIÑOS Y NIÑAS
+row 1255 | info@jardinporunmanana.edu.co | JARD INF POR UN MAÑANA
+row 1256 | info@jardinrafaelpombo.com | JARD PEDAG RAFAEL POMBO
+row 1256 | solanyilopez05@hotmail.com | JARD PEDAG RAFAEL POMBO
+row 1257 | info@liceochicocampestre.edu.co | LIC CHICO CAMPESTRE
+row 1258 | info@liceodecolombia.edu.co | LICEO DE COLOMBIA BILINGÜE
+row 1258 | cristinacardenas@liceodecolombia.edu.co | LICEO DE COLOMBIA BILINGÜE
+row 1259 | info@liceojuanramonjimenez.edu.co | LIC JUAN RAMON JIMENEZ
+row 1259 | secretaria@liceojuanramonjimenez.edu.co | LIC JUAN RAMON JIMENEZ
+row 1261 | info@loscerros.edu.co | GIMN DE LOS CERROS
+row 1262 | info@marymountbogota.edu.co | FUND NUEVO MARYMOUNT
+row 1263 | info@migrancasazul.edu.co | LIC AMERICANO MI GRAN CASA AZUL
+row 1264 | colegioprincipadodemonaco@hotmail.com | COL BILING PRINCIPADO DE MONACO
+row 1265 | informacion@colegiomayorprimerosmaestros.edu.co | COL MAYOR PRIMEROS MAESTROS
+row 1266 | informacion@cooperativonuevomuzu.edu.co | COL COOP NUEVO MUZU
+row 1266 | colegiocooperativo12@gmail.com | COL COOP NUEVO MUZU
+row 1268 | tuchismartha@yahoo.es | COL DE LA PRESENTACION LUNA PARK
+row 1269 | info@rosariosantodomingo.edu.co | COL DEL ROSARIO DE SANTO DOMINGO
+row 1270 | info@tandem.com.co | TANDEM
+row 1271 | ingeniosohi@hotmail.com | INST EL INGENIOSO HIDALGO
+row 1272 | injerusalen@hotmail.com | INST JERUSALEN
+row 1273 | innaldeculturapopu16@redp.edu.co | COLEGIO DE CULTURA POPULAR (IED)
+row 1274 | innalfemlorencitav12@redp.edu.co | COLEGIO FEMENINO LORENCITA VILLEGAS DE SANTOS (IED)
+row 1275 | insabi@etb.net.co | INST NSTRA SRA DE LA SABIDURIA PARA NIÑOS SORDOS
+row 1276 | insa@etb.net.co | INST NSTRA SRA DEL AMPARO
+row 1276 | insa@hotmail.com | INST NSTRA SRA DEL AMPARO
+row 1277 | insantiagoapostol@hotmail.com | INST SANTIAGO APOSTOL
+row 1278 | inscapsuba@yahoo.es | COL INST INSCAP
+row 1279 | insdialuiseduardomor@redp.edu.co | COLEGIO LUIS EDUARDO MORA OSEJO (IED) (ANTIGUO N. MONTEBLANCO)
+row 1280 | insdiaquileoparrav1@redp.edu.co | COLEGIO AQUILEO PARRA (IED)
+row 1281 | insdicastilla8@redp.edu.co | COLEGIO SAN JOSE DE CASTILLA (IED)
+row 1282 | insdidecomercioman13@redp.edu.co | COLEGIO MANUELA BELTRAN (IED)
+row 1283 | insededucvillaamal10@redp.edu.co | COLEGIO VILLA AMALIA (IED)
+row 1284 | inseduardo@hotmail.com | INST CIAL EDUARDO TORRES QUINTERO
+row 1285 | inseducacionyvida@gmail.com | INST EDUCACION Y VIDA
+row 1286 | inseducodema@redp.edu.co | COLEGIO CODEMA (IED)
+row 1286 | paulocodema@gmail.com | COLEGIO CODEMA (IED)
+row 1286 | cocodema@gmail.com | COLEGIO CODEMA (IED)
+row 1287 | insfco@starmedia.com | INST SAN FRANCISCO
+row 1288 | insmar@etb.net.co | INST MARSELLA
+row 1289 | inspemo@hotmail.com | JARD INF GENIOS DEL SIGLO XXI
+row 1289 | geniosdelsigloxxi@hotmail.com | JARD INF GENIOS DEL SIGLO XXI
+row 1290 | insrenacer2@hotmail.com | CENTRO DE EDUCACION ESPECIAL REHABILITACION Y CAPACITACION RENACER
+row 1291 | instcarmenzadesanchez@yahoo.es | INST CARMENZA DE SANCHEZ
+row 1291 | institutocarmenzadesanchez@gmail.com | INST CARMENZA DE SANCHEZ
+row 1291 | sanchezmarina29@yahoo.com.mx | INST CARMENZA DE SANCHEZ
+row 1292 | instecjuliocortazar@hotmail.com | INST TEC CIAL JULIO CORTAZAR
+row 1293 | marperdomo2@yahoo.es | INST TEC CIAL MARMATOS SEDE II
+row 1294 | institucion_edu.fgl@hotmail.com | INSTITUCION EDUCATIVA FEDERICO GARCIA LORCA
+row 1295 | institujuan2@hotmail.com | INSTITUTO JUAN PABLO II
+row 1296 | institutoandremichelin@gmail.com | INST ANDRE MICHELIN
+row 1297 | institutoandresfey@yahoo.com | INST ANDRES FEY
+row 1298 | institutoangeli@gmail.com | INSTITUTO TÉCNICO ANGELI
+row 1298 | jjmurillo183@gmail.com | INSTITUTO TÉCNICO ANGELI
+row 1299 | institutocomloreto@yahoo.es | INST CIAL LORETO
+row 1300 | institutodantealiguieri01@outlook.com | INSTITUTO DANTE ALIGHIERI
+row 1301 | instituto@elroble.edu.co | INSTITUTO EL ROBLE
+row 1302 | institutoemmin@hotmail.com | INST EMMIN
+row 1303 | institutofelixrestrepo@gmail.com | INST FELIX RESTREPO
+row 1304 | institutolaberintodelacultura@gmail.com | INST LABERINTO DE LA CULTURA
+row 1305 | institutolapola@yahoo.com | COL COLOMBO ITALIANO MICHELANGELO
+row 1306 | institutomaria@hotmail.com | INST MARIA
+row 1307 | instituto_nazareno@yahoo.com | INST NAZARENO MODELIA
+row 1308 | institutopobo@gmail.com | INSTITUTO POPULAR BOLIVARIANO
+row 1308 | institutopobo@hotmail.com | INSTITUTO POPULAR BOLIVARIANO
+row 1309 | institutorichardantonio@hotmail.com | INST RICHARD ANTONIO
+row 1310 | institutotenerife@yahoo.es | INST TENERIFE
+row 1311 | institutotomasmoro@hotmail.com | INSTITUTO TOMAS MORO
+row 1311 | segurab69@hotmail.com | INSTITUTO TOMAS MORO
+row 1311 | johnc.trivino@hotmail.com | INSTITUTO TOMAS MORO
+row 1312 | instpsicverdad2@yahoo.com | INSTITUTO PSICOPEDAGÓGICO EL TESORO DE LA VERDAD
+row 1312 | teve12@hotmail.com | INSTITUTO PSICOPEDAGÓGICO EL TESORO DE LA VERDAD
+row 1313 | inst.realsociedad@gmail.com | INST PEDAG LA REAL SOCIEDAD
+row 1313 | ipres05@yahoo.com | INST PEDAG LA REAL SOCIEDAD
+row 1314 | instrenatodescartes@hotmail.com | INST RENATO DESCARTES
+row 1314 | dadab_@hotmail.com | INST RENATO DESCARTES
+row 1315 | colegiocerrosdesuba@gmail.com | INST TEC CIAL CERROS DE SUBA
+row 1316 | instueuler@hotmail.com | INST LEONARD EULER
+row 1317 | insyolkin_edu@hotmail.com | INST YOLKIN
+row 1318 | int_coljap@hotmail.com | COL COLOMBO JAPONES
+row 1319 | intdidomingofausti12@redp.edu.co | COLEGIO TECNICO DOMINGO FAUSTINO SARMIENTO (IED)
+row 1320 | intdifranciscojose10@redp.edu.co | COLEGIO INSTITUTO TECNICO INDUSTRIAL FRANCISCO JOSE DE CALDAS (IED)
+row 1321 | intdijuandelcorral10@redp.edu.co | COLEGIO INSTITUTO TECNICO JUAN DEL CORRAL (IED)
+row 1322 | intdilaureanogomez10@redp.edu.co | COLEGIO INSTITUTO TECNICO LAUREANO GOMEZ (IED)
+row 1323 | intdirepdeguatemal10@redp.edu.co | COLEGIO INSTITUTO TECNICO DISTRITAL REPUBLICA DE GUATEMALA (IED)
+row 1324 | iparm_bog@unal.edu.co | INST PEDAG ARTURO RAMIREZ MONTUFAR
+row 1324 | ailemusa@unal.edu.co | INST PEDAG ARTURO RAMIREZ MONTUFAR
+row 1325 | ipem@etb.net.co | INST PSICOPEDAG EMMANUEL MOUNIER
+row 1326 | ipnfemenino14@redp.edu.co | COLEGIO SAN FRANCISCO DE ASIS (IED)
+row 1327 | ipn@pedagogica.edu.co | INST PEDAG NACIONAL
+row 1328 | ipsii@hotmail.com | INST PSICOPEDAG INTEGRAL
+row 1329 | isa7641@hotmail.com | LIC MODERNO SALVADOR ALLENDE
+row 1330 | isanjorge@hotmail.com | INST SURORIENTAL SAN JORGE NOCTURNO
+row 1330 | sanjorgecesco_sosiego@hotmail.com | INST SURORIENTAL SAN JORGE NOCTURNO
+row 1331 | isantamariac@hotmail.com | INST SANTA MARIA DE LA CRUZ
+row 1332 | isimolin@mixmail.com | COL ISIDRO MOLINA
+row 1332 | colegioisidro@gmail.com | COL ISIDRO MOLINA
+row 1333 | ismds@yahoo.com | INST SIERVAS DE LA MADRE DE DIOS
+row 1334 | isnem@007mundo.com | INST SOCIAL NOCT DE ENSEÑANZA MEDIA ISNEM
+row 1334 | isnem@etb.net.co | INST SOCIAL NOCT DE ENSEÑANZA MEDIA ISNEM
+row 1335 | ispa_jerusalen@hotmail.com | INST SAN PABLO APOSTOL
+row 1336 | ispa_libertador@ispaeducacion.edu.co | INST SAN PABLO APOSTOL
+row 1337 | gimnasioisrael@hotmail.com | GIMN ISRAEL
+row 1338 | itcb@cmb.org.co | LICEO BETHESDA
+row 1339 | itcrestrepo@yahoo.com | INST TEC CIAL RESTREPO
+row 1340 | itindpiloto6@redp.edu.co | COLEGIO INSTITUTO TECNICO INDUSTRIAL PILOTO (IED)
+row 1341 | informaticaigvc57@gmail.com | INST GERARDO VALENCIA CANO (LA AZUCENA DE BOS
+row 1342 | iygonzalez07@hotmail.com | INST SAN IGNACIO
+row 1343 | j3lasalle@yahoo.com | INST EDUC DIST LA SALLE JUAN LUIS LONDO¿O
+row 1344 | jacanga_90@hotmail.com | JARD INF CANCIONES Y GARABATOS
+row 1345 | jah234639@hotmail.com | COL PARROQ NSTRA SRA DE CHIQUINQUIRA
+row 1346 | janeth-o-marisolrojas@hotmail.com | JARD INF LA FRESITA FELIZ
+row 1347 | jarcasma@starmedia.com | JARD INF EL CASTILLO MAGICO
+row 1348 | jardiinfantildumbo@yahoo.com | COLEGIO NUEVA GENERACIÓN DUMBO
+row 1349 | jardimundo@hotmail.com | JARD INF MUNDO DE LOS NIÑOS
+row 1350 | jardinabc061@hotmail.com | JARD INF DE APRESTAMIENTO ESCOLAR ABC DE LA ALEGRIA
+row 1351 | jardinabc@hotmail.com | JARD INFANTIL ABC SAUZALITO
+row 1352 | jardin-aeiou@hotmail.com | JARD INF A-E-I-O-U
+row 1353 | jardinamigosdepaulita@hotmail.com | JARD INF LOS AMIGOS DE PAULITA (JARD INF LIKYS)
+row 1353 | amigospaulita@hotmail.com | JARD INF LOS AMIGOS DE PAULITA (JARD INF LIKYS)
+row 1354 | jardinandypanda@hotmail.com | JARD INF ANDY PANDA
+row 1355 | jardinbritanico97@yahoo.com | JARD INF BRITANICO
+row 1356 | jardincampanita@starmedia.com | CAMPANITA BILINGUAL PRESCHOOL
+row 1357 | jardin_casita_feliz@yahoo.com | TALLER DE APRENDIZAJE Y JUEGO
+row 1357 | tallerdeaprendizajeyjuego@lacasitafeliz.com | TALLER DE APRENDIZAJE Y JUEGO
+row 1358 | jardinchuiquitot@starmedia.com | JARD INF CHIQUITOTO
+row 1359 | jardincitoinfantil170@gmail.com | JARD INF EL RINCON DEL TERCER PUENTE
+row 1360 | jardincunitas@yahoo.com | JARD INF CUNITAS Y CRAYOLAS
+row 1361 | jardindata@hotmail.com | JARD INF DATA SESAMO
+row 1362 | jardindiverlandia@gmail.com | JARD INF DIVERLANDIA
+row 1363 | jardinecosysonrisasdelfuturo@hotmail.com | JARD INF ECOS Y SONRISAS DEL FUTURO
+row 1364 | jardin@elositopelusin.com | JARDÍN INFANTIL EL OSITO PELUSIN
+row 1365 | jardinelpatitodegoma@hotmail.com | JARD INF EL PATITO DE GOMA
+row 1366 | jardin.eugeniaravasco@hotmail.com | PREESC EUGENIA RAVASCO
+row 1367 | jardinfabulasycuentos@gmail.com | JARDIN NEOPEDAGOGICO FABULAS Y CUENTOS
+row 1368 | jardingnomitos@hotmail.com | JARD INF GOMELITOS
+row 1369 | jardingpa@hotmail.com | GIMNASIO PEDAGOGICO ANDES
+row 1370 | jardinguali@yahoo.com.ar | JARD INF U R EL GUALI
+row 1371 | jardinguardcuriosearja@hotmail.com | JARD GUARD CURIOSEAR JUGAR Y APRENDER
+row 1372 | jardininfantildingdongdang@hotmail.com | JARD INF DING DONG DANG
+row 1373 | jardininfantilenanostraviesos@hotmail.com | LICEO ARTISTICO SAN JOSE
+row 1374 | jardininfantillospinguinos@hotmail.com | JARD INF LOS PINGUINOS
+row 1375 | jardininfantilobrero@tutopia.com | JARD OBRERO
+row 1375 | jio1937@gmail.com | JARD OBRERO
+row 1376 | jardininfantilpatty@hotmail.com | JARDÍN INFANTIL PATTY
+row 1377 | jardininfantilsuenosysonrisas@hotmail.com | JARDIN INFANTIL SUEÑOS Y SONRISAS
+row 1378 | jardinjuanmatachin@hotmail.com | JARDÍN INFANTIL JUAN MATACHÍN
+row 1379 | jardinlernerklein@tutopia.com | JARD INF LERNER Y KLEIN
+row 1380 | jardinmagicau@hotmail.com | JARD INF MAGICA U
+row 1381 | jardinmauricius@hotmail.com | JARD INF MAURICIUS
+row 1382 | jardin.mistral@hotmail.com | JARD INF MISTRAL
+row 1383 | jardin_peque@hotmail.com | JARD INF EL PEQUEÑO INVESTIGADOR
+row 1383 | jardinpereafuentes@hotmail.com | JARD INF EL PEQUEÑO INVESTIGADOR
+row 1384 | jardinperiquito@hotmail.com | JARD INF PERIQUITO
+row 1385 | jardinpsicopedagogico@gmail.com | JARD INF PSICOPEDAG ESTIMULACION TEMPRANA EDUCACION PERSONALIZADA
+row 1386 | Jardinrossy@hotmail.com | LICEO PEDAGÓGICO MI ABUELITA ROSSY
+row 1387 | jardinsnoopy@hotmail.com | JARDIN INFANTIL LOS AMIGOS DE SNOOPY
+row 1387 | amigossnoopy@yahoo.es | JARDIN INFANTIL LOS AMIGOS DE SNOOPY
+row 1388 | jardin.soldaditos@hotmail.com | JARD INF SOLDADITOS
+row 1389 | jardintallerin@hotmail.com | JARD INF TALLERIN
+row 1390 | jardinthomasito@yahoo.es | GUARD THOMASITO LTDA
+row 1391 | jardintimoteo@yahoo.es | JARD INF TIMOTEO
+row 1392 | jardinucentral@hotmail.com | JARD INF UNIVERSIDAD CENTRAL
+row 1393 | jardin@uniandes.edu.co | JARD INF UNIANDES
+row 1394 | jardinusatama@hotmail.com | JARD INF USATAMA NORTE
+row 1395 | jardrisitas.1982@gmail.com | JARD INF RISITAS
+row 1396 | jarglobito@yahoo.com | JARD INF GLOBITO DE AVENTURAS
+row 1397 | jarinfmeloencanta@yahoo.com | JARD INF MELODIAS ENCANTADAS
+row 1398 | jarperso@yahoo.com | JARD INF PERSONITAS DE HOY Y DEL FUTURO
+row 1399 | jcascanueces@yahoo.com | JARD INF CASCANUECES
+row 1400 | jchispiluz@hotmail.com | JARDÍN INFANTIL CHISPITAS DE LUZ
+row 1401 | jcsegura1968@yahoo.es | LIC VISION DE COLOMBIA
+row 1402 | jeandelafontaine1@hotmail.com | LIC JEAN DE LA FONTAINE
+row 1403 | jeanethmoreno@hotmail.com | JARD INF ALF Y SUS AMIGUITOS
+row 1404 | jgperoyre@yahoo.com | LIC INF SAN JUAN GABRIEL PERBOYRE
+row 1405 | jhon-cabot@hotmail.com | GIMN JHON CABOT
+row 1406 | jhon.dalton2009@hotmail.com | COL JHON DALTON
+row 1406 | johndalton@mail.com | COL JHON DALTON
+row 1407 | jialmendros@hotmail.com | GIM INF ALMENDROS
+row 1408 | jibnuevoreinodeturingia@hotmail.com | COL NUEVO REINO DE TURINGIA
+row 1408 | ruth_ceciliac@hotmail.com | COL NUEVO REINO DE TURINGIA
+row 1409 | jicanguro@hotmail.com | JARD INF EL CANGURO
+row 1410 | jilpi.intelectuales@gmail.com | JARD INF LOS PEQUEÑOS INTELECTUALES
+row 1411 | jimas85@hotmail.com | JARD INF MIS ADORABLES SOBRINOS
+row 1412 | jimonachines@gmail.com | JARD INF MONACHINES
+row 1413 | jimougli@hotmail.com | JARD INF MOUGLI
+row 1415 | jinef59@hotmail.com | JARD INF EDUARDO FREY
+row 1416 | jipais@hotmail.com | JARD INF PAOLA ISABEL
+row 1417 | jipcaracolesdecolores@yahoo.es | JARD INF PSICOPEDAG CARACOLES DE COLORES
+row 1418 | jleticha@hotmail.com | LIC NUEVO CALASANZ
+row 1418 | yolimamumedina@hotmail.com | LIC NUEVO CALASANZ
+row 1419 | Jliis1086@hotmail.com | JARD INF LA ISLA DEL SOL
+row 1420 | johanna27r@hotmail.com | GIMNASIO INFANTIL SERGIO BENAVIDES
+row 1421 | johnalbertr36@gmail.com | CENT EDUC DIST DON BOSCO V
+row 1421 | gestionacademicaboscov@yahoo.com.co | CENT EDUC DIST DON BOSCO V
+row 1422 | johnjairodj1984@hotmail.com | COLEGIO HUMANISTA JALIL GIBRAN
+row 1423 | colmipatria@hotmail.com | COL MI PATRIA
+row 1424 | jorge.garcia@kuepa.com | COLEGIO KUEPA
+row 1426 | josefrancisco.socarras@gmail.com | COLEGIO JOSÉ FRANCISCO SOCARRÁS (IED)
+row 1426 | coldisjosefrancsoc@redp.edu.co | COLEGIO JOSÉ FRANCISCO SOCARRÁS (IED)
+row 1427 | josemariavelaz.bogota@feyalegria.org.co | INST EDUC DIST FE Y ALEGRIA JOSE MARIA VELAZ
+row 1427 | escdinvacolombia11@redp.edu.co | INST EDUC DIST FE Y ALEGRIA JOSE MARIA VELAZ
+row 1428 | jsanrafael@hotmail.com | JARD INF Y GUARD SAN RAFAEL
+row 1429 | juandelrizzo@etb.net.co | COL SALESIANO JUAN DEL RIZZO
+row 1430 | jubagu0315@hotmail.com | LICEO MODERNO CELESTIN FREINET
+row 1431 | julian-velez@hotmail.com | INST DE EDUC MEDIA EMAUS
+row 1432 | julyocampo1@gmail.com | LIC INF NATHALIA
+row 1433 | kaikujardininfantil@gmail.com | JARDIN INFANTIL KAIKU
+row 1434 | karias78@unisalle.edu.co | INSTITUTO INFANTIL SANTO TOMÁS LA IGUALDAD
+row 1435 | kilanarenas@hotmail.com | COL CAMPESTRE MAXIMINO POITIERS
+row 1436 | kinderblancan@007mundo.com | KINDER BLANCA NIEVES
+row 1436 | rectoria@cch.edu.co | KINDER BLANCA NIEVES
+row 1437 | kindergartenamericano@yahoo.es | KINDERGARDEN AMERICANO
+row 1438 | info@ksi-bogota.com | COLEGIO KNIGHTSBRIDGE SCHOOLS INTERNATIONAL
+row 1439 | lafantasiadelconocimiento@hotmail.com | COLEGIO LA FANTASIA DEL CONOCIMIENTO
+row 1440 | liceolagranja@hotmail.com | LIC INTEGRAL LA GRANJA
+row 1441 | lakhumbre@yahoo.com | GIMN LA KHUMBRE
+row 1441 | lakhumbre@gmail.com | GIMN LA KHUMBRE
+row 1442 | laronda77@hotmail.com | PREESC LA RONDA DE LOS NIÑOS
+row 1443 | lasitgaitana@hotmail.com | LATINOAMERICANA DE SISTEMAS Y EDUCACION LASIT
+row 1444 | laspequenassemillas@yahoo.com | JARD INF PEQUEÑAS SEMILLAS
+row 1445 | las_suba@hotmail.com | LIC LOS ANGELES SUBA
+row 1446 | lasvillas@007mundo.com | GIMN INF LAS VILLAS
+row 1447 | latiacecy@yahoo.com | JARD INF TIA CECY
+row 1448 | latinoamericarcolibre@hotmail.com | JARDIN INFANTIL CASITA DEL SOL
+row 1449 | latinrous@gmail.com | GIMN LATINOAMERICANO
+row 1450 | lboston@liceoboston.edu.co | LIC BOSTON
+row 1450 | sec_acad@liceoboston.edu.co | LIC BOSTON
+row 1451 | ld.col@epm.net.co | DIDASCALIO NSTRA SRA DE LA ESPERANZA
+row 1452 | lecolombianito@hotmail.com | LIC EL COLOMBIANITO
+row 1452 | liceoelcolombianito123@gmail.com | LIC EL COLOMBIANITO
+row 1453 | lee5815@hotmail.com | LIC ESTRELLITA ESTUDIANTIL
+row 1453 | estrellitaestudiantil@hotmail.com | LIC ESTRELLITA ESTUDIANTIL
+row 1454 | lehemingway@hotmail.com | LIC ERNEST HEMINGWAY
+row 1455 | lepanto97@hotmail.com | CENT EDUC PARA JOVENES Y ADULTOS LEPANTO
+row 1456 | horizontes-abiertos@hotmail.com | JARD INF Y COL HORIZONTES ABIERTOS
+row 1457 | letrasyartes@yahoo.es | JARD INF LETRAS Y ARTES
+row 1458 | Lmmundonet@yahoo.es | LIC MODERNO MUNDO NET
+row 1459 | lfemeninocund@redp.edu.co | COLEGIO LICEO FEMENINO MERCEDES NARIÑO (IED)
+row 1460 | lfuentedesabiduria@hotmail.com | LIC PSICOPEDAG FUENTE DE SABIDURIA
+row 1461 | lhemi@lasalle.edu.co | LIC HNO MIGUEL LA SALLE
+row 1462 | licampdavid@unete.com | LIC CAMPO DAVID
+row 1462 | lcd@liceocampodavid.edu.co | LIC CAMPO DAVID
+row 1463 | licandresdiaz@hotmail.com | LIC ANDRES DIAZ VENERO DE LEIVA
+row 1464 | licbetania@yahoo.com | LIC MODERNO BETANIA
+row 1465 | liceo.crecerjuntos@gmail.com | LIC INF CRECER JUNTOS
+row 1466 | liceoamericas@hotmail.com | LIC CIAL LAS AMERICAS
+row 1467 | liceoabejamaya@yahoo.es | LIC PREESC LA ABEJA MAYA
+row 1468 | liceoacademicoshilton@hotmail.com | LIC ACAD SHILTON
+row 1469 | liceoalameda@hotmail.com | LICEO ALAMEDA
+row 1470 | liceoaltablanca@etb.net.co | COL ALTA BLANCA
+row 1471 | liceoandinodelsur@hotmail.com | LIC PEDAG ANDINO DEL SUR
+row 1472 | liceoantonio@hotmail.com | LIC ANTONIO BOLAÑOS
+row 1473 | liceoantonionarino11@gmail.com | LICEO ANTONIO NARIÑO
+row 1474 | liceoaprendamosjuntos_24@hotmail.com | LICEO INFANTIL APRENDAMOS JUNTOS
+row 1475 | liceoaprendiendocondodi@hotmail.com | LIC APRENDIENDO CON DODI
+row 1476 | liceoaranzazu@hotmail.com | LIC NSTRA SRA DE ARANZAZU
+row 1477 | liceoarkadia@yahoo.es | LIC ARKADIA COLOMBIA
+row 1478 | liceoavenidalasamericas@yahoo.com | LIC AVENIDA LAS AMERICAS
+row 1479 | liceo.bettelheim@hotmail.com | LIC BETTELHEIM
+row 1480 | liceobonanzas21@yahoo.com | LIC BONANZA SIGLO XXI
+row 1481 | liceo_boteritos@hotmail.com | LIC BOTERITOS
+row 1482 | liceobritanicosuperior@gmail.com | LICEO BRITANICO SUPERIOR (ANTES TEDUCAMOS 1A)
+row 1483 | liceocampestre2009@hotmail.com | LICEO CAMPESTRE FREINET DEL NORTE
+row 1484 | liceocampestre@cafam.com.co | LIC CAMPESTRE CAFAM
+row 1485 | liceocarolinadelsur2@hotmail.com | LIC CAROLINA DEL SUR 2
+row 1486 | liceocarolinamonsalve@yahoo.es | LIC CAROLINA MONSALVE
+row 1487 | liceo.castilla@yahoo.com | LIC PSICOPEDAG NUEVA CASTILLA
+row 1488 | liceocatherblanc@hotmail.com | LICEO PEDAGÓGICO CATHERBLANC
+row 1489 | liceocatolico@hotmail.com | LIC CATOLICO
+row 1490 | liceocentralamericas@hotmail.com | LICEO CENTRAL AMERICAS
+row 1491 | info@liceociudadcapital.edu.co | LICEO CUIDAD CAPITAL
+row 1492 | liceoclemente@hotmail.com | LIC INF SAN CLEMENTE
+row 1493 | liceocolombianito2001@hotmail.com | LIC DE DESARROLLO INFANTIL NUEVO COLOMBIANITO
+row 1494 | liceocolombia@yahoo.com.mx | LIC DEL EJERCITO PATRIA SECTOR NORTE B (LIC COLOMBIA)
+row 1494 | anjuher@yahoo.com | LIC DEL EJERCITO PATRIA SECTOR NORTE B (LIC COLOMBIA)
+row 1495 | liceo_columnas@yahoo.es | LIC LAS COLUMNAS
+row 1496 | liceo_contadora@hotmail.com | LIC CONTADORA
+row 1497 | liceocristianolavid@gmail.com | LICEO CRISTIANO LA VID
+row 1498 | liceocristianosinai@hotmail.com | LICEO CRISTIANO SINAÍ
+row 1499 | liceoctaviopaz@gmail.com | LIC OCTAVIO PAZ
+row 1500 | secretaria@liceoculturalmosquera.edu.co | LIC PSICOPEDAG CULTURAL
+row 1501 | liceodamelamano250@hotmail.com | LIC INF DAME LA MANO
+row 1502 | liceodeaplicacionpsicopedagogica@hotmail.com | LIC DE APLICACION PSICOPEDAGOGICO
+row 1503 | liceodecroly@hotmail.com | LICEO PSICOPEDAGÓGICO DECROLY
+row 1504 | liceodelcampo2@hotmail.com | LIC EMPRESARIAL DEL CAMPO
+row 1505 | liceodelcaribe@hotmail.com | LIC DEL CARIBE
+row 1506 | liceodelfos@hotmail.com | LIC PSICOPEDAG DELFOS
+row 1506 | unisaber@hotmail.com | LIC PSICOPEDAG DELFOS
+row 1507 | coliceodelosalpes@hotmail.com | LIC DE LOS ALPES
+row 1508 | ieliceolosangeles@yahoo.es | LIC DE LOS ANGELES
+row 1509 | famisierra@hotmail.com | LICEO DEMOCRATICO GABRIEL GARCIA MARQUEZ
+row 1510 | liceodeoxford@hotmail.com | LIC DE OXFORD
+row 1511 | liceodnj@hotmail.com | LICEO DIVINO NIÑO JESUS
+row 1511 | liceodnj@yahoo.es | LICEO DIVINO NIÑO JESUS
+row 1512 | liceoelcarmelo40@yahoo.es | LIC PSICOPEDAG EL CARMELO
+row 1513 | liceoelencanto@hotmail.com | LIC EL ENCANTO
+row 1514 | liceoelmundodelmanana@gmail.com | LIC EL MUNDO DEL MAÑANA
+row 1515 | liceo_el_rinconcito_del_saber@hotmail.com | LIC EL RINCONCITO DEL SABER
+row 1516 | liceoemanuelmarlui@hotmail.com | LIC EMMANUELE MARLUI
+row 1517 | liceoernestocardenal@hotmail.com | LIC ERNESTO CARDENAL
+row 1518 | liceoeucaristicomixto@hot.com | LIC EUCARISTICO MIXTO
+row 1519 | liceofalan@hotmail.com | LIC FALAN
+row 1520 | liceofesan@yahoo.com | LIC FESAN
+row 1521 | liceofeyser@hotmail.com | LIC TEC MICROEMPRESARIAL FEYSER GORDILLO ROJAS
+row 1522 | liceofranciscojulianolaya2013@gmail.com | LIC FRANCISCO JULIAN OLAYA
+row 1522 | yamile_misbebes@hotmail.com | LIC FRANCISCO JULIAN OLAYA
+row 1524 | liceogloberth@hotmail.com | LIC GLOBERTH MIXTO
+row 1525 | liceo_gran_virrey@yahoo.es | LIC EL GRAN VIRREY
+row 1525 | granvirrey@007mundo.com | LIC EL GRAN VIRREY
+row 1526 | liceohomerico@gmail.com | LIC HOMERICO
+row 1526 | rectorhomerico@gmail.com | LIC HOMERICO
+row 1527 | liceoinfantilsantarita72@hotmail.com | COL PARROQ MONSEÑOR EMILIO DE BRIGARD
+row 1528 | liceointegralsancarlos@yahoo.es | LIC INTEGRAL SAN CARLOS
+row 1529 | liceo-jacques@hotmail.com | LIC MODERNO JACQUES IVES COUSTEAU
+row 1530 | liceo_jefferson07@yahoo.es | LIC JEFFERSON
+row 1531 | liceojilgueros@hotmail.com | LIC PEDAG LOS JILGUEROS
+row 1532 | liceojm10@hotmail.com | LIC JUAN MIGUEL
+row 1533 | liceojorgerobledo2007@yahoo.com | LIC JORGE ROBLEDO
+row 1534 | liceokurtlewin_128@msn.com | LIC KURT LEWIN
+row 1535 | liceolafortalezasanblas@hotmail.com | LIC LA FORTALEZA
+row 1536 | liceolare@hotmail.com | LIC LA REAL ENSEÑANZA
+row 1537 | liceolasnieves@outlook.com | LIC NSTRA SRA DE LAS NIEVES
+row 1538 | liceolatinolls@hotmail.com | LIC LATINOAMERICANO DEL SUR
+row 1539 | liceo.lefountain@hotmail.com | LIC INF LE FOUNTAIN
+row 1540 | liceoleo@hotmail.com | LICEO CULTURAL LUIS ENRIQUE OSORIO
+row 1540 | liceoleo1@gmail.com | LICEO CULTURAL LUIS ENRIQUE OSORIO
+row 1541 | liceolopezosorio@hotmail.com | LIC CULT LOPEZ OSORIO
+row 1542 | liceolorenzogracian77@hotmail.com | LIC LORENZO GRACIAN
+row 1543 | liceolosalcazares@hotmail.com | LIC LOS ALCAZARES
+row 1544 | liceolosalcazares@hotmail.com | LIC LAS MERCEDES
+row 1544 | licmer@gmail.com | LIC LAS MERCEDES
+row 1545 | liceoloscentauros@hotmail.com | LIC LOS CENTAUROS
+row 1545 | jairoyayo@hotmail.com | LIC LOS CENTAUROS
+row 1546 | liceomagico2002@yahoo.com | LIC MI VIVIR MAGICO
+row 1547 | liceomallerland6@hotmail.com | LIC MALLERLAND
+row 1548 | liceomarianell@gmail.com | LIC MARIA NELL
+row 1549 | liceomariavictoria2@yahoo.com | LIC MARIA VICTORIA
+row 1550 | liceomatovelle@yahoo.com | LICEO MATOVELLE
+row 1551 | liceomayirandino@hotmail.com | LIC MAYOR ANDINO
+row 1552 | liceomishermanitos@gmail.com | LIC INF MIS HERMANITOS
+row 1553 | liceomodernobritanico7@hotmail.com | LICEO MODERNO BRITANICO
+row 1554 | liceomoderno.celestinfreinet@gmail.com | LICEO MODERNO CELESTIN FREINET
+row 1555 | liceomodernoleonbaez@hotmail.com | LIC MODERNO LEON BAEZ
+row 1556 | liceomodernosa@hotmail.com | LICEO MODERNO SUEÑOS DE LOS ANGELES
+row 1557 | liceomontecarmelocampestre@gmail.com | MI TALLER CREATIVO LICEO MONTECARMELO
+row 1558 | liceomorato@hotmail.com | LIC PSICOPEDAG MORATO
+row 1559 | liceojuvenilmoravia.2013@gmail.com | LIC JUVENIL DE MORAVIA
+row 1560 | liceomovimientosmagicos@hotmail.com | LICEO INFANTIL MOVIMIENTOS MAGICOS
+row 1561 | liceomww@latino.net.co | LIC MODERNO WALT WHITMAN
+row 1562 | liceo_nobel@hotmail.com | LIC ALFREDO NOBEL
+row 1563 | liceonuestrasenoradelasabiduria@outlook.es | LICEO PEDAGÓGICO NUESTRA SEÑORA DE LA SABIDURIA
+row 1563 | ingsistemnavas@hotmail.com | LICEO PEDAGÓGICO NUESTRA SEÑORA DE LA SABIDURIA
+row 1564 | liceonuevacolombia@hotmail.com | LIC NUEVA COLOMBIA
+row 1565 | liceo_nuevo_mundo@yahoo.com | LIC NUEVO MUNDO
+row 1566 | liceo.nuevosfundadores@hotmail.com | LICEO INFANTIL NUEVOS FUNDADORES
+row 1567 | liceop-americalatina@hotmail.com | LIC PSICOPEDAG AMERICA LATINA
+row 1568 | liceoparaisoinfantil@yahoo.es | LIC PSICOPEDAG EL PARAISO INFANTIL
+row 1569 | liceoparquedemoravia@hotmail.com | LIC PARQUE DE MORAVIA
+row 1570 | liceopatriaprimaria@hotmail.com | LIC DEL EJERCITO PATRIA SECTOR NORTE A (LICEO PATRIA)
+row 1571 | liceopaulofreire@hotmail.com | LICEO TÉCNICO BILINGÜE PAULO FREIRE
+row 1572 | liceopedagogicosannico@hotmail.com | LIC PEDAG SAN NICOLAS
+row 1573 | liceoprimerologros@hotmail.com | LIC INF MIS PRIMEROS LOGROS
+row 1574 | liceopsicopedagogicosanpablo@gmail.com | LIC PSICOPEDAG SAN PABLO
+row 1574 | administracion@liceosanpablo.edu.co | LIC PSICOPEDAG SAN PABLO
+row 1576 | liceoriobamba@hotmail.com | LICEO RIOBAMBA
+row 1577 | liceorocely@yahoo.com | LIC ROCELY
+row 1577 | info@lcc.edu.co | LIC ROCELY
+row 1578 | liceorozford@hotmail.com | LIC ROZFORD
+row 1579 | liceosalamanca@hotmail.com | LIC INF SALAMANCA
+row 1580 | liceosaltarines@hotmail.com | LIC INF MIS PEQUEÑOS SALTARINES
+row 1581 | lic_samaniego@yahoo.com | LIC SAMANIEGO
+row 1582 | liceosamario@hotmail.com | LIC SAMARIO
+row 1582 | colegioliceosamario@hotmail.com | LIC SAMARIO
+row 1583 | liceosanangelo@msn.com | LIC PSICOPEDAG SAN ANGELO
+row 1584 | liceosanbuenaventura@yahoo.com | LICEO PSICOPEDAGÓGICO SAN BUENAVENTURA
+row 1585 | liceosanjose74@hotmail.com | LIC SAN JOSE ORIENTAL
+row 1586 | liceosanleonmagno@hotmail.com | LIC SAN LEON MAGNO
+row 1587 | liceosanmateo7562@hotmail.com | LIC SAN MATEO
+row 1587 | liceosanmateo2820@hotmail.com | LIC SAN MATEO
+row 1588 | liceo_sanpablo@yahoo.com | LIC SAN PABLO
+row 1589 | liceosanrafaeldealicante@gmail.com | LICEO SAN RAFAEL DE ALICANTE
+row 1589 | bautistalandinez@yahoo.com | LICEO SAN RAFAEL DE ALICANTE
+row 1590 | liceosantaengracia@hotmail.com | LIC SANTA ENGRACIA
+row 1590 | licstaengracia@hotmail.com | LIC SANTA ENGRACIA
+row 1591 | liceo_santa_helena@hotmail.com | LIC SANTA HELENA
+row 1592 | liceosantahelena@hotmail.com | MATERNAL Y JARD INF LA ARDILLITA ESCOLAR
+row 1593 | liceosantaisabel@yahoo.es | LICEO SANTA ISABEL
+row 1594 | liceosantamatildeschool@yahoo.com | LIC PEDAG SANTA MATILDE
+row 1595 | liceosasab@hotmail.com | LIC SALOMON SABIO
+row 1596 | liceosigloxxi@gmail.com | LIC SIGLO XXI
+row 1597 | liceosoma@yahoo.com | LIC SOMA
+row 1598 | liceostapaula@hotmail.com | LIC SANTA PAULA DEL SUR
+row 1599 | liceostomasmp@yahoo.es | LIC INTEGRAL SANTO TOMAS
+row 1600 | liceotoledo@hotmail.com | LIC ANTONIO DE TOLEDO
+row 1600 | liceotoledo@yahoo.com.ar | LIC ANTONIO DE TOLEDO
+row 1601 | liceotomasmorales@gmail.com | LICEO TOMAS MORALES
+row 1602 | liceo_tommys@hotmail.com | LIC Y PREESC TOMMYS
+row 1603 | liceotrencito@yahoo.com | COLEGIO EINSTENIANO
+row 1604 | liceo@ucatolica.edu.co | LIC DE LA UNIVERSIDAD CATOLICA
+row 1605 | liceovalentina@hotmail.com | LIC INTEGRAL VALENTINA
+row 1606 | liceovdj@hotmail.com | LIC JUAN VERDEJO
+row 1607 | liceo.vida.amor.luz.2@gmail.com | LIC VAL (VIDA-AMOR-LUZ)
+row 1608 | liceovidainfantil@hotmail.com | LIC VIDA INFANTIL
+row 1609 | licjosecordoba@hotmail.com | LIC PSICOPEDAG JOSE CORDOBA
+row 1610 | licmisaos@yahoo.com | LIC PSICOPEDAG MIS PRIMEROS AÑOS
+row 1610 | liceopsicopedagogico123@gmail.com | LIC PSICOPEDAG MIS PRIMEROS AÑOS
+row 1611 | licoenordam@hotmail.com | LIC NORDAN
+row 1612 | liconal700@hotmail.com | LIC CIAL NUEVO ALEJANDRINO
+row 1613 | licsanrafael@gmail.com | LICEO SAN RAFAEL
+row 1614 | licteoremaluz@hotmail.com | LIC PSICOPEDAG EL TEOREMA DE APRENDER
+row 1615 | lighthousekinder@gmail.com | EL FARO PREESCOLAR
+row 1616 | ligialid@starmedia.com | LIC INF DESPERTAR
+row 1616 | licinfadespertar@gmail.com | LIC INF DESPERTAR
+row 1617 | ligoffi@hotmail.com | LICEO INFANTIL GOFFI
+row 1618 | liintcolombiaactiva@hotmail.com | LIC INTEGRAL COLOMBIA ACTIVA
+row 1619 | liludeco@hotmail.com | LIC LUDICO NUEVA COLOMBIA
+row 1620 | limagoretti23@hotmail.com | LIC MARIA GORETTI
+row 1621 | limnmencantado@hotmail.com | LIC INF MI NUEVO MUNDO ENCANTADO
+row 1621 | liencantado@gmail.com | LIC INF MI NUEVO MUNDO ENCANTADO
+row 1622 | linabeltran12@hotmail.com | JARD INF IDEAS CREATIVAS DE KENNEDY
+row 1623 | linessuba@yahoo.com | LIC LA NUEVA ESTANCIA DE SUBA
+row 1624 | linufan@hotmail.com | LIC NUEVA FANTASIA
+row 1625 | lipaes29@hotmail.com | LICEO PEDAGÓGICO FORJADORES DEL FUTURO
+row 1626 | Lipsiucrania@hotmail.com | LIC PSICOPEDAG UCRANIA
+row 1627 | lisamber@hotmail.com | LIC SAN BERNARDO
+row 1628 | llm@laciudad.com | LIC LINGÜISTICO MODERNO LTDA
+row 1629 | llondres@hotmail.com | LIC DE LONDRES
+row 1630 | lluviadebendiciones@hotmail.com | COL LLUVIA DE BENDICIONES
+row 1631 | lmarialeonza@yahoo.com | LIC MARIA LEONZA
+row 1632 | lmmiscompaneritos@hotmail.com | LIC MODERNO MIS COMPAÑERITOS
+row 1633 | lnalagustinnietoca14@educacionbogota.edu.co | COLEGIO LICEO NACIONAL AGUSTIN NIETO CABALLERO (IED)
+row 1634 | lnalantoniasantos14@educacionbogota.edu.co | COLEGIO LICEO NACIONAL ANTONIA SANTOS (IED)
+row 1635 | lnalpolicarpasalav3@educacionbogota.edu.co | COLEGIO POLICARPA SALAVARRIETA (IED)
+row 1636 | locascabecitas_p@hotmail.com | JARD INF LOCAS CABECITAS
+row 1637 | logabmis@yahoo.com | LICEO GABRIELA MISTRAL
+row 1638 | lopevega84@hotmail.com | COL LOPE DE VEGA
+row 1639 | lorenzodealcantuz20@yahoo.es | COL LORENZO DE ALCANTUZ
+row 1640 | los_delfines@yahoo.es | LIC PEDAG LOS DELFINES
+row 1641 | g.e.c.s@hotmail.com | GIMNASIO ESPECIALIZADO LA CAMPIÑA DE SUBA
+row 1642 | lpaugustocomte@hotmail.com | LIC PEDAG AUGUSTO COMTE
+row 1643 | lpboliv@hotmail.com | LIC PSICOPEDAG BOLIVIA
+row 1644 | lp_carlosandres@hotmail.com | LIC PEDAG CARLOS ANDRES
+row 1645 | lpedagogicolospinos@gmail.com | CENTRO EDUCATIVO PARA EL DESARROLLO DELPENSAMIENTO AVANZADO C.E.P.A.
+row 1646 | lpinares@hotmail.com | LIC MODERNO PINARES
+row 1647 | lpmendeleev@hotmail.com | LIC PEDAGOGICO MENDELEV
+row 1647 | varned08@hotmail.com | LIC PEDAGOGICO MENDELEV
+row 1648 | lpmfs2007@hotmail.com | LICEO PSICOPEDAGOGICO MARCO FIDEL SUAREZ
+row 1649 | lpmm1987@hotmail.com | LIC PEDAG MARCEL MARCEAU
+row 1650 | lpsgm@tutopia.com | LIC PARROQ SAN GREGORIO MAGNO
+row 1651 | lpsj2003@yahoo.com | LIC PARROQ SAN JOSE
+row 1652 | lptesordelsaber@hotmail.com | LIC PREESC EL TESORO DEL SABER
+row 1653 | lptibabita@hotmail.com | LIC PSICOPEDAG TIBABITA
+row 1654 | lsantaanadelsur@hotmail.com | LIC SANTA ANA DEL SUR
+row 1654 | lsantaanadelsur@gmail.com | LIC SANTA ANA DEL SUR
+row 1655 | lsbesart@gmail.com | LIC DEL EJERCITO PATRIA SECTOR SUR C (SANTA BARBARA)
+row 1656 | lsegovia@cable.net.co | LIC SEGOVIA
+row 1657 | lsj48@hotmail.com | LIC SAN JORGE
+row 1657 | fannyalmenarez@hotmail.com | LIC SAN JORGE
+row 1658 | lsssendero@hotmail.com | LIC SENDERO DEL SABER
+row 1660 | lucarta@starmedia.com | COL VASCO NUÑEZ DE BALBOA
+row 1660 | colvasco@hotmail.com | COL VASCO NUÑEZ DE BALBOA
+row 1661 | lucyacorrea@yahoo.com | JARD INF MI PEQUEÑO GRAN MUNDO
+row 1662 | colegiopopularbolivariano@hotmail.com | COL POPULAR BOLIVARIANO
+row 1663 | luisalfonso3@yahoo.es | CENT PANAMERICANO DE CAPACITACION SEDE ESTRADA
+row 1663 | ferve2000@hotmail.com | CENT PANAMERICANO DE CAPACITACION SEDE ESTRADA
+row 1664 | luisferzorro@yahoo.com | COLEGIO AMANECER DE LUCES
+row 1665 | lulu3514@hotmail.com | JARD PSICOPEDAG LA PEQUEÑA LULU
+row 1665 | luzmarinape@yahoo.es | JARD PSICOPEDAG LA PEQUEÑA LULU
+row 1666 | gimnasiosantamariadelalcazar@yahoo.com | GIMN SANTA MARIA DEL ALCAZAR
+row 1667 | lu_me_re@hotmail.com | LIC PEDAG MONTFORTIANO
+row 1667 | nelson_herna@yahoo.com | LIC PEDAG MONTFORTIANO
+row 1668 | lusadi_2003@hotmail.com | NUEVO COL LUSADI
+row 1669 | lutherking25@yahoo.com | LIC LUTHER KING
+row 1670 | luzmerycrd@gmail.com | LICEO CRISTOBAL DE OLID
+row 1670 | ingridcard17@hotmail.com | LICEO CRISTOBAL DE OLID
+row 1671 | luzmerycrd@hotmail.com | COLEGIO LA AVENTURA DEL SABER
+row 1672 | luzmerygp@hotmail.com | INST PEDAG FUENTECITA DEL SABER
+row 1672 | fuentecitadelsaber@hotmail.com | INST PEDAG FUENTECITA DEL SABER
+row 1673 | ma.alejandra.infante@gmail.com | JARD INF CASITA FELIZ
+row 1673 | marialejandra53@hotmail.com | JARD INF CASITA FELIZ
+row 1674 | macosta2010@hotmail.com | COLEGIO GLENN DOMAN
+row 1675 | madrigal.school@hotmail.com | LIC PEDAG MADRIGAL
+row 1676 | maelyga@yahoo.es | LIC INF LOS FUNDADORES
+row 1677 | magdisrive@hotmail.com | COL INST INSCAP SEDE FERIAS
+row 1678 | mahiquime@yahoo.com.mx | COL CIUDAD BOLIVAR
+row 1679 | maitespi@gmail.com | JARD INF INFANCIA CREATIVA
+row 1680 | mamaisabel01@yahoo.com | JARD INF MAMA ISABEL
+row 1681 | manantliceo@hotmail.com | LIC MANANTIAL DE VIDA ETERNA
+row 1682 | MANUELROAAVIL@hotmail.com | EXTERN SIMON BOLIVAR
+row 1682 | externadosimonbolivar.edu@hotmail.com | EXTERN SIMON BOLIVAR
+row 1683 | maranata@007mundo.com | LIC MARANATA
+row 1684 | marbosa1@yahoo.es | INST TEC CIAL MARMATOS (INST MODERNO BOSA)
+row 1685 | marcahac1014@yahoo.es | LICEO MAYOR DE PALERMO
+row 1686 | marcela.ariza@iragua.edu.co | ASPAEN GIMNASIO IRAGUA
+row 1687 | marealgonz@yahoo.es | GIMNASIO PEDAGOGICO PIAGET
+row 1688 | margaritabosco@hotmail.com | CENT CIAL DE EDUC MEDIA MARGARITA BOSCO
+row 1688 | secretaria@colegiomargaritab.com | CENT CIAL DE EDUC MEDIA MARGARITA BOSCO
+row 1689 | mariadelaidahoy@hotmail.com | COL MARIA ADELAIDA HOY
+row 1690 | mariadelp2004@yahoo.es | LICEO HELEN MOR
+row 1691 | mariaisabel-gsarectora@hotmail.com | GIMNASIO SAN ANGELO
+row 1691 | balvarez_isaza@hotmail.com | GIMNASIO SAN ANGELO
+row 1692 | mariaisabellizarraga@hotmail.com | LIC NAVARRA
+row 1693 | maria_landines@hotmail.com | COLEGIO SAN GABRIEL
+row 1693 | entregasprofes@hotmail.com | COLEGIO SAN GABRIEL
+row 1694 | marinfantiles@hotmail.com | PREESC TRAVESIAS INFANTILES
+row 1694 | preescolartravesiasinfantiles@gmail.com | PREESC TRAVESIAS INFANTILES
+row 1695 | maritzaparra10@hotmail.com | JARDÍN PSICOPEDAGÓGICO GOTICAS DE GENTE
+row 1696 | marlena-elena@hotmail.com | JARDÍN INFANTIL PAJARITOS CONSTRUCTORES
+row 1697 | marthaforero2002@yahoo.com | JARD INF BAMBI DE MODELIA
+row 1698 | marthalu_kindertime@hotmail.com | JARD INF LA HORA DEL KINDER
+row 1699 | marthaluz@hotmail.com | COL NIÑOS DE COLOMBIA
+row 1700 | marthamahecha14@hotmail.com | JARD INF EL MAGICO MUNDO DE LOS NIÑOS
+row 1701 | marthamon@tutopia.com | JARD INF TALLER CREATIVO EL SEÑOR DON GATO
+row 1702 | marthay_laurita@starmedia.com | LIC INF EL PORTAL DE LOS MUÑECOS
+row 1702 | miel15-@hotmail.com | LIC INF EL PORTAL DE LOS MUÑECOS
+row 1703 | martinpacto@hotmail.com | COL CRISTIANO EL PACTO
+row 1704 | maryguerrero8@hotmail.com | COL BLAISE PASCAL
+row 1704 | libiroga@hotmail.com | COL BLAISE PASCAL
+row 1705 | maxplanck_1enbogota@hotmail.com | LIC MAX PLANCK
+row 1706 | maxtil1989@hotmail.com | COLEGIO RENE DESCARTES
+row 1707 | mayordeoccidente@hotmail.com | GIMNASIO MAYOR DE OCCIDENTE
+row 1708 | mcmrey@yahoo.com | JARD INF FORTALEZA DEL SABER
+row 1709 | mcrisvegah@yahoo.es | LIC EL MUNDO DE LOS NIÑOS
+row 1710 | meal64@hotmail.com | GIMN CRISTIANO SHEKINAH
+row 1711 | mercantilsuba@hotmail.com | COLEGIO MERCANTIL
+row 1712 | meryguevarasuarez@hotmail.com | JARD INF TRAVESURAS DE JOSELITO
+row 1713 | mfcardenas@uol.com.co | LIC DIANA PAOLA
+row 1714 | mhenao@urosario.edu.co | COL MAYOR DE NSTRA SRA DEL ROSARIO
+row 1715 | mibellangelita2@yahoo.es | COLEGIO MI BELLA ANGELITA
+row 1715 | maryuvela@yahoo.es | COLEGIO MI BELLA ANGELITA
+row 1715 | andrea_giraldov@yahoo.com | COLEGIO MI BELLA ANGELITA
+row 1716 | michelineschool@tutopia.com | COL BILING MICHELINES SCHOOL
+row 1717 | midulceencuentro@hotmail.com | JARD INF MI DULCE ENCUENTRO
+row 1718 | midulcegimnasio@yahoo.com | JARDIN INFANTIL MI DULCE GIMNASIO
+row 1719 | migrambi@hotmail.com | JARD INF MI GRAN AMIGO BILINGÜE
+row 1719 | migranamigobilingue1@yahoo.com.co | JARD INF MI GRAN AMIGO BILINGÜE
+row 1720 | miguelasturias@hotmail.com | COL MIGUEL ANGEL ASTURIAS
+row 1721 | miinfanciacreativa@hotmail.com | LICEO MI INFANCIA CREATIVA
+row 1722 | milene.14@hotmail.com | GIMN EDUC CUNDINAMARCA
+row 1723 | milisa2@yahoo.es | LIC INTEGRAL SAN AGUSTÍN
+row 1723 | secrelisa15@hotmail.com | LIC INTEGRAL SAN AGUSTÍN
+row 1724 | miloton@hotmail.com | GIMN MODERNO JOHN ENDERS
+row 1725 | mimoliza2002@yahoo.com | JARD INF LA MAGIA DEL AMOR
+row 1725 | josein05@yahoo.com | JARD INF LA MAGIA DEL AMOR
+row 1726 | mimoreno@santarsicio.edu.co | COL SAN TARSICIO
+row 1727 | mimositosdoris@hotmail.com | MIMOSITOS LICEO INFANTIL
+row 1728 | mimundoideal@hotmail.com | LIC INF MI MUNDO IDEAL
+row 1728 | w.daza.m@hotmail.com | LIC INF MI MUNDO IDEAL
+row 1729 | luigui629@hotmail.es | GUARD Y JARD MIS ADORABLES BEBES
+row 1730 | mis_buhitos@hotmail.com | JARD INF MIS BUHITOS
+row 1731 | misprimerostrazos@gmail.com | JARD INF MIS PRIMEROS TRAZOS
+row 1732 | mistravesuras_17@hotmail.com | JARDÍN INFANTIL MIS PEQUEÑAS TRAVESURAS
+row 1733 | MiTallercito1@starmedia.com | JARD INF MI TALLERCITO MYRIAM T
+row 1734 | mjzuleta@csm.edu.co | COL SANTA MARIA
+row 1734 | rectora@csm.com | COL SANTA MARIA
+row 1735 | mlrcoboscaclaret@coneidhu.org | COLEGIO MARIO LUIS RODRIGUEZ COBOS
+row 1735 | adrinino84@hotmail.com | COLEGIO MARIO LUIS RODRIGUEZ COBOS
+row 1736 | moliararoto@hotmail.com | JARD INF EMBRIOLOGIA DEL SABER
+row 1736 | jiembriologiadelsaber.edu@hotmail.es | JARD INF EMBRIOLOGIA DEL SABER
+row 1737 | momentosfelices@starmedia.com | PREESC MOMENTOS FELICES
+row 1737 | pmomentosfelices@yahoo.com | PREESC MOMENTOS FELICES
+row 1738 | mpmejia@007mundo.com | COL ANTONIO VIVALDI
+row 1739 | mpm@mipequenomundo.edu.co | JARD INF MI PEQUEÑO MUNDO BARRETO GOMEZ Y CIA LTDA
+row 1740 | msamper@emiliovalenzuela.edu.co | COL EMILIO VALENZUELA
+row 1740 | mramirez@emiliovalenzuela.edu.co | COL EMILIO VALENZUELA
+row 1741 | munecos_figuras@hotmail.com | COL MUÑECOS Y FIGURAS
+row 1742 | myriamte26@hotmail.com | COL MENDEZ
+row 1743 | myrosg@hotmail.com | INST CONTINENTAL
+row 1744 | natamca@yahoo.com.ar | JARD INF UNIVERSO DEL SABER
+row 1745 | nebejaranob@compensar.com | INSTITUTO EDUCATIVO FUTURO HOY
+row 1746 | nelson.mandela08030@gmail.com | COLEGIO NELSON MANDELA (IED)
+row 1747 | nenitacm@hotmail.com | JARD INF MANITAS FELICES
+row 1748 | nellystella1031@hotmail.com | JARDIN INFANTIL UNIVERSO MAGICO
+row 1748 | unimagico5@hotmail.com | JARDIN INFANTIL UNIVERSO MAGICO
+row 1749 | ninosciegos@hotmail.com | INST NIÑOS CIEGOS FUND JUAN ANTONIO PARDO OSPINA
+row 1750 | ninosmagficos@yahoo.es | JARDIN INFANTIL NIÑOS MAGICOS
+row 1750 | dianayate@gmail.com | JARDIN INFANTIL NIÑOS MAGICOS
+row 1751 | recepcionlpnc@gmail.com | NUEVO LIC PSICOPEDAGOGICO
+row 1752 | nomade@etb.net.co | CENTRO EDUCATIVO NOMADE-PROYECTO ARTISTICO AMBIENTAL
+row 1753 | norarivera57@hotmail.com | GIMN PSICOPEDAG VILLA MADRIGAL (ANTES JARD INF MARAVILLOSO)
+row 1754 | nsperpetuosocorro@hotmail.com | COL DE NSTRA SRA DEL PERPETUO SOCORRO
+row 1754 | milemanito@hotmail.com | COL DE NSTRA SRA DEL PERPETUO SOCORRO
+row 1755 | nuestrasradelaluz@yahoo.com | LICEO Y PREESCOLAR NUESTRA SEÑORA DE LA LUZ
+row 1756 | nuestrocarrusel@hotmail.com | JARD INF CARRUSEL
+row 1757 | nuevaalejandria@hotmail.com | COL BILING NUEVA ALEJANDRIA
+row 1758 | nuevaciencia@tutopia.com | COL NUEVA CIENCIA
+row 1759 | nuevoliceoacademico@hotmail.com | NUEVO LIC ACADEMICO
+row 1760 | nuevoliceosantaclara@hotmail.com | NUEVO LIC SANTA CLARA
+row 1761 | nuevoparaiso1994@yahoo.com | COL NUEVO PARAISO
+row 1762 | nuevosanluisgonzaga@tutopia.com | COL NUEVO SAN LUIS GONZAGA
+row 1762 | nuevosanluisgonzaga@hotmail.com | COL NUEVO SAN LUIS GONZAGA
+row 1763 | nuevosciudadanos26@gmail.com | COL NUEVOS CIUDADANOS DE MARANDU
+row 1764 | nuevosnandre5@gmail.com | COLEGIO NUEVO SAN ANDRES DE LOS ALTOS (IED)
+row 1765 | nuevovivir22@hotmail.com | GIMN INF NUEVO VIVIR
+row 1766 | nugarte_p@hotmail.com | COL NSTRA SRA DE LAS VICTORIAS
+row 1767 | numerosyletras@hotmail.com | COL NUMEROS Y LETRAS
+row 1767 | colegionumerosyletras@hotmail.com | COL NUMEROS Y LETRAS
+row 1768 | nury386@hotmail.com | LIC AYACUCHO
+row 1769 | nusefa.dibie@policia.gov.co | COL NSTRA SRA DE FATIMA POLINAL
+row 1769 | nusefabt@hotmail.com | COL NSTRA SRA DE FATIMA POLINAL
+row 1770 | nvo_lic_granadino@hotmail.com | NUEVO LIC GRANADINO
+row 1771 | olasdealegria@hotmail.com | JARD INF OLAS DE ALEGRIA
+row 1772 | olgamariasr@hotmail.com | COL ENDRICH
+row 1773 | omep_colombia@hotmail.com | CENT ESTUDIOS PSICOPEDAG
+row 1774 | omep_colombia@hotmail.com | GIMN LOS CIPRESES
+row 1775 | onsanabria@tutopia.com | JARD INF JUGANDO CON LA PATITA DEYSI
+row 1776 | orestesindici@yahoo.com | INST ORESTES SINDICI
+row 1777 | oriamnajhasneu@hotmail.com | COL JOSE SANTOS GUTIERREZ
+row 1778 | oscar89tc@hotmail.com | COLEGIO MARIO LUIS RODRIGUEZ COBOS
+row 1779 | oscarsanchez33@hotmail.com | LIC CARMELITA
+row 1780 | ositodemiel@etb.net.co | JARDÍN INFANTIL OSITO DE MIEL
+row 1781 | osoriocontabilidad@yahoo.es | JARD INF MANITAS CREATIVAS ALEGRES
+row 1782 | palu2@laciudad.com | LIC CULT LAS AMERICAS
+row 1783 | paoladiazrodriguez@yahoo.es | LIC INF Y GUARD LOS TATICOS
+row 1784 | parroquialrosario@yahoo.es | COL PARROQ NSTRA SRA DEL ROSARIO
+row 1785 | parroquialsanandres@yahoo.es | COLEGIO PARROQUIAL SAN ANDRES APOSTOL
+row 1786 | pasitosalfuturo@hotmail.com | LIC MATERNO INF PASITOS AL FUTURO
+row 1787 | pasosfirmes@hotmail.com | COL PASOS FIRMES
+row 1788 | patber27@yahoo.com | GIMN SUPER BABY
+row 1789 | paticosdelmar2010@yahoo.com | TALLER INF PATICOS DEL MAR
+row 1790 | directoragoofy@gmail.com | LIC INF GOOFY
+row 1791 | pedagogicoliceo@hotmail.com | LIC PEDAGOGICO
+row 1792 | pedrodeheredia@etb.net.co | COL PEDRO DE HEREDIA
+row 1793 | pedronolasco@tutopia.com | COL MERCEDARIO SAN PEDRO NOLASCO
+row 1794 | pensarandino@hotmail.com | COLEGIO PENSAR ANDINO
+row 1795 | pequemar96@hotmail.com | JARD INF PEQUEÑAS MARAVILLAS
+row 1796 | pequenosencantos@hotmail.com | JARD INF PEQUEÑOS ENCANTOS
+row 1796 | dianaramirezdirecciongeneral@hotmail.com | JARD INF PEQUEÑOS ENCANTOS
+row 1796 | preescolare@hotmail.com | JARD INF PEQUEÑOS ENCANTOS
+row 1797 | PERFIBELAIDES@YAHOO.ES | GIMN PEDAG VIDA Y SABER
+row 1797 | colegiovidaysaber@gmail.com | GIMN PEDAG VIDA Y SABER
+row 1798 | personitasdelmilenio@hotmail.com | JARDÍN INFANTIL PERSONITAS DEL MILENIO
+row 1799 | personitasingeniosas@yahoo.com | JARD INF PERSONITAS INGENIOSAS
+row 1800 | pestalozzi98@hotmail.com | LIC PEDAG ENRIQUE PESTALOZZI
+row 1801 | pgbaldaa@hotmail.com | JARD INF EL RENACUAJO PASEADOR
+row 1802 | picarubur@hotmail.com | JARD INF PICARDIAS Y BURBUJAS
+row 1803 | pilaresdelapaz@hotmail.com | COL PSICOPEDAG PILARES DE LA PAZ
+row 1804 | pinarditos@gmail.com | CENT EDUC PINARDI
+row 1805 | pinarin@etb.net.co | JARD PEDAG PINARIN
+row 1806 | pinos@gimnasiolospinos.edu.co | GIMN LOS PINOS
+row 1807 | pinzonuseche@hotmail.com | JARDIN INFANTIL CAMPESTRE MI BELLA IMAGEN
+row 1808 | pinzonuseche@hotmail.com | JARD PSICOPEDAG PARQUE DE LAS VOCALES
+row 1809 | pitagoras@pitagoras.edu.co | INST DE BTO TEC COMERCIAL PITAGORAS
+row 1810 | plazadelosninos@gmail.com | JARDIN DE INFANCIA PLAZA DE LOS NIÑOS
+row 1812 | pmanyanetbogota@hotmail.com | COLEGIO PADRE MANYANET - BOGOTA
+row 1813 | politecnicounicap@yahoo.es | POLITECNICO UNIVERSAL DE CAPACITACION
+row 1814 | pompinytatarin@hotmail.com | JARD INF POMPIN Y TATARIN
+row 1815 | poussepin78@hotmail.com | LIC INF POUSSEPIN
+row 1816 | preesantamaria@yahoo.com | GIMN SANTA MARIA DE LA COLINA
+row 1816 | mandi.reina706@gmail.com | GIMN SANTA MARIA DE LA COLINA
+row 1817 | preescolar.despertares@gmail.com | PREESCOLAR INTEGRAL DE ESTIMULACION ADECUALDA DESPERTARES
+row 1818 | preescolareysol@gmail.com | PREESC CREATIVOS REY Y SOL
+row 1819 | preescolarkindermusik@hotmail.com | KINDERMUSIKAL PREESCOLAR
+row 1820 | preescolarlosandes@gmail.com | JARDIN INFANTIL PREESCOLAR LOS ANDES
+row 1821 | preescolarmundomagicoabc@yahoo.com | PREESCOLAR MUNDO MAGICO ABC
+row 1822 | preescolarsantapaula@hotmail.com | PREESC SANTA PAULA
+row 1823 | preescolarsemillas@gmail.com | PREESCOLAR ARTÍSTICO AMBIENTAL SEMILLAS
+row 1824 | prescobarrilete@hotmail.com | PREESC BARRILETE
+row 1825 | presentacionsf@gmail.com | COL DE LA PRESENTACION SANS FACON
+row 1825 | ilsagomez1@gmail.com | COL DE LA PRESENTACION SANS FACON
+row 1826 | procesos@dalzon.edu.co | COL EMMANUEL D ALZON
+row 1826 | luz.avellaneda@dalzon.edu.co | COL EMMANUEL D ALZON
+row 1827 | profe_martha40@hotmail.com | JARD INF CHABITA
+row 1828 | profesor34@hotmail.com | LICEO PEDAGOGICO EL SABER
+row 1829 | promesasdelmanana@hotmail.com | CENT DE EDUC INF PROMESAS DEL MAÑANA
+row 1830 | proviseur@lfbogota.com | LIC FRANCES LOUIS PASTEUR
+row 1831 | psicoacacia@andinet.com | COL PSICOPEDAG LA ACACIA LTDA
+row 1831 | psicoacacia@etb.net.co | COL PSICOPEDAG LA ACACIA LTDA
+row 1832 | psicovillamayor2001@tutopia.com | COL PSICOPEDAG VILLA MAYOR
+row 1833 | cole_urantia@yahoo.es | COL PSICOTECNICO DE URANTIA
+row 1834 | puriperez01@hotmail.com | COL EL CARMEN TERESIANO
+row 1835 | qalegrias@yahoo.es | GIMN LAS ALEGRIAS DE CRECER
+row 1836 | qgabriela@hotmail.com | GIMN INTEGRAL MODERNO
+row 1837 | qmmmc@fundacionsanantonio.org | GIMN MONSEÑOR MANUEL MARIA CAMARGO
+row 1838 | rafaelcogolloa@yahoo.es | GIMN BOLIVAR II
+row 1839 | ragudelom@hotmail.com | COL COLOMBO FLORIDA BILINGÜE
+row 1840 | ramonbjimeno@yahoo.com | COL RAMON B JIMENO
+row 1841 | rayitosdesol@hotmail.com | JARD INF SALACUNA RAYITOS DEL SOL
+row 1842 | realcol89@hotmail.com | GIMN REAL DE COLOMBIA
+row 1843 | realescandianvo@etb.net.co | COL REAL ESCANDINAVO
+row 1844 | realespana@telecorp.net.co | LIC REAL ESPAÑA
+row 1846 | rectorallc@hotmail.com | LIC LA CORUÑA
+row 1846 | jemafohe@hotmail.com | LIC LA CORUÑA
+row 1847 | rectora@mireino.edu.co | GIMNASIO NUEVO REINO
+row 1847 | mireino72@hotmail.com | GIMNASIO NUEVO REINO
+row 1847 | gimnasionuevoreino@gmail.com | GIMNASIO NUEVO REINO
+row 1848 | rector@englishschool.edu.co | COLEGIO DE INGLATERRA (THE ENGLISH SCHOOL)
+row 1848 | lerivas@englishschool.edu.co | COLEGIO DE INGLATERRA (THE ENGLISH SCHOOL)
+row 1848 | nmoreno@englishschool.edu.co | COLEGIO DE INGLATERRA (THE ENGLISH SCHOOL)
+row 1850 | rectoria@angloamericanobogota.edu.co | COL ANGLO AMERICANO
+row 1851 | rectoriaave@ave.edu.co | COL VIRTUAL SIGLO XXI
+row 1851 | secretariageneral@ave.edu.co | COL VIRTUAL SIGLO XXI
+row 1852 | rectoria_bachillerato@hotmail.com | CORP TECNOLG EMPRESARIAL
+row 1853 | rectoria@campestre.edu.co | GIMN CAMPESTRE
+row 1854 | rectoria@cch.edu.co | COL COLOMBO HEBREO
+row 1854 | secacademica@cch.edu.co | COL COLOMBO HEBREO
+row 1855 | rectoria@cemoden.edu.co | INST CEMODEN
+row 1855 | contacto@cemoden.edu.co | INST CEMODEN
+row 1856 | rectoriaclemhol@gmail.com | COLEGIO CLEMENCIA HOLGUIN DE URDANETA (IED)
+row 1857 | rectoria@cocove.edu.co | COL COOP VENECIA
+row 1857 | secretaria@cocove.edu.co | COL COOP VENECIA
+row 1857 | coordinación@hotmail.com | COL COOP VENECIA
+row 1858 | rectoria@colamericano.edu.co | COL AMERICANO DE BOGOTA
+row 1859 | rectoria@colegiobilinguesangabrielarcangel.edu.co | COL BILING SAN GABRIEL ARCANGEL
+row 1861 | rectoria@colegioclaracasas.edu.co | FUND COL CLARA CASAS MORALES
+row 1862 | rectoriacolegio@colsanter.edu.co | COL SANTA TERESA DE JESUS
+row 1862 | secretaria@colsanter.edu.co | COL SANTA TERESA DE JESUS
+row 1863 | rectoria@colegiodelosandes.edu.co | COL DE LOS ANDES
+row 1863 | secretariaandes@gmail.com | COL DE LOS ANDES
+row 1863 | colegiodelosandes@gmail.com | COL DE LOS ANDES
+row 1864 | rectoria@colegiomariainmaculada.edu.co | COL MARIA INMACULADA
+row 1864 | secretaria@colegiomariainmaculada.edu.co | COL MARIA INMACULADA
+row 1865 | rectoria@colegionazareth.edu.co | COL NSTRA SRA DE NAZARETH
+row 1865 | secretaria@colegionazareth.edu.co | COL NSTRA SRA DE NAZARETH
+row 1866 | rectoria@colegiosannico.edu.co | JARD GUARD MARQUESITOS DE PONTEVEDRA
+row 1867 | rectoria@colegiosantaluisa.edu.co | COL SANTA LUISA
+row 1867 | secretaria.academica2@colegiosantaluisa.edu.co | COL SANTA LUISA
+row 1868 | rectoria@colegiosantotoribio.edu.co | COL SANTO TORIBIO DE MONGROVEJO
+row 1869 | colterlisieux@007mundo.com | COL TERESITA DE LISIEUX (INST LISIEUX)
+row 1870 | rectoriacolombosueco@hotmail.com | INST TEC COLOMBO SUECO
+row 1871 | rectoria@colpilarch.edu.co | COL DE NSTRA SRA DEL PILAR (CHAPINERO)
+row 1871 | colpilarch@hotmail.com | COL DE NSTRA SRA DEL PILAR (CHAPINERO)
+row 1873 | rectoria@colsabibogota.edu.co | COL NSTRA SRA DE LA SABIDURIA
+row 1873 | secretariaacademica@colsabibogota.edu.co | COL NSTRA SRA DE LA SABIDURIA
+row 1874 | inscoop_rector@hotmail.com | INST SUP COOPERATIVO
+row 1875 | rectoria.delbosque@uan.edu.co | COL DEL BOSQUE
+row 1875 | tesoreria.delbosque@uan.edu.co | COL DEL BOSQUE
+row 1876 | annitaleal@hotmail.com | GIMNASIO INGLES CAMPESTRE
+row 1877 | rectoria@gimnasiovolta.edu.co | GIMN ALESSANDRO VOLTA
+row 1877 | s-academica@gimnasiovolta.edu.co | GIMN ALESSANDRO VOLTA
+row 1878 | rectoria@glm.edu.co | GIMN LA MONTAÑA
+row 1879 | rectoria@institutohenaoyarrubla.edu.co | INST HENAO Y ARRUBLA
+row 1879 | secretaria@institutohenaoyarrubla.edu.co | INST HENAO Y ARRUBLA
+row 1880 | rectoria@liceodecervantesretiro.edu.co | LIC DE CERVANTES EL RETIRO
+row 1881 | rectoria@losportales.edu.co | FUND GIMN LOS PORTALES
+row 1881 | l.bocanegra@losportales.edu.co | FUND GIMN LOS PORTALES
+row 1883 | rectoriasiglo21@colegiosminutodedios.edu.co | COL EL MINUTO DE DIOS SIGLO XXI
+row 1883 | siglo21@colegiosminutodedios.edu.co | COL EL MINUTO DE DIOS SIGLO XXI
+row 1884 | rectoria@tapsandes.edu.co | COL TALLER PSICOPEDAG DE LOS ANDES
+row 1884 | vicerrectoria@tapsandes.edu.co | COL TALLER PSICOPEDAG DE LOS ANDES
+row 1884 | secretaria@tapsandes.edu.co | COL TALLER PSICOPEDAG DE LOS ANDES
+row 1885 | rectoria@tecnologicodelsur.edu.co | FUND INST TECNOLOGICO DEL SUR
+row 1885 | coordinaciongeneral@tecnologicodelsur.edu.co | FUND INST TECNOLOGICO DEL SUR
+row 1886 | rectoria_uefm@yahoo.es | UNID EDUC EL FUTURO DEL MAÑANA
+row 1887 | rectoria.usme@uan.edu.co | COL DE LA UNIVERSIDAD ANTONIO NARIÑO
+row 1887 | cuan_2006@yahoo.es | COL DE LA UNIVERSIDAD ANTONIO NARIÑO
+row 1888 | rectorliceo@ulagrancolombia.edu.co | LIC JULIO CESAR GARCIA
+row 1889 | rector@sancarlos.edu.co | COL SAN CARLOS
+row 1890 | reinadeescocia@hotmail.com | COL SANTA MARGARITA REINA DE ESCOCIA
+row 1890 | stamargaritareina@hotmail.com | COL SANTA MARGARITA REINA DE ESCOCIA
+row 1892 | reyescatolicos.co@mecd.es | CENT EDUC Y CULT ESPAÑOL REYES CATOLICOS
+row 1893 | rgotilus66@hotmail.com | JARDIN INFANTIL GOTICAS DE ILUSIONES
+row 1894 | rinausa2@hotmail.com | COL CASA ACAD CULTURAL
+row 1895 | rincon_cientifico@hotmail.com | JARDÍN INFANTIL EL RINCÓN DEL ESPÍRITU CIENTÍFICO
+row 1896 | rosaldesuba@yahoo.es | INST PSICOPEDAG ROSAL DE SUBA
+row 1897 | rosca1997@hotmail.com | COL AS DEL FUTURO
+row 1898 | rositagaray3@hotmail.com | GIMNASIO BURBUJAS DE SABIDURIA
+row 1899 | royalamerican55@hotmail.com | ROYAL AMERICAN GARDEN (COLEGIO REAL AMERICANO)
+row 1900 | rpjaneth@hotmail.com | COL PEDAG JUAN JOSE NEIRA
+row 1900 | sofripro@yahoo.es | COL PEDAG JUAN JOSE NEIRA
+row 1901 | s.academica@gimnasiofontana.edu.co | GIMN FONTANA
+row 1902 | sacofe@starmedia.com | COL SANTIAGO FELIPE
+row 1903 | sagradocorazon@colombia.com | ESC HOGAR SAGRADO CORAZON
+row 1904 | saintgregorygardenschool@yahoo.com | JARD INF SAINT GREGORY
+row 1904 | molias17@hotmail.com | JARD INF SAINT GREGORY
+row 1905 | salerno222@hotmail.com | COL DE SALERNO
+row 1906 | saludosn@hotmail.com | JARD INF LUZ DEL MAÑANA
+row 1906 | ji.luzdelmanana@hotmail.com | JARD INF LUZ DEL MAÑANA
+row 1907 | samirr2004@hotmail.com | COLEGIO SOLIS
+row 1908 | sanangelacademic@gmail.com | COLEGIO SAN ÁNGEL SALITRE (ANTIGUO COLEGIO SAN ÁNGEL)
+row 1910 | san_felipe_neri2605@hotmail.com | COL SAN FELIPE NERI
+row 1910 | csfn@sanfelipeneribogota.edu.co | COL SAN FELIPE NERI
+row 1910 | colegiosanfelipeneri@gmail.com | COL SAN FELIPE NERI
+row 1911 | sangab@hotmail.com | JARD INF SAN GABRIEL ARCANGEL
+row 1912 | sangregoriomagnobogta@gmail.com | CENTRO DE FORMACIÓN INTEGRAL MONTECARMELO
+row 1913 | sanignacio@feyalegria.org.co | INST EDUC DIST FE Y ALEGRIA SAN IGNACIO
+row 1914 | sanjavi@hotmail.com | COL SAN JUAN DE AVIILA
+row 1915 | sanjorge@sgs.edu.co | COL SAN JORGE DE INGLATERRA
+row 1916 | sanjuandemayorga@hotmail.com | COL SAN JUAN DE MAYORGA
+row 1917 | sanlucascol@hotmail.com | COL SAN LUCAS
+row 1918 | sanluisponal@hotmail.com | COL SAN LUIS DE LA POLICIA NAL
+row 1918 | ana.rojas@correo.policia.gov.co | COL SAN LUIS DE LA POLICIA NAL
+row 1919 | jaimecamargomolina@hotmail.com | PSICOPEDAGOGICO LUMINOSO
+row 1920 | sansimon@007mundo.com | COL SAN SIMON
+row 1921 | santaisab@hotmail.com | COL PARROQ SANTA ISABEL DE HUNGRIA
+row 1922 | santarocio@hotmail.com | GIMN SANTA ROCIO
+row 1923 | santatere88@hotmail.com | LIC INF SANTA TERESITA DE LISIEUX
+row 1924 | santi2286@hotmail.com | LIC SANTILLANA
+row 1924 | jur-14@hotmail.com | LIC SANTILLANA
+row 1925 | santisteffano@hotmail.com | COL JARD SANTI STEFFANO
+row 1925 | santisteffano@gmail.com | COL JARD SANTI STEFFANO
+row 1926 | sanviator@hotmail.com | COL SAN VIATOR
+row 1926 | secretaria@sanviator.edu.co | COL SAN VIATOR
+row 1927 | sapriro@gmail.com | COLEGIO DE INTEGRACION CULTURAL COLDIC
+row 1928 | sarita875@hotmail.com | LIC EL CASTILLO
+row 1929 | sarita875@hotmail.com | INSTITUTO DE EDUCACION FORMAL PARA ADULTOS EL CASTILLO
+row 1930 | schoolgarden23@hotmail.com | JARD INF CHIKKOS
+row 1931 | sec_academica@nogales.edu.co | COL LOS NOGALES
+row 1932 | secademica@gimnasiojjcasas.edu.co | GIMN JOSE JOAQUIN CASAS
+row 1933 | sec_general@isblasalle.edu.co | INST SAN BERNARDO DE LA SALLE
+row 1933 | rectoria@isblasalle.edu.co | INST SAN BERNARDO DE LA SALLE
+row 1934 | secretariaacademica@colegiochampagnat.edu.co | COL CHAMPAGNAT
+row 1935 | secretaria.academica@colegiodelsantoangel.edu.co | COL DEL SANTO ANGEL
+row 1936 | secretariaacademica@colegiomilitarjqa.edu.co | COL MILITAR COOP JUSTINIANO QUIÑONEZ ANGULO
+row 1936 | colegiojqa@gmail.com | COL MILITAR COOP JUSTINIANO QUIÑONEZ ANGULO
+row 1937 | colsaludcoopnorte@redp.edu.co | COLEGIO SALUDCOOP NORTE (IED)
+row 1939 | secretariaacademica@gimnasiodeguilford.edu.co | GIMNASIO CAMPESTRE DE GUILFORD
+row 1940 | secretariaacademica@hogarnuevagranada.org | COLEGIO FUNDACIÓN NUEVA GRANADA
+row 1940 | xcorredor@hogarnuevagranada.org | COLEGIO FUNDACIÓN NUEVA GRANADA
+row 1940 | fhnuevagranada@yahoo.com | COLEGIO FUNDACIÓN NUEVA GRANADA
+row 1941 | secretariaacademica@liceocervantes.edu.co | LIC DE CERVANTES PADRES AGUSTINOS
+row 1941 | rectoria@liceocervantes.edu.co | LIC DE CERVANTES PADRES AGUSTINOS
+row 1942 | secretariaac@gla.edu.co | GIMNASIO LOS ARRAYANES
+row 1942 | info@gla.edu.co | GIMNASIO LOS ARRAYANES
+row 1943 | secretaria@agustinianotagaste.edu.co | COLEGIO AGUSTINIANO TAGASTE
+row 1945 | secretaria.can@corazonistas.edu.co | COL ANTONIO NARIÑO H.H. CORAZONISTAS
+row 1946 | secretaria@colegioallamano.edu.co | COLEGIO BILINGÜE JOSE ALLAMANO
+row 1947 | secretaria@colegiocanapro.edu.co | COLEGIO CANAPRO
+row 1947 | rectoria@colegiocanapro.edu.co | COLEGIO CANAPRO
+row 1947 | colcanapro@hotmail.com | COLEGIO CANAPRO
+row 1948 | secretaria@colegioeucaristico.edu.co | COL EUCARISTICO
+row 1950 | secretaria@colegionazaret.edu.co | CENT EDUC SAGRADA FAMILIA DE NAZARETH
+row 1952 | secretaria@colegiosantodomingo.edu.co | COLEGIO SANTO DOMINGO BILINGÜE
+row 1952 | flavioburbano@hotmail.com | COLEGIO SANTO DOMINGO BILINGÜE
+row 1953 | josearuiza@hotmail.com | COL MILIT JOSE ANTONIO GALAN
+row 1954 | secretaria@corazonistabogota.com | COLEGIO CORAZONISTA
+row 1955 | secretariacpsa@gmail.com | COL PARROQ DE LOS SANTOS APOSTOLES
+row 1956 | secretaria.ensenanzabog@cdm.edu.co | COL DE LA ENSEÑANZA
+row 1956 | secretaria@colegiodelaensenanza.edu.co | COL DE LA ENSEÑANZA
+row 1957 | secretaria@fundacionanarestrepo.edu.co | FUND EDUC ANA RESTREPO DEL CORRAL
+row 1959 | secretariageneral@sanbartolome.edu.co | FUND COL MAYOR DE SAN BARTOLOME
+row 1959 | mayor@sanbartolome.edu.co | FUND COL MAYOR DE SAN BARTOLOME
+row 1960 | secretaria@gfc.edu.co | GIMN FIDEL CANO
+row 1961 | secretaria@gimnasiohontanar.edu.co | GIMN EL HONTANAR
+row 1961 | gimnasiohontanar@yahoo.es | GIMN EL HONTANAR
+row 1962 | leticia.1958@hotmail.com | GIMN LOS ANGELES
+row 1963 | secretaria@hispanoamericano.edu.co | COL HISPANOAMERICANO CONDE ANSUREZ
+row 1965 | secretaria@lcc.edu.co | LIC CATOLICO CAMPESTRE
+row 1966 | secretaria.lestonnacbog@cdm.edu.co | CENTRO LESTONNAC COMPAÑIA DE MARIA
+row 1966 | lestonnbogota@hotmail.com | CENTRO LESTONNAC COMPAÑIA DE MARIA
+row 1967 | secretaria@liceoculturalmosquera.edu.co | LIC CULT MOSQUERA
+row 1967 | rosaurabece02@hotmail.es | LIC CULT MOSQUERA
+row 1968 | secretaria@purezabogota.edu.co | COL PUREZA DE MARIA
+row 1969 | secretaria@talentos.edu.co | COLEGIO TALENTOS
+row 1969 | talentosamerica@hotmail.com | COLEGIO TALENTOS
+row 1970 | secretariateresiano@hotmail.com | COL TERESIANO
+row 1971 | secretaria@virreysolis.edu.co | COL FRANCISCANO DEL VIRREY SOLIS
+row 1972 | sedecentro@institutotriangulo.edu.co | COL TRIANGULO CENTRO
+row 1973 | sederestrepo@institutotriangulo.edu.co | COL TRIANGULO RESTREPO
+row 1974 | semilladevidaadmon@hotmail.com | COL CRISTIANO SEMILLA DE VIDA EDUCACION PARA ADULTOS
+row 1975 | sedevischool@yahoo.com | COL CRISTIANO SEMILLA DE VIDA
+row 1976 | semilladevidaadmon@hotmail.com | COLEGIO SAN ÁNGEL
+row 1977 | semillasdesecuoyas@gmail.com | SEMILLAS DE SECUOYAS - CENTRO PARA EL DESARROLLO DEL POTENCIAL DEL NIÑO
+row 1978 | semillasverdes@hotmail.com | LIC ECOLOGICO DEL NORTE
+row 1979 | semillitasbilingue@yahoo.com | JARD INF SEMILLITAS - BILINGÜE
+row 1980 | sesamokids@cable.net.co | SESAMO NIÑOS PREESCOLAR
+row 1982 | sistemas@itc.edu.co | INSTITUTO TÉCNICO CENTRAL
+row 1983 | sma@csma.edu.co | COL SAN MATEO APOSTOL
+row 1983 | secretaria@csma.edu.co | COL SAN MATEO APOSTOL
+row 1983 | rectoria@csma.edu.co | COL SAN MATEO APOSTOL
+row 1985 | solsolecito@etb.net.co | JARD INF SOL SOLECITO
+row 1985 | j.i.solsolecito@etb.net.co | JARD INF SOL SOLECITO
+row 1985 | henyjohanna_5@yahoo.es | JARD INF SOL SOLECITO
+row 1986 | sonianu133@hotmail.com | JARD INF EL HOGAR QUE SOÑE
+row 1986 | sonia_jardin@hotmail.com | JARD INF EL HOGAR QUE SOÑE
+row 1987 | srpampuri@hotmail.com | INST SAN RICARDO PAMPURI
+row 1988 | stellamatutina@geomundos.com | COL STELLA MATUTINA
+row 1990 | subacpc@gmail.com | CENT PANAMERICANO DE CAPACITACION SEDE SUBA
+row 1990 | ferve2000@hotmail.com | CENT PANAMERICANO DE CAPACITACION SEDE SUBA
+row 1991 | subagar11@hotmail.com | GIMN ACAD REGIONAL
+row 1991 | GIMNASIO_ACADEMICOR@YAHOO.COM | GIMN ACAD REGIONAL
+row 1992 | superioramericano@hotmail.com | COL SUPERIOR AMERICANO
+row 1992 | colegio@superioramericano.edu.co | COL SUPERIOR AMERICANO
+row 1993 | susanawes@hotmail.com | INST SUSANA WESLEY
+row 1994 | tadeolozano_edu@hotmail.com | CENTRO EDUCATIVO JORGE TADEO
+row 1995 | talentosjardininfatil@gmail.com | TALENTOS JARDÍN INFANTIL Y CENTRO TERAPEUTICO INTEGRAL
+row 1995 | naslycaraballo@gmail.com | TALENTOS JARDÍN INFANTIL Y CENTRO TERAPEUTICO INTEGRAL
+row 1996 | tallerdeartearcoiris@hotmail.com | JARD INF TALLER DE ARTE ARCO IRIS
+row 1997 | taticachaparro@hotmail.com | JARD INF COQUITO
+row 1998 | teilhard1@starmedia.com | LIC TEILHARD DE CHARDIN
+row 1999 | terele@tutopia.com | JARD INF MI CABAÑITA
+row 2000 | thomasiriarte@hotmail.com | LIC INF THOMAS DE IRIARTE
+row 2001 | timpanitos@hotmail.com | JARD INF MIS PEQUEÑOS TIMPANITOS
+row 2002 | tomasdeiriarte@hotmail.com | INST TOMAS DE IRIARTE
+row 2003 | travesurasdepatty@hotmail.com | GIMN MODERNO HERMANN MULLER (ANTES LIC PEDAG LAS TRAVESURAS DE PATTY)
+row 2004 | rectoria@colegioglenndoman.edu.co | JARDIN INFANTIL TRAZOS Y CRAYOLAS
+row 2005 | trencitodepapel1337@hotmail.com | LIC INF TRENCITO DE PAPEL
+row 2006 | triangulokennedy@hotmail.com | COL TRIANGULO KENNEDY
+row 2007 | triangulomagico@hotmail.com | PREESC TRIANGULO MAGICO DE LOS NIÑOS
+row 2008 | triangulopalo@hotmail.com | COL TRIANGULO PALOQUEMAO
+row 2008 | edgarnovo@hotmail.com | COL TRIANGULO PALOQUEMAO
+row 2009 | tribilinsmd@hotmail.com | CENT INF MADRE DE DIOS TRIBILIN
+row 2010 | tucolegio@rodabogota.edu.co | COL RR OBLATAS AL DIVINO AMOR
+row 2011 | tutiperry@hotmail.com | JARD INF CARACOLITO
+row 2012 | ubaslasamericas8@redp.edu.co | COLEGIO LAS AMERICAS (IED)
+row 2013 | uebsolano@hotmail.com | UNID EDUC BAHIA SOLANO
+row 2014 | uejeanpiaget@yahoo.es | UNID EDUC JEAN PIAGET
+row 2015 | uepradosalameda@hotmail.com | UNID EDUC PRADOS DE ALAMEDA
+row 2016 | unimagico5@hotmail.com | GIMN AYUDARTE A CRECER
+row 2017 | unipedag@tutopia.com | COL UNID PEDAGOGICA
+row 2018 | valenday05@gmail.com | GIMN MILIT FUERZA AEREA DE COLOMBIA
+row 2018 | franksccardenas@gmail.com | GIMN MILIT FUERZA AEREA DE COLOMBIA
+row 2018 | noralsa2@gmail.com | GIMN MILIT FUERZA AEREA DE COLOMBIA
+row 2019 | valleverde1975@gmail.com | COL PSICOPEDAG VALLE VERDE
+row 2020 | vergelsonia@yahoo.es | COLEGIO INTEGRAL SAN JORGE CENTRAL (JARD INF TALLERCITO MAGICO)
+row 2021 | vice.csbt@hotmail.com | FUND COL SAN BENITO DE TIBATI
+row 2021 | tibati.secretaria@hotmail.com | FUND COL SAN BENITO DE TIBATI
+row 2021 | csbt79@hotmail.com | FUND COL SAN BENITO DE TIBATI
+row 2022 | videfrat@hotmail.com | INST VILLA DE LA FRATERNIDAD
+row 2023 | villapreescolar21@hotmail.com | COL VILLA DEL NIÑO
+row 2024 | vimeronsc@hotmail.com | COL NSTRA SRA DEL CARMEN
+row 2024 | semillasdevida@hotmail.com | COL NSTRA SRA DEL CARMEN
+row 2024 | nidisroc@hotmail.com | COL NSTRA SRA DEL CARMEN
+row 2025 | virgypove2@hotmail.com | GIMN SEMILLITAS DEL SABER
+row 2026 | vivianacatalina_avila@hotamil.com | COL INTEGRAL MANANTIAL
+row 2027 | wilfredolehner@yahoo.es | CENT EDUC WILFREDO LEHNER
+row 2028 | william90_44@hotmail.com | LIC EMMANUEL
+row 2029 | winnielandiapcs@hotmail.com | LIC INF WINIELANDIA
+row 2030 | www.adriana1_ayala1@hotmail.com | LIC LA ALEGRIA DE APRENDER
+row 2031 | www.lufera82@yahoo.com | COL INF DE APRENDIZAJE Y DESARROLLO
+row 2032 | yanedgarzon@hotmail.com | JARD INF EL MUNDO TRAVIESO DE LAS ARDILLAS
+row 2033 | yanethmosqueramoreno@hotmail.com | LIC MAURITANIA
+row 2034 | rectoria@colegioglenndoman.edu.co | LIC INF GLENN DOMAN
+row 2035 | yasminanz@hotmail.com | COLEGIO RENE DESCARTES
+row 2036 | liceomodernolosandes@gmail.com | LIC MODERNO LOS ANDES
+row 2037 | infogen@gmail.com | GIMN ESPECIALIZADO DEL NORTE
+row 2037 | gimnasioespecializadogen@gmail.com | GIMN ESPECIALIZADO DEL NORTE
+row 2038 | ywamclan@sky.net.co | COL LUZ A LAS NACIONES
+row 2039 | contactenos@celestinfreinet.edu.co | COLEGIO CELESTIN FREISNET
+row 2039 | jeimy.cristiano@celestinfreinet.edu.co | COLEGIO CELESTIN FREISNET
+row 2040 | cedismaelperdomo19@educacionbogota.edu.co | COLEGIO ISMAEL PERDOMO
+row 2041 | secretaria2_cancilleria@arquibogota.org.co | ARQUEDIOCESIS DE BOGOTÁ
+row 2042 | info@institucionzoraida.edu.co | INSTITUCIÓN ZORAIDA CADAVID DE SIERRA
+
+--- ERRORS ---
+row 26 | coldiantoniojoseur3@redp.edu.o | COLEGIO ANTONIO JOSE URIBE (IED) | 550 The mail server could not deliver mail to coldiantoniojoseur3@redp.edu.o. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 27 | info@aulascol.edu.co. | COLEGIO AULAS COLOMBIANAS SAN LUIS (IED) | 501 <info@aulascol.edu.co.>: domain missing or malformed
+row 34 | cedbasyjuanaescob4@educaciónbogota.edu.co | COLEGIO JUANA ESCOBAR (IED) | 501 <cedbasyjuanaescob4@educaciónbogota.edu.co>: malformed address: ónbogota.edu.co> may not follow <cedbasyjuanaescob4@educaci
+row 65 | colegiocentrocultural22@latinmail.com | COLEGIO CENTRO CULTURAL | 451 Temporary local problem - please try later
+row 123 | LiceoCSinaí@terra.edu.co | LICEO CUADRANGULAR SINAI | 550 The mail server could not deliver mail to liceocsinaí@terra.edu.co.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 135 | rectora@colegioellenkey.edu.co | LICEO PSICOPEDAGÓGICO ELLEN KEY | 550 The mail server could not deliver mail to rectora@colegioellenkey.edu.co. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 165 | corporacionsindromededown.org | CORPORACIÓN SÍNDROME DE DOWN | 501 <corporacionsindromededown.org>: recipient address must contain a domain
+row 171 | lterioska@procesos-humanos.com.co | LICEO TERIOSKA | 550 The mail server could not deliver mail to
+lterioska@procesos-humanos.com.co.  The account or domain may not exist,
+they may be blacklisted, or missing the proper dns entries.
+row 186 | www.fndcolombia.org | FUNDACIÓN NIÑEZ Y DESARROLLO | 501 <www.fndcolombia.org>: recipient address must contain a domain
+row 279 | directora@timkindergarden.com | PREESCOLAR TIM TEORIA DE INTELIGENCIAS MULTIPLES | 550 The mail server could not deliver mail to directora@timkindergarden.com. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 285 | secretaria.academica@colsaludcoopnorte.edu.co | COLEGIO SALUDCOOP NORTE (IED) | 451 Temporary local problem - please try later
+row 294 | info@bajavisioncolombia.com | FUNDACIÓN COLOMBIA PARA LA DISCAPACIDAD VISUAL | 550 The mail server could not deliver mail to info@bajavisioncolombia.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 352 | administracion@gimnasiosantaana.edu.co | GIMNASIO SANTA ANA | 550 The mail server could not deliver mail to
+administracion@gimnasiosantaana.edu.co.  The account or domain may not
+exist, they may be blacklisted, or missing the proper dns entries.
+row 353 | comunicaciones@gimnasiosantaana.edu.co | GIMNASIO SANTA ANA | 550 The mail server could not deliver mail to
+comunicaciones@gimnasiosantaana.edu.co.  The account or domain may not
+exist, they may be blacklisted, or missing the proper dns entries.
+row 385 | am_mariscalsucre@amms.com.co | ACAD MILIT MARISCAL SUCRE | 550 The mail server could not deliver mail to am_mariscalsucre@amms.com.co. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 425 | blancavela164@hotmail.com aprenderacrear@hotmail.com | JARD INF PSICOPEDAG APRENDER A CREAR | 501 <blancavela164@hotmail.com=aprenderacrear@hotmail.com>: malformed address: =aprenderacrear@hotmail.com> may not follow <blancavela164@hotmail.com
+row 434 | guillo.ramirez@cdaeducacion.org | COLEGIO DIOS ES AMOR LUCERO ALTO | 550 The mail server could not deliver mail to guillo.ramirez@cdaeducacion.org. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 434 | info@cdacolombia.org | COLEGIO DIOS ES AMOR LUCERO ALTO | 550 The mail server could not deliver mail to info@cdacolombia.org.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 459 | cdfl50@colegiodiegofallonlasallano.edu.co | COL DIEGO FALLON LASALLANO | 550 The mail server could not deliver mail to
+cdfl50@colegiodiegofallonlasallano.edu.co.  The account or domain may not
+exist, they may be blacklisted, or missing the proper dns entries.
+row 468 | cefas@cefas.edu.co | C.E. FORMAL PARA ADULTOS LOS SAUCES | 550 The mail server could not deliver mail to cefas@cefas.edu.co.  The account
+or domain may not exist, they may be blacklisted, or missing the proper dns
+entries.
+row 492 | rectoria@coredsa.edu.co | CORPORACION EDUCATIVA SAN AGUSTIN - CESA | 550 The mail server could not deliver mail to rectoria@coredsa.edu.co.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 546 | benpostabog@col1telecom.co | COL BENPOSTA NACION DE MUCHACHOS | 550 The mail server could not deliver mail to benpostabog@col1telecom.co.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 552 | contacto@colegiocasablanca.net | COL CASABLANCA | 550 The mail server could not deliver mail to contacto@colegiocasablanca.net. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 556 | secretariaclaret@colclaretiano.com | COL CLARETIANO | 550 The mail server could not deliver mail to
+secretariaclaret@colclaretiano.com.  The account or domain may not exist,
+they may be blacklisted, or missing the proper dns entries.
+row 689 | colegiosanjose@colegiosanjose-franciscanas.edu.co | COL SAN JOSE | 451 Temporary local problem - please try later
+row 737 | info@colegiointeramericanobsf.edu.co | COL INTERAMERICANO | 550 The mail server could not deliver mail to
+info@colegiointeramericanobsf.edu.co.  The account or domain may not exist,
+they may be blacklisted, or missing the proper dns entries.
+row 743 | toca enviarlo presencial | COL JOSE MANUEL MARROQUIN | 501 <toca enviarlo=presencial>: "@" or "." expected after "toca"
+row 785 | colomboingles@latinmail.com | COL COLOMBO INGLES | 451 Temporary local problem - please try later
+row 819 | mauricio.aragon@coldubsidio.com | COLEGIO SAN CAYETANO (IED) | 550 The mail server could not deliver mail to mauricio.aragon@coldubsidio.com. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 836 | colsiervas@colsiervas.edu.co | COLEGIO CAMPESTRE SAN JOSE - CCSJ | 550 The mail server could not deliver mail to colsiervas@colsiervas.edu.co. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 865 | contactenos@colprecentro.com | COL DE NSTRA SRA DE LA PRESENTACION CENTRO | 550 The mail server could not deliver mail to contactenos@colprecentro.com. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 866 | contactenos@colrosariocampnorte.edu.co | COLEGIO DEL ROSARIO CAMPESTRE | 550 The mail server could not deliver mail to
+contactenos@colrosariocampnorte.edu.co.  The account or domain may not
+exist, they may be blacklisted, or missing the proper dns entries.
+row 872 | contacto@toscana.edu.co | GIMN SANTA CRISTINA DE TOSCANA | 550 The mail server could not deliver mail to contacto@toscana.edu.co.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 872 | coordinaciongeneral@toscana.edu.co | GIMN SANTA CRISTINA DE TOSCANA | 550 The mail server could not deliver mail to
+coordinaciongeneral@toscana.edu.co.  The account or domain may not exist,
+they may be blacklisted, or missing the proper dns entries.
+row 891 | cpa@adveniat.edu.co | COL PARROQ ADVENIAT | 550 The mail server could not deliver mail to cpa@adveniat.edu.co.  The account
+or domain may not exist, they may be blacklisted, or missing the proper dns
+entries.
+row 899 | crodriguez56@littletalents.com | JARDIN INFANTIL Y PREESCOLAR PEQUEÑOS TALENTOS SANTA BARBARA | 550 The mail server could not deliver mail to crodriguez56@littletalents.com. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 918 | dircentro@sanricardopampuri.org.co | CENT EDUC INTEGRAL SAN RICCARDO PAMPURI | 550 The mail server could not deliver mail to
+dircentro@sanricardopampuri.org.co.  The account or domain may not exist,
+they may be blacklisted, or missing the proper dns entries.
+row 918 | dircentro@sanriccardopampuri.com | CENT EDUC INTEGRAL SAN RICCARDO PAMPURI | 550 The mail server could not deliver mail to dircentro@sanriccardopampuri.com.
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 920 | direccionchapinero@ingabo.edu.co | INST INGABO SEDE CHAPINERO | 550 The mail server could not deliver mail to direccionchapinero@ingabo.edu.co.
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 922 | direccion@corporacionlaconcordia.edu.co | CORP COCFE | 550 The mail server could not deliver mail to
+direccion@corporacionlaconcordia.edu.co.  The account or domain may not
+exist, they may be blacklisted, or missing the proper dns entries.
+row 924 | direccion@jardinamancerdeverano.com | JARD INF AMANECER DE VERANO | 550 The mail server could not deliver mail to
+direccion@jardinamancerdeverano.com.  The account or domain may not exist,
+they may be blacklisted, or missing the proper dns entries.
+row 926 | direccion@semillitasdeamor.edu.co | JARD INF SEMILLITAS DE AMOR | 550 The mail server could not deliver mail to
+direccion@semillitasdeamor.edu.co.  The account or domain may not exist,
+they may be blacklisted, or missing the proper dns entries.
+row 927 | directora@talento.edu.co | PREESC TALENTO | 550 The mail server could not deliver mail to directora@talento.edu.co.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 928 | directora@timkindergarden.com | PREESCOLAR TIM: TEORIA DE INTELIGENCIAS MULTIPLES | 550 The mail server could not deliver mail to directora@timkindergarden.com. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 928 | asistentedireccion@timkindergarden.com | PREESCOLAR TIM: TEORIA DE INTELIGENCIAS MULTIPLES | 550 The mail server could not deliver mail to
+asistentedireccion@timkindergarden.com.  The account or domain may not
+exist, they may be blacklisted, or missing the proper dns entries.
+row 932 | divinainfancia@latinmail.com | LIC Y PREESC LA DIVINA INFANCIA | 451 Temporary local problem - please try later
+row 933 | cor.formacionintegral@colegiomeontferri.edu.co | COL MONTFERRI | 550 The mail server could not deliver mail to
+cor.formacionintegral@colegiomeontferri.edu.co.  The account or domain may
+not exist, they may be blacklisted, or missing the proper dns entries.
+row 935 | doradegaravito@sit.com.co | GRIMM´S KINDERGARDEN | 451 Temporary local problem - please try later
+row 945 | educando@pequenaspersonitas.com | JARD INF PEQUEÑAS PERSONITAS | 550 The mail server could not deliver mail to educando@pequenaspersonitas.com. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 947 | admisiones@colmundonuevo.edu.co | COL DE FORMACION INTEGRAL MUNDO NUEVO | 550 The mail server could not deliver mail to admisiones@colmundonuevo.edu.co. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 950 | elcgb@latinmail.com | COL EL GRAN BRITALIA | 451 Temporary local problem - please try later
+row 956 | direccion@fundacionelportal.org | EL PORTAL FUNDACION | 550 The mail server could not deliver mail to direccion@fundacionelportal.org. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 957 | elsamaryf@latinmail.com | LIC DAMFUS | 451 Temporary local problem - please try later
+row 1017 | milenio@escuelacolombiana.edu.co | POLITECNICA COLOMBIANA (ANTES ESCUELA COLOMBIANA DE SISTEMAS) | 550 The mail server could not deliver mail to milenio@escuelacolombiana.edu.co.
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 1017 | director@escuelacolombiana.edu.co | POLITECNICA COLOMBIANA (ANTES ESCUELA COLOMBIANA DE SISTEMAS) | 550 The mail server could not deliver mail to
+director@escuelacolombiana.edu.co.  The account or domain may not exist,
+they may be blacklisted, or missing the proper dns entries.
+row 1026 | fershin@hotmail.com infantilpequitas@yahho.com | JARD INF PEQUITAS | 501 <fershin@hotmail.com=infantilpequitas@yahho.com>: malformed address: =infantilpequitas@yahho.com> may not follow <fershin@hotmail.com
+row 1092 | admin@gimnasioboyaca.edu.co | GIMN BOYACA | 550 The mail server could not deliver mail to admin@gimnasioboyaca.edu.co.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 1138 | gimnimperial@uole.com | GIMN IMPERIAL IGNACIA CAMACHO DE CIFUENTES | 550 The mail server could not deliver mail to gimnimperial@uole.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 1176 | gwmk@gwmk.net | GIMN WILLIAM MACKINLEY | 550 The mail server could not deliver mail to gwmk@gwmk.net.  The account or
+domain may not exist, they may be blacklisted, or missing the proper dns
+entries.
+row 1218 | ijvilla@hotmail.com liceosanta@gmail.com | LIC SANTA BERNARDITA | 501 <ijvilla@hotmail.com=liceosanta@gmail.com>: malformed address: =liceosanta@gmail.com> may not follow <ijvilla@hotmail.com
+row 1235 | info@cedesusanludington.com | CENT DE DESARROLLO INFANTIL SUSAN LUDINGTON | 550 The mail server could not deliver mail to info@cedesusanludington.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 1236 | info@cgvermont.edu.co | GIMN VERMONT | 550 The mail server could not deliver mail to info@cgvermont.edu.co.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 1237 | ciedi@openway.com.co | COL. INTERNACIONAL DE EDUCACIÓN INTEGRAL - CIEDI LTDA. | 550 The mail server could not deliver mail to ciedi@openway.com.co.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 1241 | info@colegiobuckingham.com | COL BILING BUCKINGHAM | 550 The mail server could not deliver mail to info@colegiobuckingham.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 1243 | info@colegiocolsubsidiosanvicenteied.edu.co | COL COLSUBSIDIO SAN VICENTE IED | 451 Temporary local problem - please try later
+row 1246 | info@colegioprinceton.edu.co | COL PRINCETON | 550 The mail server could not deliver mail to info@colegioprinceton.edu.co. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 1250 | info@gimnasiosantarosadelima.edu.co | GIMN SANTA ROSA DE LIMA | 451 Temporary local problem - please try later
+row 1254 | info@jardinboysandgirls.com | JARD NIÑOS Y NIÑAS | 550 The mail server could not deliver mail to info@jardinboysandgirls.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 1260 | info@liceosanbasiliomagno.edu.co | LIC SAN BASILIO MAGNO | 550 The mail server could not deliver mail to info@liceosanbasiliomagno.edu.co.
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 1264 | info@principadodemonaco.edu.co | COL BILING PRINCIPADO DE MONACO | 550 The mail server could not deliver mail to info@principadodemonaco.edu.co. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 1267 | informacion@liceomontana.net | LIC MONTANA | 550 The mail server could not deliver mail to informacion@liceomontana.net. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 1268 | informacion@presentacionlunapark.edu.co | COL DE LA PRESENTACION LUNA PARK | 550 The mail server could not deliver mail to
+informacion@presentacionlunapark.edu.co.  The account or domain may not
+exist, they may be blacklisted, or missing the proper dns entries.
+row 1337 | israelschool@colombiaprende.edu.co | GIMN ISRAEL | 451 Temporary local problem - please try later
+row 1414 | jimpu63@latinmail.com | LICEO JIMPU | 451 Temporary local problem - please try later
+row 1425 | jose.contreras@gimansiodelnorte.edu.co | GIMN DEL NORTE | 550 The mail server could not deliver mail to
+jose.contreras@gimansiodelnorte.edu.co.  The account or domain may not
+exist, they may be blacklisted, or missing the proper dns entries.
+row 1523 | liceo.gabrielamistral@yhaoo.com | LICEO MODERNO GABRIELA MISTRAL | 550 The mail server could not deliver mail to liceo.gabrielamistral@yhaoo.com. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 1575 | cedrodrigoarenasb9@educacionbogota.edu.co. | LIC RODRIGO ARENAS BETANCOURT | 501 <cedrodrigoarenasb9@educacionbogota.edu.co.>: domain missing or malformed
+row 1659 | lterioska@procesos-humanos.com.co | LIC TERIOSKA | 550 The mail server could not deliver mail to
+lterioska@procesos-humanos.com.co.  The account or domain may not exist,
+they may be blacklisted, or missing the proper dns entries.
+row 1666 | Luluytby@col1.telecom.com.co | GIMN SANTA MARIA DEL ALCAZAR | 550 The mail server could not deliver mail to luluytby@col1.telecom.com.co. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 1748 | nicolasa@unimagico.com | JARDIN INFANTIL UNIVERSO MAGICO | 550 The mail server could not deliver mail to nicolasa@unimagico.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 1810 | administracion@plazadelosninos.com | JARDIN DE INFANCIA PLAZA DE LOS NIÑOS | 550 The mail server could not deliver mail to
+administracion@plazadelosninos.com.  The account or domain may not exist,
+they may be blacklisted, or missing the proper dns entries.
+row 1811 | pleyade@gimnasiopleyade.com | GIMNASO INFANTIL PLEYADE | 550 The mail server could not deliver mail to pleyade@gimnasiopleyade.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 1838 | jareinagaviria@misena.edu.co | GIMN BOLIVAR II | 550 The mail server could not deliver mail to jareinagaviria@misena.edu.co. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 1845 | rectora@colegioellenkey.edu.co | LIC PSICOPEDAG ELLEN KEY | 550 The mail server could not deliver mail to rectora@colegioellenkey.edu.co. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 1845 | secretaria@colegioellenkey.edu.co | LIC PSICOPEDAG ELLEN KEY | 550 The mail server could not deliver mail to
+secretaria@colegioellenkey.edu.co.  The account or domain may not exist,
+they may be blacklisted, or missing the proper dns entries.
+row 1849 | rectoria@abrahamlincolin.edu.co | COL ABRAHAM LINCOLN | 550 The mail server could not deliver mail to rectoria@abrahamlincolin.edu.co. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 1859 | soniarojas@colegiobilinguesangabrielarcangel.ed | COL BILING SAN GABRIEL ARCANGEL | 550 The mail server could not deliver mail to
+soniarojas@colegiobilinguesangabrielarcangel.ed.  The account or domain may
+not exist, they may be blacklisted, or missing the proper dns entries.
+row 1860 | rectoria@colegiobritanico.edu.co | COL BRITANICO SEDE TUNJUELITO | 550 The mail server could not deliver mail to rectoria@colegiobritanico.edu.co.
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 1869 | rectoria@colegioteresitadelisieux.edu.co | COL TERESITA DE LISIEUX (INST LISIEUX) | 550 The mail server could not deliver mail to
+rectoria@colegioteresitadelisieux.edu.co.  The account or domain may not
+exist, they may be blacklisted, or missing the proper dns entries.
+row 1872 | rectoria@colrosariobogota.edu.co | COL DE NSTRA SRA DEL ROSARIO | 550 The mail server could not deliver mail to rectoria@colrosariobogota.edu.co.
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 1874 | rectoria@cooedunor.edu.co | INST SUP COOPERATIVO | 451 Temporary local problem - please try later
+row 1874 | sacademica@cooedunor.edu.co | INST SUP COOPERATIVO | 451 Temporary local problem - please try later
+row 1876 | rectoria@gimnasioingles.com | GIMNASIO INGLES CAMPESTRE | 550 The mail server could not deliver mail to rectoria@gimnasioingles.com.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 1876 | ggarcia74@gimnasioingles.com | GIMNASIO INGLES CAMPESTRE | 550 The mail server could not deliver mail to ggarcia74@gimnasioingles.com. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 1882 | rectoria@pepacastro.edu.co | GIMN JOSEFINA CASTRO DE ESCOBAR | 550 The mail server could not deliver mail to rectoria@pepacastro.edu.co.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 1882 | secretariaacademica@pepacastro.edu.co | GIMN JOSEFINA CASTRO DE ESCOBAR | 550 The mail server could not deliver mail to
+secretariaacademica@pepacastro.edu.co.  The account or domain may not
+exist, they may be blacklisted, or missing the proper dns entries.
+row 1891 | reycediel@skytv.co | LIC REYCED | 451 Temporary local problem - please try later
+row 1909 | secretariageneral@colegiomayorsanbenitoapostol.edu.co | COL MAYOR SAN BENITO APOSTOL | 550 The mail server could not deliver mail to
+secretariageneral@colegiomayorsanbenitoapostol.edu.co.  The account or
+domain may not exist, they may be blacklisted, or missing the proper dns
+entries.
+row 1909 | rectoria@colegiomayorsanbenitoapostol.edu.co | COL MAYOR SAN BENITO APOSTOL | 550 The mail server could not deliver mail to
+rectoria@colegiomayorsanbenitoapostol.edu.co.  The account or domain may
+not exist, they may be blacklisted, or missing the proper dns entries.
+row 1919 | sanmafe2003@hotmail.com.es | PSICOPEDAGOGICO LUMINOSO | 550 The mail server could not deliver mail to sanmafe2003@hotmail.com.es.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 1937 | secretaria.academica@colsaludcoopnorte.edu.co | COLEGIO SALUDCOOP NORTE (IED) | 451 Temporary local problem - please try later
+row 1938 | secretariaacademica@gimberkeley.edu.co | GIMNASIO CAMPESTRE GEORGE BERKELEY BILINGUE | 550 The mail server could not deliver mail to
+secretariaacademica@gimberkeley.edu.co.  The account or domain may not
+exist, they may be blacklisted, or missing the proper dns entries.
+row 1944 | secretariabronny@mijardininfantil.edu.co | GIMNASIO INFANTIL BILINGUE BRONNY TAIT | 550 The mail server could not deliver mail to
+secretariabronny@mijardininfantil.edu.co.  The account or domain may not
+exist, they may be blacklisted, or missing the proper dns entries.
+row 1949 | secretaria@colegiolisameitner.edu.co | COL LISA MEITNER | 550 The mail server could not deliver mail to
+secretaria@colegiolisameitner.edu.co.  The account or domain may not exist,
+they may be blacklisted, or missing the proper dns entries.
+row 1949 | rectoria@colegiolisameitner.edu.co | COL LISA MEITNER | 550 The mail server could not deliver mail to
+rectoria@colegiolisameitner.edu.co.  The account or domain may not exist,
+they may be blacklisted, or missing the proper dns entries.
+row 1951 | secretaria@colegioparroquialsanjose.edu.co | COL PARROQ SAN JOSE DE FONTIBON | 550 The mail server could not deliver mail to
+secretaria@colegioparroquialsanjose.edu.co.  The account or domain may not
+exist, they may be blacklisted, or missing the proper dns entries.
+row 1951 | administradora@colegioparroquialsanjose.edu.co | COL PARROQ SAN JOSE DE FONTIBON | 550 The mail server could not deliver mail to
+administradora@colegioparroquialsanjose.edu.co.  The account or domain may
+not exist, they may be blacklisted, or missing the proper dns entries.
+row 1953 | secretaria@colmiljoseantoniogalan.com | COL MILIT JOSE ANTONIO GALAN | 550 The mail server could not deliver mail to
+secretaria@colmiljoseantoniogalan.com.  The account or domain may not
+exist, they may be blacklisted, or missing the proper dns entries.
+row 1958 | secretariageneral@cenfor.edu.co | CENTRO DE FORMACION SAN FRANCISICO DE ASIS - CENFOR | 550 The mail server could not deliver mail to secretariageneral@cenfor.edu.co. 
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 1958 | corporacion.cenfor@gmail.com direccion.cenfor@gmail.com | CENTRO DE FORMACION SAN FRANCISICO DE ASIS - CENFOR | 501 <corporacion.cenfor@gmail.com=direccion.cenfor@gmail.com>: malformed address: =direccion.cenfor@gmail.com> may not follow <corporacion.cenfor@gmail.com
+row 1962 | secretaria@gimnasiolosangeles.com | GIMN LOS ANGELES | 550 The mail server could not deliver mail to
+secretaria@gimnasiolosangeles.com.  The account or domain may not exist,
+they may be blacklisted, or missing the proper dns entries.
+row 1964 | secretaria@jardinchiquilines.com | JARD INF CHIQUILINES | 550 The mail server could not deliver mail to secretaria@jardinchiquilines.com.
+The account or domain may not exist, they may be blacklisted, or missing
+the proper dns entries.
+row 1964 | informacion@jardinchiquilines.edu.co | JARD INF CHIQUILINES | 550 The mail server could not deliver mail to
+informacion@jardinchiquilines.edu.co.  The account or domain may not exist,
+they may be blacklisted, or missing the proper dns entries.
+row 1974 | sedevi@multiphone.net.co | COL CRISTIANO SEMILLA DE VIDA EDUCACION PARA ADULTOS | 550 The mail server could not deliver mail to sedevi@multiphone.net.co.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 1981 | sistemas@institutosanjuandedios.com.co | INST SAN JUAN DE DIOS | 550 The mail server could not deliver mail to
+sistemas@institutosanjuandedios.com.co.  The account or domain may not
+exist, they may be blacklisted, or missing the proper dns entries.
+row 1981 | secretaria@isjd.edu.co | INST SAN JUAN DE DIOS | 550 The mail server could not deliver mail to secretaria@isjd.edu.co.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 1984 | sngrana@coll.telecom.com.co | COL NUEVA GRANADA | 550 The mail server could not deliver mail to sngrana@coll.telecom.com.co.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+row 1989 | suba@colegioscompartir.org | INST EDUC COMPARTIR SUBA | 550 The mail server could not deliver mail to suba@colegioscompartir.org.  The
+account or domain may not exist, they may be blacklisted, or missing the
+proper dns entries.
+

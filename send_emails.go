@@ -45,10 +45,9 @@ func main() {
 	fmt.Println("==================================================")
 	fmt.Println()
 
-	// File paths: template at public/emails/colegios-febrero/index.html
-	// Use colegios_bogota-test.csv for testing, colegios_bogota.csv for production
-	csvPath := "colegios_bogota-test.csv"
-	templatePath := "public/emails/colegios-febrero/index.html"
+	// Defaults; override with EMAIL_CSV and EMAIL_TEMPLATE in .env.local
+	csvPath := getEnvOrDefault("EMAIL_CSV", "colegios_bogota-prod.csv")
+	templatePath := getEnvOrDefault("EMAIL_TEMPLATE", "public/emails/colegios-abril/index.html")
 
 	// Check if files exist
 	if _, err := os.Stat(csvPath); os.IsNotExist(err) {
@@ -68,7 +67,7 @@ func main() {
 		log.Fatalf("SMTP config: %v", err)
 	}
 
-	subjectTemplate := "Propuesta de apoyo neuropsicológico para {{.Nombre}}"
+	subjectTemplate := getEnvOrDefault("EMAIL_SUBJECT", "Alianza institucional: inclusión y bienestar para {{.Nombre}}")
 
 	fmt.Printf("\n==================================================\n")
 	fmt.Printf("Configuration:\n")
@@ -90,8 +89,16 @@ func main() {
 
 	// Process CSV and send emails
 	if err := processAndSend(csvPath, templatePath, subjectTemplate, config); err != nil {
-		log.Fatalf("Error processing emails: %v", err)
+		log.Fatalf("processing emails: %v", err)
 	}
+}
+
+func getEnvOrDefault(key, fallback string) string {
+	if v := strings.TrimSpace(os.Getenv(key)); v != "" {
+		return v
+	}
+
+	return fallback
 }
 
 func loadEnvFile(path string) error {
@@ -164,13 +171,35 @@ func loadTemplate(path string) (string, error) {
 	return string(content), nil
 }
 
-func personalizeTemplate(templateStr string, colegio Colegio) string {
+func parseEmailList(raw string) []string {
+	parts := strings.Split(raw, ";")
+	list := make([]string, 0, len(parts))
+	for _, p := range parts {
+		e := strings.TrimSpace(p)
+		if e != "" {
+			list = append(list, e)
+		}
+	}
+
+	return list
+}
+
+// personalizeTemplate replaces text placeholders and a per-row Google Analytics / utm_id token.
+// The HTML should contain utm_id=em_salt_ie2026ab01 once; it becomes em_s2026ab_r00007 per CSV row
+// (same for all To: addresses in that row) so you can attribute sessions in GA4 to the list row.
+func personalizeTemplate(templateStr string, colegio Colegio, csvRow int) string {
 	personalized := templateStr
 
-	// Replace placeholders
+	trackingUTMID := fmt.Sprintf("em_s2026ab_r%05d", csvRow)
+
+	// Same salt string as in public/emails/colegios-abril/index.html — keep in sync
+	personalized = strings.ReplaceAll(personalized, "em_salt_ie2026ab01", trackingUTMID)
+
+	// Optional placeholders in template body
 	personalized = strings.ReplaceAll(personalized, "[Nombre del Colegio]", colegio.Nombre)
 	personalized = strings.ReplaceAll(personalized, "[Teléfono de Contacto]", colegio.Telefono)
 	personalized = strings.ReplaceAll(personalized, "[Correo Electrónico]", colegio.Email)
+	personalized = strings.ReplaceAll(personalized, "[Localidad]", colegio.Localidad)
 
 	return personalized
 }
@@ -276,7 +305,7 @@ func processAndSend(csvPath, templatePath, subjectTemplate string, config EmailC
 	// Open CSV
 	file, err := os.Open(csvPath)
 	if err != nil {
-		return fmt.Errorf("error opening CSV: %v", err)
+		return fmt.Errorf("opening csv: %w", err)
 	}
 	defer file.Close()
 
@@ -286,7 +315,7 @@ func processAndSend(csvPath, templatePath, subjectTemplate string, config EmailC
 	// Read header
 	headers, err := reader.Read()
 	if err != nil {
-		return fmt.Errorf("error reading CSV headers: %v", err)
+		return fmt.Errorf("reading csv headers: %w", err)
 	}
 
 	// Create column index map
@@ -295,10 +324,12 @@ func processAndSend(csvPath, templatePath, subjectTemplate string, config EmailC
 		colIndex[strings.ToLower(strings.TrimSpace(header))] = i
 	}
 
-	// Counters
+	// Counters and report
 	sentCount := 0
 	errorCount := 0
 	skippedCount := 0
+	rowNum := 0
+	var errorLines []string
 
 	fmt.Println("\nStarting email sending...")
 
@@ -309,9 +340,11 @@ func processAndSend(csvPath, templatePath, subjectTemplate string, config EmailC
 			if errors.Is(err, io.EOF) {
 				break
 			}
-			log.Printf("Error reading row: %v", err)
-			continue
+
+			return fmt.Errorf("csv read row: %w", err)
 		}
+
+		rowNum++
 
 		// Extract school data
 		colegio := Colegio{}
@@ -332,28 +365,37 @@ func processAndSend(csvPath, templatePath, subjectTemplate string, config EmailC
 			colegio.Localidad = strings.TrimSpace(record[idx])
 		}
 
-		// Validate email exists
-		if colegio.Email == "" {
+		// Validate email exists and split multiple addresses (separated by ;)
+		rawEmail := strings.TrimSpace(colegio.Email)
+		if rawEmail == "" {
 			fmt.Printf("⚠ Skipped (no email): %s\n", colegio.Nombre)
 			skippedCount++
 			continue
 		}
 
-		// Personalize template and subject
-		htmlBody := personalizeTemplate(templateStr, colegio)
-		subject := createSubject(subjectTemplate, colegio)
-
-		// Send email
-		if err := sendEmail(config, colegio.Email, subject, htmlBody); err != nil {
-			fmt.Printf("✗ Error sending to %s (%s): %v\n", colegio.Email, colegio.Nombre, err)
-			errorCount++
-		} else {
-			fmt.Printf("✓ Sent to: %s (%s)\n", colegio.Email, colegio.Nombre)
-			sentCount++
+		emails := parseEmailList(rawEmail)
+		if len(emails) == 0 {
+			fmt.Printf("⚠ Skipped (no valid email): %s\n", colegio.Nombre)
+			skippedCount++
+			continue
 		}
 
-		// Delay between emails
-		time.Sleep(time.Duration(config.DelaySeconds) * time.Second)
+		// Personalize template and subject once per row (rowNum matches CSV data rows)
+		htmlBody := personalizeTemplate(templateStr, colegio, rowNum)
+		subject := createSubject(subjectTemplate, colegio)
+
+		for _, to := range emails {
+			if err := sendEmail(config, to, subject, htmlBody); err != nil {
+				fmt.Printf("✗ Error sending to %s (%s): %v\n", to, colegio.Nombre, err)
+				errorCount++
+				errorLines = append(errorLines, fmt.Sprintf("row %d | %s | %s | %v", rowNum, to, colegio.Nombre, err))
+			} else {
+				fmt.Printf("✓ Sent to: %s (%s)\n", to, colegio.Nombre)
+				sentCount++
+			}
+
+			time.Sleep(time.Duration(config.DelaySeconds) * time.Second)
+		}
 	}
 
 	// Summary
@@ -364,5 +406,32 @@ func processAndSend(csvPath, templatePath, subjectTemplate string, config EmailC
 	fmt.Printf("  Skipped (no email): %d\n", skippedCount)
 	fmt.Printf("%s\n", strings.Repeat("=", 50))
 
+	if err := writeReport(errorLines, sentCount, errorCount, skippedCount); err != nil {
+		log.Printf("writing report file: %v", err)
+	}
+
 	return nil
+}
+
+func writeReport(failed []string, sentCount, errorCount, skippedCount int) error {
+	name := fmt.Sprintf("email_report_%s.txt", time.Now().Format("20060102_150405"))
+	f, err := os.Create(name)
+	if err != nil {
+		return err
+	}
+	defer f.Close()
+
+	b := strings.Builder{}
+	b.WriteString(fmt.Sprintf("Email send report — %s\n", time.Now().Format("2006-01-02 15:04:05")))
+	b.WriteString(strings.Repeat("=", 60) + "\n\n")
+	b.WriteString(fmt.Sprintf("Summary: sent=%d errors=%d skipped=%d\n\n", sentCount, errorCount, skippedCount))
+	b.WriteString("--- ERRORS ---\n")
+	for _, line := range failed {
+		b.WriteString(line + "\n")
+	}
+	b.WriteString("\n")
+
+	_, err = f.WriteString(b.String())
+
+	return err
 }

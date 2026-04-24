@@ -5,8 +5,9 @@ import Link from 'next/link'
 import type { Metadata } from 'next'
 
 export const metadata: Metadata = {
-  title: 'Modelo Integral de Bienestar y Salud Mental Laboral - New Moon Psicología en Evolución',
-  description: 'Programas orientados a la promoción del bienestar laboral, prevención del riesgo psicosocial y fortalecimiento del desempeño cognitivo y emocional de los colaboradores.',
+  title: 'Para empresas — Bienestar y salud mental laboral | New Moon',
+  description:
+    'Programas de bienestar laboral, riesgo psicosocial y fortalecimiento emocional de equipos, con criterio clínico. New Moon Psicología en Evolución.',
 }
 
 export default function EmpresasPage() {

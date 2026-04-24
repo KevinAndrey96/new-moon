@@ -54,15 +54,39 @@ export const CONTACT_INFO = {
   schedule: 'Lunes - Viernes\n9:00 AM - 6:00 PM\nPresencial y Virtual',
   whatsapp: '+57 320 8355239',
   whatsappNumber: '573208355239',
-  whatsappMessage: 'Hola, me gustaría obtener más información sobre sus servicios.',
+  whatsappMessage: 'Hola, deseo más información sobre New Moon Psicología en Evolución',
 } as const
 
+/** CTA for institutional visitors (aligns with public phone 311) */
+export const INSTITUTIONAL_CTA = {
+  whatsappNumber: '573112940918' as const,
+  whatsappMessage: 'Hola, representamos una institución educativa y deseamos orientación sobre consultoría e inclusión escolar con New Moon' as const,
+} as const
+
+export function buildPortfolioRequestMailto(): string {
+  const subject = 'Solicitud portafolio para instituciones'
+  const body = `Buen día, solicito el portafolio de servicios institucionales.
+
+Institución:
+Nombre y cargo del contacto:
+`
+  return `mailto:${CONTACT_INFO.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`
+}
+
+/**
+ * Canonical path for the institutional / schools offering (B2B). Keep stable for SEO and shared links.
+ */
 export const ROUTES = {
   home: '/',
   nosotros: '/nosotros',
   colegios: '/colegios',
   empresas: '/empresas',
   contact: '/contact',
+} as const
+
+/** Main navigation and footer copy for the schools section (path remains ROUTES.colegios) */
+export const NAV_LABELS = {
+  colegios: 'Inclusión y colegios',
 } as const
 
 export const COMPANY = {

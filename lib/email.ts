@@ -30,7 +30,7 @@ export interface MeetingRequestData {
 }
 
 const MEETING_SOURCE_LABELS: Record<MeetingRequestSource, { section: string; organizationLabel: string }> = {
-  colegios: { section: 'Para Colegios', organizationLabel: 'Nombre del Colegio' },
+  colegios: { section: 'Inclusión y colegios', organizationLabel: 'Institución educativa' },
   empresas: { section: 'Para Empresas', organizationLabel: 'Nombre de la Empresa' },
 }
 

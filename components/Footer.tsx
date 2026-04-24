@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { CONTACT_INFO, ROUTES } from '../lib/constants'
+import { CONTACT_INFO, NAV_LABELS, ROUTES } from '../lib/constants'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -54,7 +54,8 @@ export default function Footer() {
                 </li>
                 <li>
                   <Link href={ROUTES.colegios}>
-                    <span className="ion-ios-arrow-round-forward mr-2"></span>Para Colegios
+                    <span className="ion-ios-arrow-round-forward mr-2"></span>
+                    {NAV_LABELS.colegios}
                   </Link>
                 </li>
                 <li>
@@ -73,7 +74,7 @@ export default function Footer() {
           
           <div className="col-md-6 col-lg-4">
             <div className="ftco-footer-widget mb-5">
-              <h2 className="ftco-heading-2 mb-0">Connect With Us</h2>
+              <h2 className="ftco-heading-2 mb-0">Redes y contacto</h2>
               <ul className="ftco-footer-social list-unstyled float-md-left float-lft mt-3">
                 <li className="ftco-animate">
                   <a href="https://www.facebook.com/nmpsicologiaenevolucion" target="_blank" rel="noopener noreferrer">

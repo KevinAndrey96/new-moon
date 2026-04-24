@@ -4,7 +4,7 @@ import { useState, FormEvent } from 'react'
 import type { MeetingRequestSource } from '../lib/email'
 
 const ORGANIZATION_PLACEHOLDERS: Record<MeetingRequestSource, string> = {
-  colegios: 'Nombre del Colegio',
+  colegios: 'Institución educativa',
   empresas: 'Nombre de la Empresa',
 }
 

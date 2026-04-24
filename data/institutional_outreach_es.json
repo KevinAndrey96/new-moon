@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "language": "es-CO",
+  "audience_note": "Material de publicidad B2B para colegios, alcaldías y entes oficiales",
+  "title": "Red de bienestar y gestión de la inclusión: blindaje técnico y legal para instituciones educativas",
+  "tagline": "Evolucionamos contigo hacia tu bienestar integral",
+  "problem": {
+    "title": "El problema",
+    "items": [
+      "Creciente riesgo legal por incumplimiento del Decreto 1421 y la Ley 2216 (neurodiversidad)",
+      "Aumento de casos de salud mental pospandemia sin diagnóstico científico",
+      "Deserción escolar y dificultades convivenciales por falta de caracterización estudiantil",
+      "Sobrecarga en el equipo docente al no contar con herramientas técnicas para la inclusión"
+    ]
+  },
+  "solution": {
+    "title": "Nuestra solución",
+    "intro": "El Brazo Ejecutor de la Inclusión New Moon actúa como una unidad externa especializada que asume la responsabilidad técnica y operativa de la gestión de bienestar, garantizando que la institución cumpla con los estándares del Ministerio de Educación mediante:",
+    "pillars": [
+      {
+        "title": "Diagnóstico de alta precisión",
+        "text": "Evaluaciones basadas en datos científicos (baremos estandarizados), eliminando la subjetividad"
+      },
+      {
+        "title": "Blindaje normativo",
+        "text": "Ejecución técnica de los ajustes razonables y protocolos de salud mental exigidos por ley"
+      }
+    ]
+  },
+  "strategic_action_lines": {
+    "title": "Líneas de acción estratégica",
+    "items": [
+      {
+        "name": "Brigadas neuropsicológicas",
+        "text": "Evaluación masiva para detección temprana de barreras de aprendizaje"
+      },
+      {
+        "name": "Gestión del Decreto 1421",
+        "text": "Caracterización estudiantil y acompañamiento en la implementación de apoyos pedagógicos"
+      },
+      {
+        "name": "Fortalecimiento docente",
+        "text": "Talleres especializados en manejo de neurodiversidad en el aula"
+      },
+      {
+        "name": "Escuela de padres",
+        "text": "Programas de formación en pautas de crianza y salud mental familiar"
+      },
+      {
+        "name": "Evaluaciones de admisión",
+        "text": "Perfilamiento profesional para el ingreso de nuevos estudiantes"
+      }
+    ]
+  },
+  "benefits": {
+    "title": "Beneficios para el aliado / contratante",
+    "segments": [
+      {
+        "segment": "Colegios",
+        "text": "Diferenciación competitiva como 'colegio inclusivo' y seguridad ante auditorías de entes territoriales"
+      },
+      {
+        "segment": "Alcaldías y entes oficiales",
+        "text": "Cumplimiento de metas del plan de desarrollo, reducción de la deserción escolar y prevención en salud mental (Ley 1616)"
+      }
+    ]
+  },
+  "call_to_action": {
+    "quote": "Este modelo operativo se adapta a las necesidades específicas de cada territorio o institución. Para conocer nuestra metodología de implementación y costos por volumen, agende una sesión técnica presencial o virtual"
+  },
+  "contact": {
+    "email": "info@nmpsicologiaenevolucion.com",
+    "phone": "+57 311 294 0918",
+    "coverage": "Cobertura a nivel nacional, modalidad virtual y presencial"
+  }
+}

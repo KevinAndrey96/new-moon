@@ -3,8 +3,9 @@ import Script from 'next/script'
 import WhatsAppButton from '../components/WhatsAppButton'
 
 export const metadata: Metadata = {
-  title: 'New Moon - Psicología en Evolución | Salud Mental Integral',
-  description: 'New Moon Psicología en Evolución - Servicios de neuropsicología, psicología y sueroterapia. Evaluación, diagnóstico e intervención terapéutica para niños, adolescentes, adultos y empresas.',
+  title: 'New Moon — Psicología en Evolución | Inclusión, neurodiversidad y salud mental',
+  description:
+    'New Moon: acompañamiento a instituciones educativas (inclusión, PIAR, Dec. 1421) y atención clínica con neuropsicología y psicología. Bogotá y virtual a nivel nacional.',
   icons: {
     icon: '/images/logo.png',
   },
@@ -33,6 +34,7 @@ export default function RootLayout({
         <link rel="stylesheet" href="/css/flaticon.css" />
         <link rel="stylesheet" href="/css/icomoon.css" />
         <link rel="stylesheet" href="/css/style.css" />
+        <link rel="stylesheet" href="/nm-tokens.css" />
       </head>
       <body>
         <script

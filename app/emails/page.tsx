@@ -23,6 +23,13 @@ const EMAIL_TEMPLATES = [
     file: 'colegios-febrero/index.html',
     description: 'Propuesta de apoyo neuropsicológico',
   },
+  {
+    slug: 'colegios_abril_alianza',
+    name: 'Alianza institucional (colegios abril)',
+    file: 'colegios-abril/alianza-colegios.html',
+    description:
+      'Outreach B2B a instituciones: inclusión, PIAR, red de bienestar, enlace a la sección de colegios y contacto.',
+  },
 ] as const
 
 export default function EmailsIndexPage() {

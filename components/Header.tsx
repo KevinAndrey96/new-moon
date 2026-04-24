@@ -2,7 +2,7 @@
 
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
-import { CONTACT_INFO, ROUTES } from '../lib/constants'
+import { CONTACT_INFO, NAV_LABELS, ROUTES } from '../lib/constants'
 
 export default function Header() {
   const pathname = usePathname()
@@ -17,7 +17,7 @@ export default function Header() {
   const navLinks = [
     { href: ROUTES.home, label: 'Inicio', pl0: true },
     { href: ROUTES.nosotros, label: 'Nosotros', pl0: false },
-    { href: ROUTES.colegios, label: 'Para Colegios', pl0: false },
+    { href: ROUTES.colegios, label: NAV_LABELS.colegios, pl0: false },
     { href: ROUTES.empresas, label: 'Para Empresas', pl0: false },
     { href: ROUTES.contact, label: 'Contacto', pl0: false },
   ]

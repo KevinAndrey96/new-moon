@@ -1,0 +1,139 @@
+{
+  "version": 2,
+  "language": "es-CO",
+  "title": "Portafolio de servicios institucionales: red de bienestar y gestión de la inclusión",
+  "tagline": "Evolucionamos contigo hacia tu bienestar integral",
+  "presentation": {
+    "title": "Presentación institucional",
+    "paragraphs": [
+      "New Moon es una unidad estratégica de neuropsicología y salud mental dedicada a transformar el entorno educativo mediante la ciencia y el respaldo legal. Nos especializamos en ser el brazo ejecutor de la inclusión para instituciones que buscan excelencia pedagógica y cumplimiento normativo.",
+      "Nuestro enfoque se basa en el dato científico (baremos estandarizados), eliminando la subjetividad en el diagnóstico y permitiendo una toma de decisiones precisa para el bienestar del estudiante y la tranquilidad del colegio."
+    ]
+  },
+  "legal_framework": {
+    "title": "El reto legal: blindaje institucional",
+    "intro": "Apoyamos a las instituciones en el cumplimiento riguroso del marco legal colombiano, transformando obligaciones en ventajas competitivas:",
+    "items": [
+      {
+        "ref": "Decreto 1421 de 2017 y Decreto 1075 de 2015",
+        "summary": "Gestión técnica de la educación inclusiva y aseguramiento de la calidad"
+      },
+      {
+        "ref": "Ley 1616 de 2013 (Salud mental)",
+        "summary": "Abordaje de condiciones como fobia social, ansiedad y depresión en el entorno escolar"
+      },
+      {
+        "ref": "Ley 2216 de 2022 (Neurodiversidad)",
+        "summary": "Manejo especializado de trastornos de aprendizaje, asegurando que el colegio cumpla con los apoyos pedagógicos que dicta la ley"
+      },
+      {
+        "ref": "Ley 1098 de 2006 (Código de infancia y adolescencia)",
+        "summary": "Protección del interés superior del menor en sus modalidades de estudio"
+      },
+      {
+        "ref": "Ley 1618 de 2013",
+        "summary": "Aseguramos el ejercicio efectivo de los derechos de las personas con discapacidad en el entorno educativo"
+      },
+      {
+        "ref": "Ley 1620 de 2013 (Convivencia escolar)",
+        "summary": "Intervenimos en casos de acoso escolar o dificultades de socialización, con el soporte clínico necesario para la toma de decisiones del comité de convivencia"
+      },
+      {
+        "ref": "Ley 1090 de 2006",
+        "summary": "Respaldo profesional bajo el código deontológico del psicólogo, asegurando la ética en cada informe"
+      }
+    ]
+  },
+  "action_axes": {
+    "title": "Nuestros ejes de acción — red de bienestar",
+    "axes": [
+      {
+        "id": "A",
+        "title": "Gestión técnica del PIAR y adecuación curricular",
+        "body": "Garantizamos la elaboración, seguimiento y firma experta del PIAR (Plan Individual de Ajustes Razonables). Nuestro sustento clínico blinda a la institución ante auditorías de las Secretarías de Educación y el Ministerio de Educación Nacional."
+      },
+      {
+        "id": "B",
+        "title": "Filtro de admisión y diagnóstico institucional",
+        "body": "Optimizamos los procesos de ingreso mediante evaluaciones neuropsicológicas que identifican perfiles cognitivos reales. Ello permite: eliminar el 'error de ojo' en la ubicación de grado; diseñar planes de intervención personalizados desde el día uno; asegurar que la institución cuente con los recursos para atender cada perfil."
+      },
+      {
+        "id": "C",
+        "title": "Alternativa de flexibilidad educativa",
+        "body": "En casos donde la presencialidad representa una barrera para el estudiante (salud mental, viajes, deportes o retos de aprendizaje), activamos nuestra modalidad de flexibilidad escolar virtual. Mediante nuestra alianza con el colegio virtual, aseguramos que el estudiante mantenga su vínculo educativo bajo un modelo adaptado a su ritmo, supervisado clínicamente por New Moon."
+      },
+      {
+        "id": "D",
+        "title": "Escuela de padres: 'Sembrando Conciencia'",
+        "body": "Ofrecemos una oferta formativa dinámica para fortalecer el vínculo familia–colegio en temas críticos: inteligencia emocional y manejo de ansiedad; límites y autoridad en la era digital; detección temprana de dificultades de aprendizaje; neurodesarrollo y pautas de crianza efectiva."
+      }
+    ]
+  },
+  "professional_network": {
+    "title": "Contamos con una red de profesionales de alto nivel para una intervención integral",
+    "specialized_services": {
+      "title": "Servicios especializados",
+      "anchor_disciplines": "Neuropsicología, psicología, terapia ocupacional",
+      "items": [
+        "Evaluación de procesos mentales superiores y básicos para los procesos de aprendizaje",
+        "Apoyo emocional individual y familiar",
+        "Integración sensorial y autonomía"
+      ]
+    },
+    "additional_areas": [
+      {
+        "label": "Fonoaudiología",
+        "text": "Desarrollo de lenguaje y comunicación"
+      },
+      {
+        "label": "Módulo de sueroterapia y bienestar",
+        "text": "Enfoque biológico para el rendimiento cognitivo"
+      },
+      {
+        "label": "Colegio virtual",
+        "text": "Pedagogos especializados en la educación virtual y plataforma"
+      }
+    ]
+  },
+  "alliance_benefits": {
+    "title": "¿Qué obtiene su institución con esta alianza?",
+    "items": [
+      {
+        "title": "Cero costo de nómina",
+        "text": "Equipo de especialistas externo listo para atender las necesidades de su comunidad"
+      },
+      {
+        "title": "Adecuación curricular",
+        "text": "Apoyo en la revisión de ajustes razonables (PIAR) para estudiantes que lo requieran, asegurando que el proceso terapéutico se traduzca en éxito académico"
+      },
+      {
+        "title": "Trilogía de información",
+        "text": "Al finalizar cada evaluación, el informe cualitativo se comparte directamente con el colegio y los padres (reunión conjunta), de modo que las recomendaciones se apliquen de inmediato en el aula y el hogar"
+      },
+      {
+        "title": "Asesoría técnica permanente",
+        "text": "Disponibilidad para resolver dudas o sugerencias pedagógicas del colegio sin costo adicional"
+      },
+      {
+        "title": "Compromiso social pro bono",
+        "text": "Entregamos 2 procesos de evaluación integral gratuitos al año para estudiantes en situación de vulnerabilidad extrema, identificados por el colegio"
+      },
+      {
+        "title": "Plataforma de estimulación",
+        "text": "Acceso a nuestra plataforma virtual con actividades de estimulación cognitiva para la comunidad estudiantil"
+      }
+    ],
+    "closing": "Para más información y agendamiento de citas técnicas, consulte con su asesor comercial."
+  },
+  "lead_professional": {
+    "name": "Dra. Yenny Cortés Puentes",
+    "role": "Profesional líder",
+    "bio": "Psicóloga experta en evaluación y diagnóstico neuropsicológico. Formación complementada con cursos y diplomados. Trayectoria en los sectores clínico, educativo y organizacional: evaluaciones y diagnósticos neuropsicológicos, psicoterapia familiar e individual, y talleres para padres, empresas, niños, adolescentes, adultos jóvenes y adultos mayores. Enfoque con innovación, análisis y búsqueda del bienestar de las personas consultantes."
+  },
+  "contact_block": {
+    "phone": "+57 311 294 0918",
+    "email": "info@nmpsicologiaenevolucion.com",
+    "web": "nmpsicologiaenevolucion.com",
+    "locations": "Sede principal: Bogotá — consultorios norte y centro-oriente. Cobertura nacional, modalidad presencial y virtual"
+  }
+}

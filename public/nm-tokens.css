@@ -1,0 +1,8 @@
+/* New Moon brand tokens — use with var(--nm-*) in inline styles or future components */
+:root {
+  --nm-navy: #1e3a5f;
+  --nm-accent: #ff6b35;
+  --nm-surface: #f8f9fa;
+  --nm-text: #333333;
+  --nm-text-muted: #666666;
+}
