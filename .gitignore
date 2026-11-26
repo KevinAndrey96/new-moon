@@ -36,3 +36,13 @@ next-env.d.ts
 new-moon-deploy-*.zip
 _next/
 
+
+# Salidas de build regenerables
+/out/
+/_next/
+
+# Paquetes de despliegue y reportes de envio (contienen correos de terceros)
+new-moon-deploy-*.zip
+email_report_*.txt
+.idea/
+.vscode/
